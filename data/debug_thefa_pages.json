@@ -35,32 +35,14 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 179667
-  },
-  {
-    "copa": "FA Vase",
-    "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=4&page=2",
-    "status": 200,
-    "bytes": 14392
+    "bytes": 162672
   },
   {
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
-    "jogos_parseados": 20,
+    "jogos_parseados": 1,
     "amostra": [
-      "2026-11-28 15:00 Nelson v Shildon AFC @ ",
-      "2026-11-28 15:00 West Didsbury & Chorlton AFC v Retford @ ",
-      "2026-11-28 15:00 Woolton v Bishop Auckland @ "
-    ]
-  },
-  {
-    "copa": "FA Vase",
-    "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=4&page=2",
-    "jogos_parseados": 12,
-    "amostra": [
-      "2026-11-28 15:00 Larkfield & New Hythe v Crawley Down Gatwick @ ",
-      "2026-11-28 15:00 Harefield United v Phoenix Sports @ ",
-      "2026-11-28 15:00 Rusthall v Hassocks @ "
+      "2026-11-29 15:00 Hythe Town v Reading City @ "
     ]
   },
   {
@@ -83,7 +65,7 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 142143
+    "bytes": 142207
   },
   {
     "copa": "Women's FA Cup",
