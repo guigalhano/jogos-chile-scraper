@@ -1,5 +1,21 @@
 [
   {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Copa de la Liga",
+    "data": "2026-11-15",
+    "hora": "17:00",
+    "mandante": "Cristal",
+    "visitante": "A. Atlético",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Final",
+    "url": "",
+    "extra": "status=Jugado; placar=2-0",
+    "id": "62f0e0f72feb5190",
+    "atualizado_em": "2026-11-28T20:48:33"
+  },
+  {
     "fonte": "CONMEBOL",
     "competicao": "Conmebol - Sudamericana",
     "data": "2026-11-21",
@@ -14,6 +30,38 @@
     "extra": "codigo_conmebol=1727; status=Played; placar=0-2",
     "id": "c6fa35802e343c40",
     "atualizado_em": "2026-11-28T20:24:37"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-11-22",
+    "hora": "15:00",
+    "mandante": "U. Comercio",
+    "visitante": "San Martín",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=0-1",
+    "id": "860e8f1e89e56f4f",
+    "atualizado_em": "2026-11-28T20:48:33"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-11-22",
+    "hora": "19:30",
+    "mandante": "Mannucci",
+    "visitante": "ADA Jaén",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=0-1",
+    "id": "c9bb33c620c42e7e",
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "AFA",
@@ -227,9 +275,9 @@
     "estadio": "",
     "rodada": "Cuartos de Final",
     "url": "",
-    "extra": "status=Por jugar",
+    "extra": "status=Jugado; placar=2-0",
     "id": "1f23ba5bf61240aa",
-    "atualizado_em": "2026-11-27T21:51:25"
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "SofaScore",
@@ -797,7 +845,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "1f9a8b4a4f5937d4",
-    "atualizado_em": "2026-11-27T21:51:25"
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "FGF",
@@ -1233,6 +1281,22 @@
     "atualizado_em": "2026-11-27T22:16:54"
   },
   {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-11-29",
+    "hora": "11:00",
+    "mandante": "Melgar",
+    "visitante": "Valle Sagrado",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Cuartos de Final",
+    "url": "",
+    "extra": "status=Por jugar",
+    "id": "cafebd7d4f893cf5",
+    "atualizado_em": "2026-11-28T20:48:33"
+  },
+  {
     "fonte": "campeonatochileno.cl",
     "competicao": "Campeonato Nacional Juvenil Femenino Clausura",
     "data": "2026-11-29",
@@ -1344,7 +1408,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "9ad04c4ae098dfac",
-    "atualizado_em": "2026-11-27T21:51:25"
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "ESPN",
@@ -1376,7 +1440,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "07b2bee4efb448fa",
-    "atualizado_em": "2026-11-27T21:51:25"
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -1392,7 +1456,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "71c24d48407f65ad",
-    "atualizado_em": "2026-11-27T21:51:25"
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "SofaScore",
@@ -1411,6 +1475,22 @@
     "escopo": "Regional",
     "id": "5621667cf7dfc0e6",
     "atualizado_em": "2026-11-28T15:00:23+00:00"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-11-29",
+    "hora": "15:30",
+    "mandante": "ASA FC",
+    "visitante": "Ecosem",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Cuartos de Final",
+    "url": "",
+    "extra": "status=Por jugar",
+    "id": "7292bbc86111c57d",
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "CBF",
@@ -2959,7 +3039,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "7b5cfad9a6edfa83",
-    "atualizado_em": "2026-11-27T21:51:25"
+    "atualizado_em": "2026-11-28T20:48:33"
   },
   {
     "fonte": "FPF",
