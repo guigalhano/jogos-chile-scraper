@@ -11,7 +11,7 @@
     "rodada": "Rodada 19",
     "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Brasileiro_Serie_B_2026_23_11_03a43a08de.pdf",
     "extra": "pais=Brasil; cidade=Goiânia; data_estimada=true",
-    "id": "0b2511ec59ff33ea",
+    "id": "e9e46b9ce64707af",
     "atualizado_em": "2026-11-29T12:01:13"
   },
   {
@@ -1128,6 +1128,21 @@
     "atualizado_em": "2026-11-28T22:31:23"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Série A",
+    "data": "2026-11-18",
+    "hora": "19:30",
+    "mandante": "Coritiba (PR)",
+    "visitante": "Santos (SP)",
+    "estadio": "Couto Pereira",
+    "cidade": "Curitiba",
+    "rodada": "Rodada 35",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
+    "extra": "pais=Brasil; cidade=Curitiba",
+    "id": "35cc24e3cd9c4cb6",
+    "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Bolivia - Copa Bolivia",
     "data": "2026-11-18",
@@ -1142,21 +1157,6 @@
     "extra": "codigo_espn=401930226; status=Full Time; placar=3-1",
     "id": "79a1718cd1674bd5",
     "atualizado_em": "2026-11-28T21:59:57"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Série A",
-    "data": "2026-11-18",
-    "hora": "19:30",
-    "mandante": "Coritiba (PR)",
-    "visitante": "Santos (SP)",
-    "estadio": "Couto Pereira",
-    "cidade": "Curitiba",
-    "rodada": "Rodada 35",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
-    "extra": "pais=Brasil; cidade=Curitiba",
-    "id": "35cc24e3cd9c4cb6",
-    "atualizado_em": "2026-11-29T12:01:13"
   },
   {
     "fonte": "CBF",
@@ -1768,6 +1768,21 @@
     "atualizado_em": "2026-11-29T12:01:13"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Série A",
+    "data": "2026-11-22",
+    "hora": "19:30",
+    "mandante": "Red Bull Bragantino (SP)",
+    "visitante": "Vasco da Gama (RJ)",
+    "estadio": "Cícero S. Marques",
+    "cidade": "Bragança Paulista",
+    "rodada": "Rodada 36",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
+    "extra": "pais=Brasil; cidade=Bragança Paulista",
+    "id": "bf2c1dfe23bcea5e",
+    "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Bolivia - Liga Profesional Boliviana",
     "data": "2026-11-22",
@@ -1782,21 +1797,6 @@
     "extra": "codigo_espn=401930028; status=Full Time; placar=0-3",
     "id": "44fa3644510f880a",
     "atualizado_em": "2026-11-28T21:59:57"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Série A",
-    "data": "2026-11-22",
-    "hora": "19:30",
-    "mandante": "Red Bull Bragantino (SP)",
-    "visitante": "Vasco da Gama (RJ)",
-    "estadio": "Cícero S. Marques",
-    "cidade": "Bragança Paulista",
-    "rodada": "Rodada 36",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
-    "extra": "pais=Brasil; cidade=Bragança Paulista",
-    "id": "bf2c1dfe23bcea5e",
-    "atualizado_em": "2026-11-29T12:01:13"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -2313,6 +2313,20 @@
     "atualizado_em": "2026-11-28T15:00:23+00:00"
   },
   {
+    "fonte": "campeonatochileno.cl",
+    "competicao": "Campeonato Juvenil Femenino",
+    "data": "2026-11-28",
+    "hora": "11:00",
+    "mandante": "Universidad de Chile Juvenil Fem",
+    "visitante": "Santiago Wanderers Juvenil Fem",
+    "estadio": "",
+    "rodada": "",
+    "url": "https://www.campeonatochileno.cl/ligas/campeonato-juvenil-femenino/",
+    "extra": "",
+    "id": "a600c862011762bc",
+    "atualizado_em": "2026-11-27T20:55:57"
+  },
+  {
     "fonte": "FPF",
     "competicao": "Brasil - FPF - Copinha F Petrobras (Junior)",
     "data": "2026-11-28",
@@ -2343,20 +2357,6 @@
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=19; grupo=E - CANTAREIRA; fase=PRIMEIRA FASE; canais=Record News; suspencao=LIBERADO",
     "id": "b9735535894c47e8",
     "atualizado_em": "2026-11-28T21:15:03"
-  },
-  {
-    "fonte": "campeonatochileno.cl",
-    "competicao": "Campeonato Juvenil Femenino",
-    "data": "2026-11-28",
-    "hora": "11:00",
-    "mandante": "Universidad de Chile Juvenil Fem",
-    "visitante": "Santiago Wanderers Juvenil Fem",
-    "estadio": "",
-    "rodada": "",
-    "url": "https://www.campeonatochileno.cl/ligas/campeonato-juvenil-femenino/",
-    "extra": "",
-    "id": "a600c862011762bc",
-    "atualizado_em": "2026-11-27T20:55:57"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -3109,6 +3109,21 @@
     "atualizado_em": "2026-11-28T21:28:11"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Série B",
+    "data": "2026-11-28",
+    "hora": "20:00",
+    "mandante": "Fortaleza (CE)",
+    "visitante": "Criciúma (SC)",
+    "estadio": "Arena Castelão",
+    "cidade": "Fortaleza",
+    "rodada": "Rodada 38",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Brasileiro_Serie_B_2026_23_11_03a43a08de.pdf",
+    "extra": "pais=Brasil; cidade=Fortaleza",
+    "id": "0f9c25adecefc2c2",
+    "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
     "fonte": "AFA",
     "competicao": "Argentina - Primera Nacional",
     "data": "2026-11-28",
@@ -3137,21 +3152,6 @@
     "pais": "Argentina",
     "id": "32598d0e71e74201",
     "atualizado_em": "2026-11-28T19:45:26"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Série B",
-    "data": "2026-11-28",
-    "hora": "20:00",
-    "mandante": "Fortaleza (CE)",
-    "visitante": "Criciúma (SC)",
-    "estadio": "Arena Castelão",
-    "cidade": "Fortaleza",
-    "rodada": "Rodada 38",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Brasileiro_Serie_B_2026_23_11_03a43a08de.pdf",
-    "extra": "pais=Brasil; cidade=Fortaleza",
-    "id": "0f9c25adecefc2c2",
-    "atualizado_em": "2026-11-29T12:01:13"
   },
   {
     "fonte": "APF",
@@ -3403,7 +3403,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "0a0b8360ca6b5213",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3421,7 +3421,7 @@
     "categoria": "Femenino",
     "escopo": "Regional",
     "id": "3e50a19af0474b92",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "FPF",
@@ -3537,6 +3537,24 @@
   },
   {
     "fonte": "SofaScore",
+    "competicao": "Argentina - Liga Marplatense de Fútbol - Reserve",
+    "data": "2026-11-29",
+    "hora": "15:15",
+    "mandante": "Círculo Deportivo Reserve",
+    "visitante": "Aldosivi Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinals",
+    "url": "https://www.sofascore.com/football/match/circulo-deportivo-reserve-aldosivi-reserve/FrVbsmpzk#id:17650476",
+    "extra": "pais=Argentina; codigo_sofascore=17650476; time_sofascore=1310762; status=Programado; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "9ee02dc1bb0294e6",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
     "competicao": "Argentina - Liga Regional Colón, Reserva",
     "data": "2026-11-29",
     "hora": "15:30",
@@ -3551,7 +3569,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5621667cf7dfc0e6",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -3570,6 +3588,36 @@
     "atualizado_em": "2026-11-28T20:48:33"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Série A",
+    "data": "2026-11-29",
+    "hora": "16:00",
+    "mandante": "Coritiba (PR)",
+    "visitante": "Flamengo (RJ)",
+    "estadio": "Couto Pereira",
+    "cidade": "Curitiba",
+    "rodada": "Rodada 37",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
+    "extra": "pais=Brasil; cidade=Curitiba",
+    "id": "b2d233b83d25da65",
+    "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
+    "fonte": "CBF",
+    "competicao": "Brasil - Série A",
+    "data": "2026-11-29",
+    "hora": "16:00",
+    "mandante": "Vitória (BA)",
+    "visitante": "Santos (SP)",
+    "estadio": "Barradão",
+    "cidade": "Salvador",
+    "rodada": "Rodada 37",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
+    "extra": "pais=Brasil; cidade=Salvador",
+    "id": "db68c1bf0cb7bfc4",
+    "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
     "fonte": "SofaScore",
     "competicao": "Argentina - Liga Rionegrina de Fútbol",
     "data": "2026-11-29",
@@ -3586,7 +3634,7 @@
     "lng": -62.63223805864,
     "escopo": "Regional",
     "id": "5ac48bd7623bcf25",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "FPF",
@@ -3621,36 +3669,6 @@
     "atualizado_em": "2026-11-28T21:15:03"
   },
   {
-    "fonte": "CBF",
-    "competicao": "Brasil - Série A",
-    "data": "2026-11-29",
-    "hora": "16:00",
-    "mandante": "Coritiba (PR)",
-    "visitante": "Flamengo (RJ)",
-    "estadio": "Couto Pereira",
-    "cidade": "Curitiba",
-    "rodada": "Rodada 37",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
-    "extra": "pais=Brasil; cidade=Curitiba",
-    "id": "b2d233b83d25da65",
-    "atualizado_em": "2026-11-29T12:01:13"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Série A",
-    "data": "2026-11-29",
-    "hora": "16:00",
-    "mandante": "Vitória (BA)",
-    "visitante": "Santos (SP)",
-    "estadio": "Barradão",
-    "cidade": "Salvador",
-    "rodada": "Rodada 37",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_27_11_ceaea7c8e6.pdf",
-    "extra": "pais=Brasil; cidade=Salvador",
-    "id": "db68c1bf0cb7bfc4",
-    "atualizado_em": "2026-11-29T12:01:13"
-  },
-  {
     "fonte": "SofaScore",
     "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
     "data": "2026-11-29",
@@ -3667,64 +3685,7 @@
     "lng": -62.02979,
     "escopo": "Regional",
     "id": "120616c6698755de",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
-    "data": "2026-11-29",
-    "hora": "17:00",
-    "mandante": "Sportivo Suardi",
-    "visitante": "Sociedad Sportiva Devoto",
-    "pais": "Argentina",
-    "cidade": "Suardi",
-    "estadio": "Estadio del Club Sportivo Suardi",
-    "rodada": "Playoffs - Quarterfinals",
-    "url": "https://www.sofascore.com/football/match/sportivo-suardi-sociedad-sportiva-devoto/uVbesbrxh#id:17584010",
-    "extra": "pais=Argentina; codigo_sofascore=17584010; time_sofascore=930851; status=Programado; fonte_dados=sofascore",
-    "lat": -30.536852724873,
-    "lng": -61.955181565544,
-    "escopo": "Regional",
-    "id": "d995d9e6a92b0253",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
-    "data": "2026-11-29",
-    "hora": "17:00",
-    "mandante": "Tiro Federal Morteros",
-    "visitante": "9 de Julio de Morteros",
-    "pais": "Argentina",
-    "cidade": "San Francisco",
-    "estadio": "Estadio Tiro Federal Morteros",
-    "rodada": "Playoffs - Quarterfinals",
-    "url": "https://www.sofascore.com/football/match/9-de-julio-de-morteros-tiro-federal-morteros/mrYdsycej#id:17584008",
-    "extra": "pais=Argentina; codigo_sofascore=17584008; time_sofascore=495862; status=Programado; fonte_dados=sofascore",
-    "lat": -30.702039,
-    "lng": -62.0095892,
-    "escopo": "Regional",
-    "id": "69e59f257418877c",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
-    "data": "2026-11-29",
-    "hora": "17:00",
-    "mandante": "Union de Alicia",
-    "visitante": "9 De Julio De Freyre",
-    "pais": "Argentina",
-    "cidade": "Alicia",
-    "estadio": "Country Union de Alicia",
-    "rodada": "Playoffs - Quarterfinals",
-    "url": "https://www.sofascore.com/football/match/union-de-alicia-9-de-julio-de-freyre/GqLcsBnpj#id:17584006",
-    "extra": "pais=Argentina; codigo_sofascore=17584006; time_sofascore=1163176; status=Programado; fonte_dados=sofascore",
-    "lat": -31.945966,
-    "lng": -62.465515,
-    "escopo": "Regional",
-    "id": "6f7bef4f1c026358",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3743,7 +3704,45 @@
     "lng": -62.337868,
     "escopo": "Regional",
     "id": "82eea282567cb205",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
+    "data": "2026-11-29",
+    "hora": "17:00",
+    "mandante": "Tiro Federal Morteros",
+    "visitante": "9 de Julio de Morteros",
+    "pais": "Argentina",
+    "cidade": "San Francisco",
+    "estadio": "Estadio Tiro Federal Morteros",
+    "rodada": "Playoffs - Quarterfinals",
+    "url": "https://www.sofascore.com/football/match/9-de-julio-de-morteros-tiro-federal-morteros/mrYdsycej#id:17584008",
+    "extra": "pais=Argentina; codigo_sofascore=17584008; time_sofascore=495862; status=Programado; fonte_dados=sofascore",
+    "lat": -30.702039,
+    "lng": -62.0095892,
+    "escopo": "Regional",
+    "id": "69e59f257418877c",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
+    "data": "2026-11-29",
+    "hora": "17:00",
+    "mandante": "Union de Alicia",
+    "visitante": "9 De Julio De Freyre",
+    "pais": "Argentina",
+    "cidade": "Alicia",
+    "estadio": "Country Union de Alicia",
+    "rodada": "Playoffs - Quarterfinals",
+    "url": "https://www.sofascore.com/football/match/union-de-alicia-9-de-julio-de-freyre/GqLcsBnpj#id:17584006",
+    "extra": "pais=Argentina; codigo_sofascore=17584006; time_sofascore=1163176; status=Programado; fonte_dados=sofascore",
+    "lat": -31.945966,
+    "lng": -62.465515,
+    "escopo": "Regional",
+    "id": "6f7bef4f1c026358",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3762,7 +3761,7 @@
     "lng": -63.111629,
     "escopo": "Regional",
     "id": "b4b736c4a8b6d432",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3781,7 +3780,7 @@
     "lng": -62.713176,
     "escopo": "Regional",
     "id": "8d2dd557c14fc731",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3800,7 +3799,7 @@
     "lng": -62.3632195,
     "escopo": "Regional",
     "id": "92353f1594025793",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3819,7 +3818,7 @@
     "lng": -62.916864,
     "escopo": "Regional",
     "id": "02ed264ca531bd84",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3838,7 +3837,7 @@
     "lng": -67.5833,
     "escopo": "Regional",
     "id": "3607fe634b2ead31",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "AFA",
@@ -3847,13 +3846,14 @@
     "hora": "17:00",
     "mandante": "Camioneros",
     "visitante": "Talleres (R.E.)",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "Hugo Moyano",
+    "rodada": "Semifinals",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "2814006700f01745",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Nueve de Abril"
   },
   {
     "fonte": "AFA",
@@ -3862,13 +3862,16 @@
     "hora": "17:00",
     "mandante": "Deportivo Armenio",
     "visitante": "Arsenal F.C.",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "Estadio Republica de Armenia",
+    "rodada": "Semifinals",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "ff35ebe33f20a42d",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Ingeniero Maschwitz",
+    "lat": -34.38839,
+    "lng": -58.73761
   },
   {
     "fonte": "AFA",
@@ -3877,13 +3880,16 @@
     "hora": "17:00",
     "mandante": "Berazategui",
     "visitante": "Sp. Barracas",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "Estadio Norman Lee",
+    "rodada": "Semifinals",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "6c47ae8281cc5d9c",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Berazategui",
+    "lat": -34.758744,
+    "lng": -58.197052
   },
   {
     "fonte": "AFA",
@@ -3892,13 +3898,16 @@
     "hora": "17:00",
     "mandante": "Cañuelas F.C.",
     "visitante": "Estrella del Sur",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "Estadio Jorge Alfredo Arín",
+    "rodada": "Semifinals",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "00bb800f83542bd4",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Buenos Aires",
+    "lat": -35.049539,
+    "lng": -58.746916
   },
   {
     "fonte": "AFA",
@@ -3907,13 +3916,16 @@
     "hora": "17:00",
     "mandante": "Rosario Central (1B)",
     "visitante": "Barracas Central (4A) (ESPN Premium)",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "Gigante de Arroyito",
+    "rodada": "Quarterfinals",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "45d50355908ef72f",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Rosario",
+    "lat": -32.914023,
+    "lng": -60.674499
   },
   {
     "fonte": "AFA",
@@ -3922,13 +3934,16 @@
     "hora": "17:00",
     "mandante": "Cipolletti Río Negro",
     "visitante": "Sarmiento Santiago del Estero",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "La Visera de Cemento",
+    "rodada": "Round 5",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "4085c484c02fc063",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Cipolletti",
+    "lat": -38.936392,
+    "lng": -68.003754
   },
   {
     "fonte": "SofaScore",
@@ -3946,7 +3961,7 @@
     "lat": -29.1444,
     "lng": -59.26498,
     "id": "b15be417aaf01166",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3964,7 +3979,7 @@
     "lat": -33.32771,
     "lng": -60.21659,
     "id": "aeeb8edce97f8fef",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3982,7 +3997,7 @@
     "lat": -51.62153,
     "lng": -69.21504,
     "id": "b363df58108e2419",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -4000,7 +4015,7 @@
     "lat": -40.80843,
     "lng": -62.99472,
     "id": "e03fff30ba08cae3",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "ESPN",
@@ -4033,7 +4048,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17643990; time_sofascore=495857; status=Programado; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "fc5283d8460a6d98",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -4052,7 +4067,7 @@
     "lng": -61.9334,
     "escopo": "Regional",
     "id": "b9b902cc0c2bafe4",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -4070,7 +4085,7 @@
     "lat": -34.59344,
     "lng": -60.94617,
     "id": "f6cf483c5271b41a",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "APF",
@@ -4087,60 +4102,6 @@
     "extra": "status=PreMatch; status_nome=El partido aún no ha comenzado",
     "id": "3decf3e040c96321",
     "atualizado_em": "2026-11-28T19:09:43"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Centro",
-    "data": "2026-11-29",
-    "hora": "18:00",
-    "mandante": "General Paz Juniors",
-    "visitante": "Defensores de la Boca",
-    "pais": "Argentina",
-    "cidade": "Córdoba",
-    "estadio": "",
-    "rodada": "Región Centro - Playoffs - Semifinals",
-    "url": "https://www.sofascore.com/football/match/defensores-de-la-boca-general-paz-juniors/YKAcsLqYd#id:17586374",
-    "extra": "pais=Argentina; codigo_sofascore=17586374; time_sofascore=314298; status=Programado; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -31.41669,
-    "lng": -64.18342,
-    "id": "d891ca05b8433459",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Centro",
-    "data": "2026-11-29",
-    "hora": "18:00",
-    "mandante": "Villa Cubas",
-    "visitante": "Central Argentino de La Banda",
-    "pais": "Argentina",
-    "cidade": "San Fernando del Valle de Catamarca",
-    "estadio": "",
-    "rodada": "Región Centro - Playoffs - Semifinals",
-    "url": "https://www.sofascore.com/football/match/central-argentino-de-la-banda-villa-cubas/ZqYdsJWyh#id:17586367",
-    "extra": "pais=Argentina; codigo_sofascore=17586367; time_sofascore=495849; status=Programado; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -28.46888,
-    "lng": -65.77906,
-    "id": "cb7dbb2fd870f0ee",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Norte",
-    "data": "2026-11-29",
-    "hora": "18:00",
-    "mandante": "Concepción FC",
-    "visitante": "Altos Hornos Zapla",
-    "pais": "Argentina",
-    "cidade": "San Miguel de Tucumán",
-    "estadio": "",
-    "rodada": "Región Norte - Playoffs - Final",
-    "url": "https://www.sofascore.com/football/match/concepcion-fc-altos-hornos-zapla/EpDbswnYd#id:17586355",
-    "extra": "pais=Argentina; codigo_sofascore=17586355; time_sofascore=495671; status=Programado; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -26.83037,
-    "lng": -65.20381,
-    "id": "613b48cd071cd633",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -4172,22 +4133,76 @@
   },
   {
     "fonte": "SofaScore",
-    "competicao": "Argentina - Liga Regional de Fútbol de Laboulaye",
+    "competicao": "Argentina - Liga Regional San Francisco - Divisional A",
     "data": "2026-11-29",
-    "hora": "18:30",
-    "mandante": "Club Sportivo Norte (Laboulaye)",
-    "visitante": "Estudiantes",
+    "hora": "18:00",
+    "mandante": "Sportivo Suardi",
+    "visitante": "Sociedad Sportiva Devoto",
     "pais": "Argentina",
-    "cidade": "Laboulaye",
-    "estadio": "Parque Colón",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/estudiantes-club-sportivo-norte-laboulaye/NrkjsLwck#id:17647939",
-    "extra": "pais=Argentina; codigo_sofascore=17647939; time_sofascore=1150888; status=Programado; fonte_dados=sofascore",
-    "lat": -34.1158333,
-    "lng": -63.3861111,
+    "cidade": "Suardi",
+    "estadio": "Estadio del Club Sportivo Suardi",
+    "rodada": "Playoffs - Quarterfinals",
+    "url": "https://www.sofascore.com/football/match/sportivo-suardi-sociedad-sportiva-devoto/uVbesbrxh#id:17584010",
+    "extra": "pais=Argentina; codigo_sofascore=17584010; time_sofascore=930851; status=Programado; fonte_dados=sofascore",
+    "lat": -30.536852724873,
+    "lng": -61.955181565544,
     "escopo": "Regional",
-    "id": "d766d16457e74102",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "id": "8a8380d84fe534eb",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Centro",
+    "data": "2026-11-29",
+    "hora": "18:00",
+    "mandante": "General Paz Juniors",
+    "visitante": "Defensores de la Boca",
+    "pais": "Argentina",
+    "cidade": "Córdoba",
+    "estadio": "",
+    "rodada": "Región Centro - Playoffs - Semifinals",
+    "url": "https://www.sofascore.com/football/match/defensores-de-la-boca-general-paz-juniors/YKAcsLqYd#id:17586374",
+    "extra": "pais=Argentina; codigo_sofascore=17586374; time_sofascore=314298; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -31.41669,
+    "lng": -64.18342,
+    "id": "d891ca05b8433459",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Centro",
+    "data": "2026-11-29",
+    "hora": "18:00",
+    "mandante": "Villa Cubas",
+    "visitante": "Central Argentino de La Banda",
+    "pais": "Argentina",
+    "cidade": "San Fernando del Valle de Catamarca",
+    "estadio": "",
+    "rodada": "Región Centro - Playoffs - Semifinals",
+    "url": "https://www.sofascore.com/football/match/central-argentino-de-la-banda-villa-cubas/ZqYdsJWyh#id:17586367",
+    "extra": "pais=Argentina; codigo_sofascore=17586367; time_sofascore=495849; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -28.46888,
+    "lng": -65.77906,
+    "id": "cb7dbb2fd870f0ee",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Norte",
+    "data": "2026-11-29",
+    "hora": "18:00",
+    "mandante": "Concepción FC",
+    "visitante": "Altos Hornos Zapla",
+    "pais": "Argentina",
+    "cidade": "San Miguel de Tucumán",
+    "estadio": "",
+    "rodada": "Región Norte - Playoffs - Final",
+    "url": "https://www.sofascore.com/football/match/concepcion-fc-altos-hornos-zapla/EpDbswnYd#id:17586355",
+    "extra": "pais=Argentina; codigo_sofascore=17586355; time_sofascore=495671; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -26.83037,
+    "lng": -65.20381,
+    "id": "613b48cd071cd633",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "CBF",
@@ -4235,6 +4250,25 @@
     "atualizado_em": "2026-11-29T12:01:13"
   },
   {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga Regional de Fútbol de Laboulaye",
+    "data": "2026-11-29",
+    "hora": "18:30",
+    "mandante": "Club Sportivo Norte (Laboulaye)",
+    "visitante": "Estudiantes",
+    "pais": "Argentina",
+    "cidade": "Laboulaye",
+    "estadio": "Parque Colón",
+    "rodada": "Semifinals",
+    "url": "https://www.sofascore.com/football/match/estudiantes-club-sportivo-norte-laboulaye/NrkjsLwck#id:17647939",
+    "extra": "pais=Argentina; codigo_sofascore=17647939; time_sofascore=1150888; status=Programado; fonte_dados=sofascore",
+    "lat": -34.1158333,
+    "lng": -63.3861111,
+    "escopo": "Regional",
+    "id": "d766d16457e74102",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Colombia - Liga BetPlay",
     "data": "2026-11-29",
@@ -4267,25 +4301,6 @@
     "atualizado_em": "2026-11-28T22:07:48"
   },
   {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga Regional de Fútbol General Roca",
-    "data": "2026-11-29",
-    "hora": "19:00",
-    "mandante": "C.D. Cultural Del Campillo",
-    "visitante": "C. D. Moto Kart",
-    "pais": "Argentina",
-    "cidade": "General Roca",
-    "estadio": "",
-    "rodada": "Primera, Playoff - Semifinals",
-    "url": "https://www.sofascore.com/football/match/cd-cultural-del-campillo-c-moto-kart/dNcesfNce#id:17635401",
-    "extra": "pais=Argentina; codigo_sofascore=17635401; time_sofascore=506905; status=Programado; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -39.0333,
-    "lng": -67.5833,
-    "escopo": "Regional",
-    "id": "eafa01fe200b32c0",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
     "fonte": "campeonatochileno.cl",
     "competicao": "Liga de Segunda Panini",
     "data": "2026-11-29",
@@ -4314,20 +4329,23 @@
     "atualizado_em": "2026-11-28T19:45:23"
   },
   {
-    "fonte": "ESPN",
-    "competicao": "Bolivia - Liga Profesional Boliviana",
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga Regional de Fútbol General Roca",
     "data": "2026-11-29",
-    "hora": "19:30",
-    "mandante": "Blooming",
-    "visitante": "San Antonio Bulo Bulo",
-    "pais": "Bolivia",
-    "cidade": "Santa Cruz",
-    "estadio": "Estadio Ramón Tahuichi",
-    "rodada": "",
-    "url": "",
-    "extra": "codigo_espn=401930023; status=Scheduled",
-    "id": "6bb4dc3c53d5aed7",
-    "atualizado_em": "2026-11-28T21:59:57"
+    "hora": "19:00",
+    "mandante": "C.D. Cultural Del Campillo",
+    "visitante": "C. D. Moto Kart",
+    "pais": "Argentina",
+    "cidade": "General Roca",
+    "estadio": "",
+    "rodada": "Primera, Playoff - Semifinals",
+    "url": "https://www.sofascore.com/football/match/cd-cultural-del-campillo-c-moto-kart/dNcesfNce#id:17635401",
+    "extra": "pais=Argentina; codigo_sofascore=17635401; time_sofascore=506905; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -39.0333,
+    "lng": -67.5833,
+    "escopo": "Regional",
+    "id": "eafa01fe200b32c0",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "CBF",
@@ -4343,6 +4361,22 @@
     "extra": "pais=Brasil; cidade=Belo Horizonte",
     "id": "04991053e604bb56",
     "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Bolivia - Liga Profesional Boliviana",
+    "data": "2026-11-29",
+    "hora": "19:30",
+    "mandante": "Blooming",
+    "visitante": "San Antonio Bulo Bulo",
+    "pais": "Bolivia",
+    "cidade": "Santa Cruz",
+    "estadio": "Estadio Ramón Tahuichi",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401930023; status=Scheduled",
+    "id": "6bb4dc3c53d5aed7",
+    "atualizado_em": "2026-11-28T21:59:57"
   },
   {
     "fonte": "SofaScore",
@@ -4361,7 +4395,7 @@
     "lng": -63.534992,
     "escopo": "Regional",
     "id": "193321f4f4669cbf",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "AFA",
@@ -4370,13 +4404,16 @@
     "hora": "20:00",
     "mandante": "Olimpo Bahía Blanca",
     "visitante": "Douglas Haig Pergamino",
-    "estadio": "",
-    "rodada": "",
+    "estadio": "Estadio Roberto Natalio Carminatti",
+    "rodada": "Round 5",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "0c2d442ddc55668a",
-    "atualizado_em": "2026-11-28T19:45:26"
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Buenos Aires",
+    "lat": -38.727168,
+    "lng": -62.275899
   },
   {
     "fonte": "SofaScore",
@@ -4394,7 +4431,7 @@
     "lat": -33.00937,
     "lng": -58.51722,
     "id": "900997204b587f10",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -4412,7 +4449,7 @@
     "lat": -36.89388,
     "lng": -60.32317,
     "id": "a262cf5593a35f51",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "APF",
@@ -4445,39 +4482,6 @@
     "extra": "status=PreMatch; status_nome=El partido aún no ha comenzado",
     "id": "1be985e2cc8d77fd",
     "atualizado_em": "2026-11-28T19:09:43"
-  },
-  {
-    "fonte": "AFA",
-    "competicao": "Argentina - Torneo Clausura",
-    "data": "2026-11-29",
-    "hora": "20:30",
-    "mandante": "Boca (2A)",
-    "visitante": "Gimnasia (3B) (TNT Sports)",
-    "estadio": "",
-    "rodada": "",
-    "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
-    "extra": "",
-    "pais": "Argentina",
-    "id": "a17e1cb4d2c93e63",
-    "atualizado_em": "2026-11-28T19:45:26"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Cuyo",
-    "data": "2026-11-29",
-    "hora": "20:30",
-    "mandante": "Sport Club Pacífico",
-    "visitante": "Sportivo Desamparados",
-    "pais": "Argentina",
-    "cidade": "Ciudad de General Alvear",
-    "estadio": "",
-    "rodada": "Región Cuyo - Playoffs - Final",
-    "url": "https://www.sofascore.com/football/match/sport-club-pacifico-sportivo-desamparados/RVvsRnVb#id:17586391",
-    "extra": "pais=Argentina; codigo_sofascore=17586391; time_sofascore=238192; status=Programado; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -34.97762,
-    "lng": -67.69635,
-    "id": "66a4dfaade571281",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -4536,6 +4540,42 @@
     "atualizado_em": "2026-11-28T19:45:23"
   },
   {
+    "fonte": "AFA",
+    "competicao": "Argentina - Torneo Clausura",
+    "data": "2026-11-29",
+    "hora": "20:30",
+    "mandante": "Boca (2A)",
+    "visitante": "Gimnasia (3B) (TNT Sports)",
+    "estadio": "Alberto Jose Armando",
+    "rodada": "Quarterfinals",
+    "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
+    "extra": "",
+    "pais": "Argentina",
+    "id": "a17e1cb4d2c93e63",
+    "atualizado_em": "2026-11-28T19:45:26",
+    "cidade": "Buenos Aires",
+    "lat": -34.61315,
+    "lng": -58.37723
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Torneo Regional Federal Amateur – Región Cuyo",
+    "data": "2026-11-29",
+    "hora": "20:30",
+    "mandante": "Sport Club Pacífico",
+    "visitante": "Sportivo Desamparados",
+    "pais": "Argentina",
+    "cidade": "Ciudad de General Alvear",
+    "estadio": "",
+    "rodada": "Región Cuyo - Playoffs - Final",
+    "url": "https://www.sofascore.com/football/match/sport-club-pacifico-sportivo-desamparados/RVvsRnVb#id:17586391",
+    "extra": "pais=Argentina; codigo_sofascore=17586391; time_sofascore=238192; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -34.97762,
+    "lng": -67.69635,
+    "id": "66a4dfaade571281",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
     "fonte": "FPF",
     "competicao": "Brasil - FPF - Copinha F Petrobras (Junior)",
     "data": "2026-11-30",
@@ -4566,24 +4606,6 @@
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=28; grupo=D - MERCADÃO; fase=PRIMEIRA FASE; canais=YouTube Paulistão, Record News; suspencao=LIBERADO",
     "id": "a8c47ea1f3f1bc45",
     "atualizado_em": "2026-11-28T21:15:03"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga Marplatense de Fútbol - Reserve",
-    "data": "2026-11-30",
-    "hora": "15:15",
-    "mandante": "Círculo Deportivo Reserve",
-    "visitante": "Aldosivi Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/circulo-deportivo-reserve-aldosivi-reserve/FrVbsmpzk#id:17650476",
-    "extra": "pais=Argentina; codigo_sofascore=17650476; time_sofascore=1310762; status=Programado; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "85a6d108df5a7b17",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
   },
   {
     "fonte": "ESPN",
@@ -5007,7 +5029,7 @@
     "lng": -64.180445,
     "escopo": "Regional",
     "id": "b96683f6208c7be4",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "ESPN",
@@ -5024,25 +5046,6 @@
     "extra": "codigo_espn=401930033; status=Scheduled",
     "id": "17405099df26c23a",
     "atualizado_em": "2026-11-28T21:59:57"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Proyección",
-    "data": "2026-12-02",
-    "hora": "17:00",
-    "mandante": "Talleres de Córdoba Reserve",
-    "visitante": "River Plate Reserve",
-    "pais": "Argentina",
-    "cidade": "Cordoba",
-    "estadio": "",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/talleres-de-cordoba-reserve-river-plate-reserve/dLUbsgvac#id:17652060",
-    "extra": "pais=Argentina; codigo_sofascore=17652060; time_sofascore=251006; status=Programado; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -31.383697,
-    "lng": -64.180445,
-    "categoria": "Sub23",
-    "id": "f18d8ba2664b28f2",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
   },
   {
     "fonte": "ESPN",
@@ -5106,7 +5109,7 @@
     "lat": -34.61315,
     "lng": -58.37723,
     "id": "d1a5bcf2532d918e",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "ESPN",
@@ -5173,7 +5176,7 @@
     "lng": -58.371038,
     "categoria": "Sub23",
     "id": "c0737cff0d133876",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -5204,6 +5207,25 @@
     "extra": "codigo_espn=401930042; status=Scheduled",
     "id": "95d190b9cc5c0594",
     "atualizado_em": "2026-11-28T21:59:57"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Torneo Proyección",
+    "data": "2026-12-03",
+    "hora": "21:00",
+    "mandante": "Talleres de Córdoba Reserve",
+    "visitante": "River Plate Reserve",
+    "pais": "Argentina",
+    "cidade": "Cordoba",
+    "estadio": "",
+    "rodada": "Semifinals",
+    "url": "https://www.sofascore.com/football/match/talleres-de-cordoba-reserve-river-plate-reserve/dLUbsgvac#id:17652060",
+    "extra": "pais=Argentina; codigo_sofascore=17652060; time_sofascore=251006; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -31.383697,
+    "lng": -64.180445,
+    "categoria": "Sub23",
+    "id": "db1920312e913b76",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "FGF",
@@ -5284,42 +5306,6 @@
     "atualizado_em": "2026-11-28T19:45:23"
   },
   {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Primera B",
-    "data": "2026-12-05",
-    "hora": "15:00",
-    "mandante": "Arsenal de Sarandí",
-    "visitante": "Deportivo Armenio",
-    "pais": "Argentina",
-    "cidade": "Sarandi",
-    "estadio": "Estadio Julio Humberto Grondona",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/deportivo-armenio-arsenal-de-sarandi/wobsfmM#id:17624610",
-    "extra": "pais=Argentina; codigo_sofascore=17624610; time_sofascore=3221; status=Programado; fonte_dados=sofascore",
-    "lat": -34.67839,
-    "lng": -58.340605,
-    "id": "1b92d48e79f40f37",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Primera B",
-    "data": "2026-12-05",
-    "hora": "15:00",
-    "mandante": "Talleres Remedios de Escalada",
-    "visitante": "Camioneros",
-    "pais": "Argentina",
-    "cidade": "Buenos Aires",
-    "estadio": "Estadio de Talleres",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/camioneros-talleres-remedios-de-escalada/myFbshBbc#id:17624603",
-    "extra": "pais=Argentina; codigo_sofascore=17624603; time_sofascore=201162; status=Programado; fonte_dados=sofascore",
-    "lat": -34.61315,
-    "lng": -58.37723,
-    "id": "a0749b59fd901ab2",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
-  },
-  {
     "fonte": "ESPN",
     "competicao": "Bolivia - Liga Profesional Boliviana",
     "data": "2026-12-05",
@@ -5366,6 +5352,42 @@
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=664; grupo=42; fase=FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
     "id": "4abbb17b3886ea86",
     "atualizado_em": "2026-11-28T21:15:03"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Primera B",
+    "data": "2026-12-05",
+    "hora": "17:00",
+    "mandante": "Arsenal de Sarandí",
+    "visitante": "Deportivo Armenio",
+    "pais": "Argentina",
+    "cidade": "Sarandi",
+    "estadio": "Estadio Julio Humberto Grondona",
+    "rodada": "Semifinals",
+    "url": "https://www.sofascore.com/football/match/deportivo-armenio-arsenal-de-sarandi/wobsfmM#id:17624610",
+    "extra": "pais=Argentina; codigo_sofascore=17624610; time_sofascore=3221; status=Programado; fonte_dados=sofascore",
+    "lat": -34.67839,
+    "lng": -58.340605,
+    "id": "40209351046ee34c",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Primera B",
+    "data": "2026-12-05",
+    "hora": "17:00",
+    "mandante": "Talleres Remedios de Escalada",
+    "visitante": "Camioneros",
+    "pais": "Argentina",
+    "cidade": "Buenos Aires",
+    "estadio": "Estadio de Talleres",
+    "rodada": "Semifinals",
+    "url": "https://www.sofascore.com/football/match/camioneros-talleres-remedios-de-escalada/myFbshBbc#id:17624603",
+    "extra": "pais=Argentina; codigo_sofascore=17624603; time_sofascore=201162; status=Programado; fonte_dados=sofascore",
+    "lat": -34.61315,
+    "lng": -58.37723,
+    "id": "44778285b180f2b9",
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -5568,6 +5590,21 @@
     "atualizado_em": "2026-11-28T22:17:13"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Copa do Brasil",
+    "data": "2026-12-06",
+    "hora": "16:00",
+    "mandante": "Grêmio (RS)",
+    "visitante": "Palmeiras (SP)",
+    "estadio": "Mané Garrincha",
+    "cidade": "Brasília",
+    "rodada": "Ida",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Copa_do_Brasil_2026_23_11_771762522c.pdf",
+    "extra": "pais=Brasil; cidade=Brasília",
+    "id": "a6982cea3bd7a20f",
+    "atualizado_em": "2026-11-29T12:01:13"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Bolivia - Liga Profesional Boliviana",
     "data": "2026-12-06",
@@ -5614,21 +5651,6 @@
     "extra": "codigo_espn=401936943; status=Scheduled",
     "id": "40763dd50177a591",
     "atualizado_em": "2026-11-28T21:59:57"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Copa do Brasil",
-    "data": "2026-12-06",
-    "hora": "16:00",
-    "mandante": "Grêmio (RS)",
-    "visitante": "Palmeiras (SP)",
-    "estadio": "Mané Garrincha",
-    "cidade": "Brasília",
-    "rodada": "Ida",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Copa_do_Brasil_2026_23_11_771762522c.pdf",
-    "extra": "pais=Brasil; cidade=Brasília",
-    "id": "a6982cea3bd7a20f",
-    "atualizado_em": "2026-11-29T12:01:13"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -5717,7 +5739,7 @@
     "lng": -63.9260504,
     "escopo": "Regional",
     "id": "2f58c3970dc5f12f",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -5736,7 +5758,7 @@
     "lng": -63.268848,
     "escopo": "Regional",
     "id": "8acb4fb0c032d455",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "FGF",
@@ -5862,7 +5884,7 @@
     "lat": -31.89628,
     "lng": -61.85972,
     "id": "3dac536211971ae5",
-    "atualizado_em": "2026-11-28T15:00:23+00:00"
+    "atualizado_em": "2026-11-29T14:30:43+00:00"
   },
   {
     "fonte": "ESPN",
