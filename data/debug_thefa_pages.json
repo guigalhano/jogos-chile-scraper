@@ -35,14 +35,16 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 162672
+    "bytes": 164411
   },
   {
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
-    "jogos_parseados": 1,
+    "jogos_parseados": 3,
     "amostra": [
-      "2026-11-29 15:00 Hythe Town v Reading City @ "
+      "2026-12-05 15:00 West Didsbury & Chorlton AFC v Retford @ ",
+      "2026-12-05 15:00 Holker Old Boys AFC v North Shields @ ",
+      "2026-12-05 15:00 Elburton Villa v Buckland Athletic @ "
     ]
   },
   {
@@ -65,22 +67,22 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 142207
+    "bytes": 142097
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 181732
+    "bytes": 179916
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
-    "jogos_parseados": 19,
+    "jogos_parseados": 18,
     "amostra": [
-      "2026-11-29 13:00 Peterborough United Women v Rugby Borough Women @ ",
       "2026-12-12 12:15 Nottingham Forest Women v Sunderland AFC Women @ ",
-      "2026-12-13 12:00 Norwich City Women v Bristol City Women @ "
+      "2026-12-13 12:00 Norwich City Women v Bristol City Women @ ",
+      "2026-12-13 13:00 Sheffield United Women v Burnley Women @ "
     ]
   },
   {
