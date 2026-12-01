@@ -1132,7 +1132,7 @@ window.ESTADIOS_FERJ_RJ = [
   {
     nome: "NIVALDO PEREIRA",
     aliases: ["nivaldo pereira"],
-    clube: "ARTSUL FC LTDA (NOME FANTASIA: UNIVASSOURAS ARTSUL FC)",
+    clube: "ARTSUL FUTEBOL CLUBE S.A.F. (NOME FANTASIA: UNIVASSOURAS ARTSUL SOCIEDADE ANONIMA DO FUTEBOL)",
     cidade: "",
     regiao: "Rio de Janeiro",
     lat: -22.742,
@@ -1564,7 +1564,7 @@ window.ESTADIO_MANDANTE_PADRAO_FFERJ = {
   "kosmos a s licenca da temporada 2025 rdp n 005 2025": { nome: "Sede do KOSMOS A.S (LICENÇA DA TEMPORADA 2025 - RDP Nº 005/2025)", cidade: "", regiao: "Rio de Janeiro", lat: -22.9080232, lng: -43.6148553 },
   "los angeles a c": { nome: "Sede do LOS ANGELES A.C.", cidade: "", regiao: "Rio de Janeiro", lat: -22.9299304, lng: -43.3661376 },
   "municipal f c paqueta": { nome: "Sede do MUNICIPAL F.C. (PAQUETÁ)", cidade: "", regiao: "Rio de Janeiro", lat: -22.7515256, lng: -43.1067463 },
-  "artsul fc ltda nome fantasia univassouras artsul fc": { nome: "NIVALDO PEREIRA", cidade: "", regiao: "Rio de Janeiro", lat: -22.742, lng: -43.458 },
+  "artsul futebol clube s a f nome fantasia univassouras artsul sociedade anonima do futebol": { nome: "NIVALDO PEREIRA", cidade: "", regiao: "Rio de Janeiro", lat: -22.742, lng: -43.458 },
   "bonsucesso f c": { nome: "LEONIDAS DA SILVA", cidade: "", regiao: "Rio de Janeiro", lat: -22.862, lng: -43.254 },
   "campo grande a c": { nome: "ÍTALO DEL CIMA", cidade: "", regiao: "Rio de Janeiro", lat: -22.902, lng: -43.561 },
   "duque de caxias f c": { nome: "CENTRO ESPORTIVO ROMÁRIO DE SOUZA FARIAS", cidade: "", regiao: "Rio de Janeiro", lat: -22.5970137, lng: -43.297077 },
