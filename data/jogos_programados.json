@@ -33,6 +33,22 @@
   },
   {
     "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-18",
+    "hora": "15:00",
+    "mandante": "Alianza Atlético",
+    "visitante": "Melgar",
+    "pais": "Peru",
+    "cidade": "Sullana",
+    "estadio": "Estadio Campeones del '36",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886138; status=Full Time; placar=1-1",
+    "id": "4093a84772e7e4ce",
+    "atualizado_em": "2026-12-02T13:58:45"
+  },
+  {
+    "fonte": "ESPN",
     "competicao": "Bolivia - Copa Bolivia",
     "data": "2026-11-18",
     "hora": "19:30",
@@ -158,6 +174,22 @@
     "cidade": "",
     "id": "9d341456ffdf4ffd",
     "atualizado_em": "2026-12-02T12:21:10"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-21",
+    "hora": "15:30",
+    "mandante": "Alianza Lima",
+    "visitante": "FC Cajamarca",
+    "pais": "Peru",
+    "cidade": "Lima",
+    "estadio": "Estadio Alejandro Villanueva",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886135; status=Full Time; placar=5-0",
+    "id": "4b71644a7a3cd3a4",
+    "atualizado_em": "2026-12-02T13:58:45"
   },
   {
     "fonte": "ESPN",
@@ -302,6 +334,38 @@
     "extra": "codigo_espn=401930029; status=Full Time; placar=1-0",
     "id": "442a227ea06970db",
     "atualizado_em": "2026-12-02T12:49:36"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-22",
+    "hora": "15:00",
+    "mandante": "Sport Huancayo",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "Huancayo",
+    "estadio": "Estadio Huancayo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886136; status=Full Time; placar=4-1",
+    "id": "d927dd12b5ecb173",
+    "atualizado_em": "2026-12-02T13:58:45"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-22",
+    "hora": "15:00",
+    "mandante": "Sporting Cristal",
+    "visitante": "Cienciano del Cusco",
+    "pais": "Peru",
+    "cidade": "San Martin de Porres",
+    "estadio": "Estadio Alberto Gallardo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886120; status=Full Time; placar=4-1",
+    "id": "a0d132d6a872bea4",
+    "atualizado_em": "2026-12-02T13:58:45"
   },
   {
     "fonte": "ESPN",
@@ -782,6 +846,22 @@
     "extra": "status=Jugado; placar=0-0",
     "id": "9ad04c4ae098dfac",
     "atualizado_em": "2026-12-02T11:39:34"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "Sport Huancayo",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "Huancayo",
+    "estadio": "Estadio Huancayo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401936435; status=Full Time; placar=0-0",
+    "id": "1390dce13bc21662",
+    "atualizado_em": "2026-12-02T13:58:45"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -1684,7 +1764,7 @@
     "url": "",
     "extra": "codigo_espn=401936434; status=Scheduled",
     "id": "6d00f5e7315ef169",
-    "atualizado_em": "2026-12-01T07:02:59"
+    "atualizado_em": "2026-12-02T13:58:45"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -3110,7 +3190,7 @@
     "url": "",
     "extra": "codigo_espn=401936454; status=Scheduled",
     "id": "7c328bac015ccaf1",
-    "atualizado_em": "2026-12-01T07:02:59"
+    "atualizado_em": "2026-12-02T13:58:45"
   },
   {
     "fonte": "SofaScore",
@@ -3673,7 +3753,7 @@
     "url": "",
     "extra": "codigo_espn=401936453; status=Scheduled",
     "id": "868685f19b9e9cab",
-    "atualizado_em": "2026-12-01T07:02:59"
+    "atualizado_em": "2026-12-02T13:58:45"
   },
   {
     "fonte": "FMF",
