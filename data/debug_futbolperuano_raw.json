@@ -13,7 +13,7 @@
     "url": "",
     "extra": "status=Jugado; placar=0-0",
     "id": "324e8941880cdcb3",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -29,7 +29,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "c184910de9a28023",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -45,7 +45,7 @@
     "url": "",
     "extra": "status=Jugado; placar=0-1",
     "id": "0392d71729951814",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -61,7 +61,7 @@
     "url": "",
     "extra": "status=Jugado; placar=4-4",
     "id": "72ce08adc94cb0b4",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -77,7 +77,7 @@
     "url": "",
     "extra": "status=Jugado; placar=1-0",
     "id": "9718c1784e53b0c5",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -93,23 +93,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "7094f024662fb958",
-    "atualizado_em": "2026-12-02T11:39:34"
-  },
-  {
-    "fonte": "FUTBOLPERUANO",
-    "competicao": "Peru - Liga 3",
-    "data": "2026-11-28",
-    "hora": "15:00",
-    "mandante": "Alianza Lima",
-    "visitante": "Pacífico FC",
-    "pais": "Peru",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Cuartos de Final",
-    "url": "",
-    "extra": "status=Jugado; placar=2-0",
-    "id": "d4be985be6e295b9",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -125,7 +109,7 @@
     "url": "",
     "extra": "status=Jugado; placar=2-2",
     "id": "566e691aaea81c8d",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -141,7 +125,7 @@
     "url": "",
     "extra": "status=Jugado; placar=1-1",
     "id": "5b13a47c8402c097",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -155,8 +139,24 @@
     "estadio": "",
     "rodada": "Semifinales",
     "url": "",
-    "extra": "status=Por jugar",
+    "extra": "status=Jugado; placar=0-1",
     "id": "f6a6f46ed0c5421c",
-    "atualizado_em": "2026-12-02T11:39:34"
+    "atualizado_em": "2026-12-03T15:43:21"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-02",
+    "hora": "15:00",
+    "mandante": "Valle Sagrado",
+    "visitante": "Ecosem",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=1-1",
+    "id": "83f1a918271837d3",
+    "atualizado_em": "2026-12-03T15:43:21"
   }
 ]
