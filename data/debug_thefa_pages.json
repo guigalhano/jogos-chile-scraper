@@ -3,7 +3,7 @@
     "copa": "FA Trophy",
     "url": "https://www.thefa.com/competitions/fa-trophy/fixtures",
     "status": 200,
-    "bytes": 180445
+    "bytes": 179029
   },
   {
     "copa": "FA Trophy",
@@ -35,7 +35,7 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 179721
+    "bytes": 178305
   },
   {
     "copa": "FA Vase",
@@ -67,7 +67,7 @@
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
     "status": 200,
-    "bytes": 171568
+    "bytes": 170152
   },
   {
     "copa": "FA Sunday Cup",
@@ -83,13 +83,13 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 142150
+    "bytes": 140689
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 180139
+    "bytes": 178723
   },
   {
     "copa": "Women's FA Cup",
@@ -105,32 +105,32 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 178003
+    "bytes": 178352
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
     "status": 200,
-    "bytes": 16936
+    "bytes": 9772
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "jogos_parseados": 20,
     "amostra": [
-      "2026-12-02 19:00 Sheffield Wednesday v Southampton @ ",
-      "2026-12-02 19:00 Sheffield United v Wolverhampton Wanderers @ ",
-      "2026-12-02 19:00 Coventry City v Swindon Town @ "
+      "2026-12-03 19:00 Barnet v Oxford United @ ",
+      "2026-12-03 19:00 Lincoln City v Leeds United AFC @ ",
+      "2026-12-03 19:00 Everton v Nottingham Forest @ "
     ]
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "jogos_parseados": 12,
+    "jogos_parseados": 6,
     "amostra": [
-      "2026-12-08 19:00 Shrewsbury Town v Blackpool @ ",
-      "2026-12-08 19:00 Stoke City v Charlton Athletic @ ",
-      "2026-12-08 19:00 Kingstonian v Bristol City @ "
+      "2026-12-10 19:00 Queens Park Rangers v Middlesbrough @ ",
+      "2026-12-10 19:00 Wrexham AFC v Exeter City @ ",
+      "2026-12-10 19:00 West Bromwich Albion v Watford @ "
     ]
   }
 ]
