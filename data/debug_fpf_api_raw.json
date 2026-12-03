@@ -13,7 +13,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=33; grupo=04; fase=SEMIFINAL; canais=SporTV, YouTube / CazeTV, Record News; suspencao=LIBERADO",
     "id": "647df8e6d08cb433",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -29,7 +29,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=34; grupo=05; fase=SEMIFINAL; canais=SporTV, YouTube / CazeTV, Record News, HBO Max; suspencao=LIBERADO",
     "id": "ee2fd53dd70a0f07",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -45,7 +45,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=35; grupo=04; fase=SEMIFINAL; canais=SporTV, YouTube / CazeTV, Record News; suspencao=LIBERADO",
     "id": "4aef503c094dfd14",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -61,39 +61,71 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=36; grupo=05; fase=SEMIFINAL; canais=SporTV, YouTube / CazeTV, Record News, HBO Max; suspencao=LIBERADO",
     "id": "48862a7763f6f88f",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
-    "competicao": "Brasil - FPF - Copa Paulista F Petrobras (Amador)",
-    "data": "2026-12-02",
-    "hora": "15:00",
-    "mandante": "Santos",
-    "visitante": "Realidade Jovem",
-    "pais": "Brasil",
-    "cidade": "Diadema",
-    "estadio": "Estadio Municipal Jose Batista Pereira Fernandes",
-    "rodada": "Rodada 2",
-    "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
-    "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=5; grupo=F; fase=SEMIFINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
-    "id": "1fdd1694456d04a0",
-    "atualizado_em": "2026-12-02T11:58:14"
-  },
-  {
-    "fonte": "FPF",
-    "competicao": "Brasil - FPF - Copa Paulista F Petrobras (Amador)",
-    "data": "2026-12-02",
+    "competicao": "Brasil - FPF - Copinha F Petrobras (Junior)",
+    "data": "2026-12-04",
     "hora": "17:00",
-    "mandante": "Corinthians",
-    "visitante": "Taubaté Futebol Feminino",
+    "mandante": "Flamengo (RJ)",
+    "visitante": "Red Bull Bragantino",
     "pais": "Brasil",
     "cidade": "São Paulo",
-    "estadio": "Estádio Alfredo Schürig",
-    "rodada": "Rodada 2",
+    "estadio": "Centro Esportivo Recreativo Educativo do Trabalhador",
+    "rodada": "Rodada 4",
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
-    "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=6; grupo=E; fase=SEMIFINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
-    "id": "7f6ad7ccf9d09acd",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=33; grupo=H - GUARAPIRANGA; fase=QUARTAS DE FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
+    "id": "d62b1cf3108098f1",
+    "atualizado_em": "2026-12-03T16:03:03"
+  },
+  {
+    "fonte": "FPF",
+    "competicao": "Brasil - FPF - Copinha F Petrobras (Junior)",
+    "data": "2026-12-04",
+    "hora": "21:00",
+    "mandante": "Ferroviária",
+    "visitante": "São Paulo",
+    "pais": "Brasil",
+    "cidade": "São Paulo",
+    "estadio": "Estádio Dr. Oswaldo Teixeira Duarte",
+    "rodada": "Rodada 4",
+    "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=32; grupo=G - PARQUE DO CARMO; fase=QUARTAS DE FINAL; canais=TV Brasil, YouTube Paulistão; suspencao=LIBERADO",
+    "id": "1052a726118e73fe",
+    "atualizado_em": "2026-12-03T16:03:03"
+  },
+  {
+    "fonte": "FPF",
+    "competicao": "Brasil - FPF - Copinha F Petrobras (Junior)",
+    "data": "2026-12-05",
+    "hora": "15:00",
+    "mandante": "Internacional (RS)",
+    "visitante": "Vasco da Gama SAF (RJ)",
+    "pais": "Brasil",
+    "cidade": "São Paulo",
+    "estadio": "Ibrachina Arena",
+    "rodada": "Rodada 4",
+    "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=31; grupo=F - ANHANGABAU; fase=QUARTAS DE FINAL; canais=TV Brasil, Record News; suspencao=LIBERADO",
+    "id": "54fc0b4e5bae8831",
+    "atualizado_em": "2026-12-03T16:03:03"
+  },
+  {
+    "fonte": "FPF",
+    "competicao": "Brasil - FPF - Copinha F Petrobras (Junior)",
+    "data": "2026-12-05",
+    "hora": "19:00",
+    "mandante": "Fluminense (RJ)",
+    "visitante": "Corinthians",
+    "pais": "Brasil",
+    "cidade": "São Paulo",
+    "estadio": "Centro Esportivo Recreativo Educativo do Trabalhador",
+    "rodada": "Rodada 4",
+    "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
+    "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=34; grupo=I - VILLA LOBOS; fase=QUARTAS DE FINAL; canais=CazeTV; suspencao=LIBERADO",
+    "id": "8bbe12155d0ddd4c",
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -109,7 +141,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=780; grupo=56; fase=FINAL; canais=YouTube Paulistão, YouTube Ulisses TV; suspencao=LIBERADO",
     "id": "5676ef39d381e715",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -125,7 +157,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=780; grupo=56; fase=FINAL; canais=YouTube Paulistão, YouTube Ulisses TV; suspencao=LIBERADO",
     "id": "5dd218a77b05016f",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -141,7 +173,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=664; grupo=42; fase=FINAL; canais=YouTube Paulistão, YouTube Ulisses TV; suspencao=LIBERADO",
     "id": "b2b5877c96a873cb",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -157,7 +189,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=664; grupo=42; fase=FINAL; canais=YouTube Paulistão, YouTube Ulisses TV; suspencao=LIBERADO",
     "id": "f080a722d78ce0cd",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -173,7 +205,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=607; grupo=41; fase=FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
     "id": "f94c67ff233af8d4",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -189,7 +221,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=608; grupo=41; fase=FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
     "id": "2e2d65e12456793d",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -205,7 +237,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=607; grupo=41; fase=FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
     "id": "363c90788f83a781",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -221,7 +253,7 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=608; grupo=41; fase=FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
     "id": "70749cdcbfcdce0b",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   },
   {
     "fonte": "FPF",
@@ -237,6 +269,6 @@
     "url": "https://www.futebolpaulista.com.br/Competicoes/Tabela.aspx",
     "extra": "status=Programado; pais=Brasil; estado=São Paulo; fonte=api_ashx; jogo_numero=32; grupo=13; fase=FINAL; canais=YouTube Paulistão; suspencao=LIBERADO",
     "id": "2e53b2f45889535c",
-    "atualizado_em": "2026-12-02T11:58:14"
+    "atualizado_em": "2026-12-03T16:03:03"
   }
 ]
