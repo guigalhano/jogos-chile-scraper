@@ -83,7 +83,7 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 140689
+    "bytes": 140707
   },
   {
     "copa": "Women's FA Cup",
@@ -105,32 +105,32 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 178352
+    "bytes": 179745
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
     "status": 200,
-    "bytes": 9772
+    "bytes": 15954
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "jogos_parseados": 20,
     "amostra": [
-      "2026-12-03 19:00 Barnet v Oxford United @ ",
-      "2026-12-03 19:00 Lincoln City v Leeds United AFC @ ",
-      "2026-12-03 19:00 Everton v Nottingham Forest @ "
+      "2026-12-04 18:00 Manchester City v Newcastle United @ ",
+      "2026-12-04 18:30 Crystal Palace v Millwall @ ",
+      "2026-12-04 19:00 Luton Town v Cambridge United @ "
     ]
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "jogos_parseados": 6,
+    "jogos_parseados": 15,
     "amostra": [
-      "2026-12-10 19:00 Queens Park Rangers v Middlesbrough @ ",
-      "2026-12-10 19:00 Wrexham AFC v Exeter City @ ",
-      "2026-12-10 19:00 West Bromwich Albion v Watford @ "
+      "2027-01-23 19:00 Luton Town / Cambridge U v Stockport C / Leicester @ ",
+      "2027-01-23 19:00 C Palace / Millwall v Arsenal @ ",
+      "2027-01-23 19:00 Coventry City v Wrexham AFC / Exeter City @ "
     ]
   }
 ]
