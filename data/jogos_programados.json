@@ -1,5 +1,85 @@
 [
   {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "S. Huancayo",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=0-0",
+    "id": "9ad04c4ae098dfac",
+    "atualizado_em": "2026-12-04T21:25:07"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "ADA Jaén",
+    "visitante": "San Martín",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Final",
+    "url": "",
+    "extra": "status=Jugado; placar=1-0",
+    "id": "07b2bee4efb448fa",
+    "atualizado_em": "2026-12-04T21:25:07"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "U. Comercio",
+    "visitante": "Mannucci",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Repechaje",
+    "url": "",
+    "extra": "status=Jugado; placar=4-4",
+    "id": "71c24d48407f65ad",
+    "atualizado_em": "2026-12-04T21:25:07"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-02",
+    "hora": "11:00",
+    "mandante": "S. Cristal",
+    "visitante": "Alianza Lima",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=0-1",
+    "id": "ae73dbe5d36aeb22",
+    "atualizado_em": "2026-12-04T21:25:07"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-02",
+    "hora": "15:00",
+    "mandante": "Valle Sagrado",
+    "visitante": "Ecosem",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=1-1",
+    "id": "7c4afb6732aaa575",
+    "atualizado_em": "2026-12-04T21:25:07"
+  },
+  {
     "fonte": "FGF",
     "competicao": "Gauchão Série B 2026",
     "data": "2026-12-04",
@@ -212,7 +292,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "7b5cfad9a6edfa83",
-    "atualizado_em": "2026-12-03T15:43:21"
+    "atualizado_em": "2026-12-04T21:25:07"
   },
   {
     "fonte": "FPF",
@@ -962,7 +1042,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "ade69eef8988b25f",
-    "atualizado_em": "2026-12-03T15:43:21"
+    "atualizado_em": "2026-12-04T21:25:07"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -1111,6 +1191,22 @@
     "atualizado_em": "2026-12-01T03:53:44"
   },
   {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-06",
+    "hora": "15:00",
+    "mandante": "Ecosem",
+    "visitante": "Valle Sagrado",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Por jugar",
+    "id": "145cae21c8950424",
+    "atualizado_em": "2026-12-04T21:25:07"
+  },
+  {
     "fonte": "FMF",
     "competicao": "Brasil - FMF - COPA ITATIAIA - 2026",
     "data": "2026-12-06",
@@ -1237,6 +1333,22 @@
     "extra": "codigo_espn=401937614; status=Scheduled",
     "id": "b3b270407679b282",
     "atualizado_em": "2026-12-03T16:11:05"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-06",
+    "hora": "15:30",
+    "mandante": "Alianza Lima",
+    "visitante": "S. Cristal",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Por jugar",
+    "id": "21ecdb1557825c7a",
+    "atualizado_em": "2026-12-04T21:25:07"
   },
   {
     "fonte": "CBF",
@@ -1840,6 +1952,22 @@
     "categoria": "Sub23",
     "id": "9a5c2fc196e430bd",
     "atualizado_em": "2026-12-04T13:02:32+00:00"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-12-08",
+    "hora": "19:30",
+    "mandante": "Mannucci",
+    "visitante": "U. Comercio",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Repechaje",
+    "url": "",
+    "extra": "status=Por jugar",
+    "id": "1d19145f88e0e790",
+    "atualizado_em": "2026-12-04T21:25:07"
   },
   {
     "fonte": "SofaScore",
