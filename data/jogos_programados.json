@@ -113,6 +113,22 @@
   },
   {
     "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-21",
+    "hora": "15:30",
+    "mandante": "Alianza Lima",
+    "visitante": "FC Cajamarca",
+    "pais": "Peru",
+    "cidade": "Lima",
+    "estadio": "Estadio Alejandro Villanueva",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886135; status=Full Time; placar=5-0",
+    "id": "4b71644a7a3cd3a4",
+    "atualizado_em": "2026-12-05T22:44:17"
+  },
+  {
+    "fonte": "ESPN",
     "competicao": "Ecuador - LigaPro Serie A",
     "data": "2026-11-21",
     "hora": "16:30",
@@ -254,6 +270,38 @@
     "extra": "codigo_espn=401930029; status=Full Time; placar=1-0",
     "id": "442a227ea06970db",
     "atualizado_em": "2026-12-05T22:07:25"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-22",
+    "hora": "15:00",
+    "mandante": "Sport Huancayo",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "Huancayo",
+    "estadio": "Estadio Huancayo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886136; status=Full Time; placar=4-1",
+    "id": "d927dd12b5ecb173",
+    "atualizado_em": "2026-12-05T22:44:17"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-22",
+    "hora": "15:00",
+    "mandante": "Sporting Cristal",
+    "visitante": "Cienciano del Cusco",
+    "pais": "Peru",
+    "cidade": "San Martin de Porres",
+    "estadio": "Estadio Alberto Gallardo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401886120; status=Full Time; placar=4-1",
+    "id": "a0d132d6a872bea4",
+    "atualizado_em": "2026-12-05T22:44:17"
   },
   {
     "fonte": "ESPN",
@@ -688,6 +736,22 @@
     "atualizado_em": "2026-12-05T21:12:29"
   },
   {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "Sport Huancayo",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "Huancayo",
+    "estadio": "Estadio Huancayo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401936435; status=Full Time; placar=0-0",
+    "id": "1390dce13bc21662",
+    "atualizado_em": "2026-12-05T22:44:17"
+  },
+  {
     "fonte": "FUTBOLPERUANO",
     "competicao": "Peru - Liga 2",
     "data": "2026-11-29",
@@ -1038,6 +1102,22 @@
     "extra": "status=Jugado; placar=3-1",
     "id": "7b5cfad9a6edfa83",
     "atualizado_em": "2026-12-05T21:12:29"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-12-04",
+    "hora": "20:30",
+    "mandante": "Universitario",
+    "visitante": "Sport Huancayo",
+    "pais": "Peru",
+    "cidade": "Lima",
+    "estadio": "Estadio Monumental de Lima",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401936434; status=Full Time; placar=3-1",
+    "id": "6d00f5e7315ef169",
+    "atualizado_em": "2026-12-05T22:44:17"
   },
   {
     "fonte": "FPF",
@@ -2813,17 +2893,17 @@
     "fonte": "ESPN",
     "competicao": "Peru - Liga 1",
     "data": "2026-12-08",
-    "hora": "15:00",
-    "mandante": "TBD Home",
+    "hora": "18:00",
+    "mandante": "Universitario",
     "visitante": "Alianza Lima",
     "pais": "Peru",
-    "cidade": "",
-    "estadio": "",
+    "cidade": "Lima",
+    "estadio": "Estadio Monumental de Lima",
     "rodada": "",
     "url": "",
     "extra": "codigo_espn=401936454; status=Scheduled",
-    "id": "7c328bac015ccaf1",
-    "atualizado_em": "2026-12-04T23:20:48"
+    "id": "d532698e90efa79d",
+    "atualizado_em": "2026-12-05T22:44:17"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -3567,22 +3647,6 @@
     "atualizado_em": "2026-12-05T22:31:29"
   },
   {
-    "fonte": "ESPN",
-    "competicao": "Peru - Liga 1",
-    "data": "2026-12-13",
-    "hora": "15:00",
-    "mandante": "Alianza Lima",
-    "visitante": "TBD Away",
-    "pais": "Peru",
-    "cidade": "Lima",
-    "estadio": "Estadio Alejandro Villanueva",
-    "rodada": "",
-    "url": "",
-    "extra": "codigo_espn=401936453; status=Scheduled",
-    "id": "868685f19b9e9cab",
-    "atualizado_em": "2026-12-04T23:20:48"
-  },
-  {
     "fonte": "FMF",
     "competicao": "Brasil - FMF - COPA ITATIAIA - 2026",
     "data": "2026-12-13",
@@ -3848,6 +3912,22 @@
     "lng": -68.05917,
     "id": "67730da12ab28683",
     "atualizado_em": "2026-12-05T13:02:37+00:00"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-12-13",
+    "hora": "17:00",
+    "mandante": "Alianza Lima",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "Lima",
+    "estadio": "Estadio Alejandro Villanueva",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401936453; status=Scheduled",
+    "id": "5a6c6fb67841e548",
+    "atualizado_em": "2026-12-05T22:44:17"
   },
   {
     "fonte": "FUTBOLPERUANO",
