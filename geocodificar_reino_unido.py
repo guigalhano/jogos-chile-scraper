@@ -14,6 +14,8 @@ De onde vem cada coordenada, em ordem de preferencia:
    pequenos ele traz estadio de outro clube (ex.: Denbigh Town com as
    coordenadas do Stadium mk, em Milton Keynes).
 2. "cidade": a cidade informada pelo SofaScore, geocodificada.
+   "campo": coordenadas do campo informadas pela fonte (LSL/FAI Connect) ou o
+   nome do campo (Full-Time colado, LSL, MSL) geocodificado.
 3. "nome": o NonLeagueHQ nao informa local, entao tiramos do nome do clube
    os sufixos tipicos (Town, United, Athletic, Reserves, FC...) e
    geocodificamos o que sobra como localidade ("Carshalton Athletic" ->
@@ -60,6 +62,12 @@ PAIS_OSM = {
 # Caixa grosseira de Reino Unido + Irlanda.
 LAT_MIN, LAT_MAX, LNG_MIN, LNG_MAX = 49.8, 61.0, -11.0, 2.0
 DIST_MAX_KM = 40
+# Fontes cujas linhas trazem o campo do mandante em "estadio".
+FONTES_COM_CAMPO = {"Full-Time", "LSL", "MSL"}
+# Ligas regionais irlandesas: o pino tem de cair na regiao da liga (centro, raio
+# em km). Nomes de clube como "Crofton Celtic" ou "College Corinthians" acham
+# lugares homonimos do outro lado do pais.
+REGIAO_FONTE = {"LSL": (53.35, -6.26, 90), "MSL": (51.90, -8.47, 90)}
 
 # Palavras de nome de clube que nao fazem parte do nome do lugar.
 SUFIXOS = {
@@ -86,6 +94,15 @@ def dist_km(a: tuple[float, float], b: tuple[float, float]) -> float:
 
 def dentro(lat, lng) -> bool:
     return lat is not None and lng is not None and LAT_MIN <= lat <= LAT_MAX and LNG_MIN <= lng <= LNG_MAX
+
+
+def na_regiao(t: dict, ponto) -> bool:
+    """Para times de ligas regionais (REGIAO_FONTE), o ponto tem de cair na regiao."""
+    for f in t.get("fontes", ()):
+        if f in REGIAO_FONTE:
+            lat, lng, raio = REGIAO_FONTE[f]
+            return dist_km((ponto[0], ponto[1]), (lat, lng)) <= raio
+    return True
 
 
 def lugar_do_nome(nome: str) -> str:
@@ -166,11 +183,23 @@ def ler_mandantes() -> dict[str, dict]:
         chave = f"{pais}|{time_}"
         if r.get("fonte") != "SofaScore" and (pais, time_) in no_sofascore:
             chave += f"|{r.get('fonte', '')}"
-        info = out.setdefault(chave, {"pais": pais, "time": time_, "time_sofascore": "", "condado": "", "estadios": {}})
-        # Jogos colados do Full-Time trazem o campo do mandante.
-        if r.get("fonte") == "Full-Time" and r.get("estadio"):
-            info["estadios"][r["estadio"]] = info["estadios"].get(r["estadio"], 0) + 1
+        info = out.setdefault(chave, {"pais": pais, "time": time_, "time_sofascore": "", "condado": "", "estadios": {}, "coords": {}, "cidades": {}, "fontes": set()})
+        info["fontes"].add(r.get("fonte", ""))
         extra = r.get("extra", "") or ""
+        # Jogos colados do Full-Time e das ligas irlandesas (LSL, MSL) trazem o
+        # campo do mandante; na LSL vem junto a cidade do campo.
+        if r.get("fonte") in FONTES_COM_CAMPO and r.get("estadio"):
+            campo = r["estadio"] + (f" - {r['cidade']}" if r.get("cidade") and r["cidade"] not in r["estadio"] else "")
+            info["estadios"][campo] = info["estadios"].get(campo, 0) + 1
+        # LSL: cidade do campo (plano B quando o campo nao e achado).
+        if r.get("fonte") == "LSL" and r.get("cidade"):
+            info["cidades"][r["cidade"]] = info["cidades"].get(r["cidade"], 0) + 1
+        # A LSL (FAI Connect) informa as coordenadas do campo.
+        mlat = re.search(r"campo_lat=(-?[\d.]+)", extra)
+        mlng = re.search(r"campo_lng=(-?[\d.]+)", extra)
+        if mlat and mlng:
+            ponto = (float(mlat.group(1)), float(mlng.group(1)), r.get("estadio") or "")
+            info["coords"][ponto] = info["coords"].get(ponto, 0) + 1
         m = re.search(r"time_sofascore=(\d+)", extra)
         if m:
             info["time_sofascore"] = m.group(1)
@@ -207,6 +236,10 @@ def main() -> None:
                 ponto = {"lat": round(est[0], 5), "lng": round(est[1], 5), "local": v.get("estadio") or v["cidade"], "fonte": "sofascore"}
             elif cid:
                 ponto = {"lat": cid[0], "lng": cid[1], "local": v["cidade"], "fonte": "cidade"}
+        if ponto is None and t["coords"]:
+            lat, lng, local = max(t["coords"], key=t["coords"].get)
+            if dentro(lat, lng):
+                ponto = {"lat": round(lat, 5), "lng": round(lng, 5), "local": local, "fonte": "campo"}
         if ponto is None and t["estadios"]:
             # Campo informado (Full-Time colado): busca o campo e confere se fica
             # perto da cidade do nome do clube, quando ela e conhecida.
@@ -221,6 +254,11 @@ def main() -> None:
             # perto da cidade do clube.
             if achou and (cid is None or dist_km((achou[0], achou[1]), (cid[0], cid[1])) <= 12):
                 ponto = {"lat": achou[0], "lng": achou[1], "local": campo, "fonte": "campo"}
+        if ponto is None and t["cidades"]:
+            cidade = max(t["cidades"], key=t["cidades"].get)
+            achou = geo.buscar(cidade, pais, t["condado"])
+            if achou and na_regiao(t, achou):
+                ponto = {"lat": achou[0], "lng": achou[1], "local": cidade, "fonte": "cidade"}
         if ponto is None:
             lugar = lugar_do_nome(t["time"])
             if lugar:
@@ -230,6 +268,14 @@ def main() -> None:
                     achou = geo.buscar(lugar.split(" ")[0], pais, t["condado"])
                 if achou:
                     ponto = {"lat": achou[0], "lng": achou[1], "local": achou[2], "fonte": "nome"}
+        if ponto and not na_regiao(t, (ponto["lat"], ponto["lng"])):
+            ponto = None
+        if ponto is None and "MSL" in t["fontes"]:
+            # Quase todos os clubes da MSL sem campo achado sao de bairros de
+            # Cork (Mayfield, Blackpool...): pino aproximado no centro da cidade.
+            achou = geo.buscar("Cork", pais)
+            if achou:
+                ponto = {"lat": achou[0], "lng": achou[1], "local": "Cork", "fonte": "nome"}
         if ponto:
             saida[chave] = ponto
             contagem[ponto["fonte"]] += 1

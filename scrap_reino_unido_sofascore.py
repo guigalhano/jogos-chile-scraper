@@ -111,8 +111,8 @@ TORNEIOS = [
     (36090, IRLANDA, "FAI National League"),
     (195, IRLANDA, "FAI Cup"),
     (1632, IRLANDA, "President's Cup"),
-    (36951, IRLANDA, "Leinster Senior League Senior Division"),
-    (22758, IRLANDA, "Munster Senior League Premier Division"),
+    # Leinster Senior League (36951) e Munster Senior League (22758) sairam:
+    # vem completas dos sites das ligas (scrap_irlanda_lsl_msl.py).
     (38111, IRLANDA, "Galway & District League"),
     (38577, IRLANDA, "FAI Intermediate Cup"),
     (24715, IRLANDA, "Leinster Senior Cup"),
