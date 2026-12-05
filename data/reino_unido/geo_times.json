@@ -2741,6 +2741,12 @@
 "lng": -1.70734,
 "local": "The DCS Stadium"
 },
+"Inglaterra|Birmingham City|FA": {
+"fonte": "nome",
+"lat": 52.4949,
+"lng": -1.85184,
+"local": "Birmingham"
+},
 "Inglaterra|Birmingham OJM": {
 "fonte": "nome",
 "lat": 52.4949,
@@ -2944,6 +2950,12 @@
 "lat": 53.29348,
 "lng": -2.11079,
 "local": "Bollington"
+},
+"Inglaterra|Bolton / Spurs": {
+"fonte": "nome",
+"lat": 53.57829,
+"lng": -2.43004,
+"local": "Bolton"
 },
 "Inglaterra|Bolton Wanderers": {
 "fonte": "sofascore",
@@ -3844,6 +3856,12 @@
 "lat": 51.41973,
 "lng": -0.50204,
 "local": "Wheatsheaf Park"
+},
+"Inglaterra|Chelsea|FA": {
+"fonte": "nome",
+"lat": 51.48886,
+"lng": -0.16538,
+"local": "Chelsea"
 },
 "Inglaterra|Cheltenham Saracens": {
 "fonte": "nome",
@@ -5621,6 +5639,12 @@
 "lng": -0.22174,
 "local": "Craven Cottage"
 },
+"Inglaterra|Fulham / Swansea": {
+"fonte": "nome",
+"lat": 51.47441,
+"lng": -0.20681,
+"local": "Fulham"
+},
 "Inglaterra|Fulham Women": {
 "fonte": "nome",
 "lat": 51.47441,
@@ -5898,6 +5922,12 @@
 "local": "Grimsby"
 },
 "Inglaterra|Grimsby Borough Reserves": {
+"fonte": "nome",
+"lat": 53.56714,
+"lng": -0.0788,
+"local": "Grimsby"
+},
+"Inglaterra|Grimsby T / Brighton": {
 "fonte": "nome",
 "lat": 53.56714,
 "lng": -0.0788,
@@ -6905,6 +6935,12 @@
 "lng": -1.30916,
 "local": "Ilkeston"
 },
+"Inglaterra|Ilkeston Town / Hull City": {
+"fonte": "nome",
+"lat": 52.97084,
+"lng": -1.30916,
+"local": "Ilkeston"
+},
 "Inglaterra|Ilkeston Town / Tranmere": {
 "fonte": "nome",
 "lat": 52.97084,
@@ -7384,6 +7420,12 @@
 "lat": 53.77564,
 "lng": -1.57575,
 "local": "Elland Road"
+},
+"Inglaterra|Leeds United AFC": {
+"fonte": "nome",
+"lat": 53.79742,
+"lng": -1.54379,
+"local": "Leeds"
 },
 "Inglaterra|Leeds United Women": {
 "fonte": "nome",
@@ -7870,6 +7912,12 @@
 "lat": 51.88397,
 "lng": -0.42986,
 "local": "Kenilworth Road"
+},
+"Inglaterra|Luton Town / Cambridge U": {
+"fonte": "nome",
+"lat": 51.89107,
+"lng": -0.42303,
+"local": "Luton"
 },
 "Inglaterra|Luton Town Ladies": {
 "fonte": "nome",
@@ -8814,6 +8862,12 @@
 "local": "City Ground"
 },
 "Inglaterra|Nottingham Forest Women": {
+"fonte": "nome",
+"lat": 52.95342,
+"lng": -1.14965,
+"local": "City of Nottingham"
+},
+"Inglaterra|Nottingham Forest|FA": {
 "fonte": "nome",
 "lat": 52.95342,
 "lng": -1.14965,
@@ -10229,6 +10283,12 @@
 "lng": -1.38617,
 "local": "Shotton Colliery"
 },
+"Inglaterra|Shrewsbury / Blackpool": {
+"fonte": "nome",
+"lat": 52.70775,
+"lng": -2.75407,
+"local": "Shrewsbury"
+},
 "Inglaterra|Shrewsbury / Fleetwood": {
 "fonte": "nome",
 "lat": 52.70775,
@@ -11062,6 +11122,12 @@
 "lat": 54.91439,
 "lng": -1.38826,
 "local": "Stadium of Light"
+},
+"Inglaterra|Sunderland / Aston Villa": {
+"fonte": "nome",
+"lat": 54.90585,
+"lng": -1.38287,
+"local": "Sunderland"
 },
 "Inglaterra|Sunderland AFC": {
 "fonte": "nome",
@@ -12677,6 +12743,12 @@
 "lng": -0.75596,
 "local": "High Wycombe"
 },
+"Inglaterra|Wycombe W / Wigan Ath": {
+"fonte": "nome",
+"lat": 51.63174,
+"lng": -0.75596,
+"local": "High Wycombe"
+},
 "Inglaterra|Wycombe Wanderers": {
 "fonte": "sofascore",
 "lat": 51.63057,
@@ -13415,6 +13487,12 @@
 "lng": -9.15321,
 "local": "Ballina"
 },
+"Irlanda|Ballisodare United": {
+"fonte": "nome",
+"lat": 54.20989,
+"lng": -8.50926,
+"local": "Ballysadare"
+},
 "Irlanda|Ballyoulster United": {
 "fonte": "nome",
 "lat": 53.33966,
@@ -13798,6 +13876,12 @@
 "lat": 52.75101,
 "lng": -8.49557,
 "local": "Montpelier"
+},
+"Irlanda|Moore United": {
+"fonte": "nome",
+"lat": 53.33349,
+"lng": -8.07112,
+"local": "Moore South"
 },
 "Irlanda|Moylough 79": {
 "fonte": "nome",
