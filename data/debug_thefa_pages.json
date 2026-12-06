@@ -3,7 +3,7 @@
     "copa": "FA Trophy",
     "url": "https://www.thefa.com/competitions/fa-trophy/fixtures",
     "status": 200,
-    "bytes": 179029
+    "bytes": 177599
   },
   {
     "copa": "FA Trophy",
@@ -35,45 +35,41 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 173899
+    "bytes": 173215
   },
   {
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "jogos_parseados": 16,
     "amostra": [
-      "2027-01-09 15:00 Nelson v Thornton Cleveleys / Yarm & Eaglescliffe @ ",
-      "2027-01-09 15:00 Sheffield / Boldon CA_ v Woolton @ ",
-      "2027-01-09 15:00 Sherwood Colliery v Holker OB / Nth Shields @ "
+      "2027-01-09 15:00 Nelson v Thornton Cleveleys @ ",
+      "2027-01-09 15:00 Sheffield v Woolton @ ",
+      "2027-01-09 15:00 Sherwood Colliery v North Shields @ "
     ]
   },
   {
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
     "status": 200,
-    "bytes": 170152
+    "bytes": 154395
   },
   {
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
-    "jogos_parseados": 16,
-    "amostra": [
-      "2026-12-06 12:00 Sunderland Southwick v Hartlepool AFC Supporters @ ",
-      "2026-12-06 13:00 Witton Park Rose & Crown v Home Bargains @ ",
-      "2026-12-06 13:00 Wrekin View v Stourport Swifts (Sunday) @ "
-    ]
+    "jogos_parseados": 0,
+    "amostra": []
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 140768
+    "bytes": 139300
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 178723
+    "bytes": 177293
   },
   {
     "copa": "Women's FA Cup",
@@ -89,32 +85,32 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 178597
+    "bytes": 176400
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
     "status": 200,
-    "bytes": 11066
+    "bytes": 10273
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "jogos_parseados": 20,
     "amostra": [
-      "2026-12-05 18:00 Wycombe Wanderers v Wigan Athletic @ ",
       "2026-12-08 19:00 Shrewsbury Town v Blackpool @ ",
-      "2026-12-08 19:00 Stoke City v Charlton Athletic @ "
+      "2026-12-08 19:00 Stoke City v Charlton Athletic @ ",
+      "2026-12-08 19:00 Kingstonian v Bristol City @ "
     ]
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "jogos_parseados": 9,
+    "jogos_parseados": 8,
     "amostra": [
-      "2027-01-23 19:00 Bolton / Spurs v Wolverhampton Wanderers @ ",
       "2027-01-23 19:00 Portsmouth v West Brom / Watford @ ",
-      "2027-01-23 19:00 Leeds United AFC v Southampton @ "
+      "2027-01-23 19:00 Leeds United AFC v Southampton @ ",
+      "2027-01-23 19:00 Chelsea v AFC B'mouth / Solihull M @ "
     ]
   }
 ]
