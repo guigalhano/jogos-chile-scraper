@@ -3,7 +3,7 @@
     "copa": "FA Trophy",
     "url": "https://www.thefa.com/competitions/fa-trophy/fixtures",
     "status": 200,
-    "bytes": 177599
+    "bytes": 177574
   },
   {
     "copa": "FA Trophy",
@@ -35,7 +35,7 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 173215
+    "bytes": 173190
   },
   {
     "copa": "FA Vase",
@@ -51,25 +51,29 @@
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
     "status": 200,
-    "bytes": 154395
+    "bytes": 160908
   },
   {
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
-    "jogos_parseados": 0,
-    "amostra": []
+    "jogos_parseados": 8,
+    "amostra": [
+      "2027-01-17 13:00 Home Bargains v Hartlepool AFC Supporters @ ",
+      "2027-01-17 13:00 FC Childwall v Custys @ ",
+      "2027-01-17 13:00 Southside Athletico v Sileby Athletic @ "
+    ]
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139300
+    "bytes": 139341
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 177293
+    "bytes": 177268
   },
   {
     "copa": "Women's FA Cup",
@@ -85,7 +89,7 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 176400
+    "bytes": 176375
   },
   {
     "copa": "FA Youth Cup",
