@@ -1,40 +1,8 @@
 {
-  "gerado_em": "2026-12-06T20:28:10",
+  "gerado_em": "2026-12-08T01:54:04",
   "dias_verificados": 61,
   "total_eventos_lidos_nos_paises_alvo": 0,
   "dias_com_erro": [
-    {
-      "data": "2026-12-06",
-      "debug": {
-        "tentativa_1": {
-          "formato": "2026-12-06",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-06' does not match format '%d-%m-%Y'"
-        },
-        "tentativa_2": {
-          "formato": "06-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
-        }
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "debug": {
-        "tentativa_1": {
-          "formato": "2026-12-07",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-07' does not match format '%d-%m-%Y'"
-        },
-        "tentativa_2": {
-          "formato": "07-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
-        }
-      }
-    },
     {
       "data": "2026-12-08",
       "debug": {
@@ -978,39 +946,41 @@
           "amostra_bruta": "{}"
         }
       }
+    },
+    {
+      "data": "2027-02-05",
+      "debug": {
+        "tentativa_1": {
+          "formato": "2027-02-05",
+          "status": 500,
+          "body": "Issue accurs: time data '2027-02-05' does not match format '%d-%m-%Y'"
+        },
+        "tentativa_2": {
+          "formato": "05-02-2027",
+          "status": 200,
+          "chaves_raiz": [],
+          "amostra_bruta": "{}"
+        }
+      }
+    },
+    {
+      "data": "2027-02-06",
+      "debug": {
+        "tentativa_1": {
+          "formato": "2027-02-06",
+          "status": 500,
+          "body": "Issue accurs: time data '2027-02-06' does not match format '%d-%m-%Y'"
+        },
+        "tentativa_2": {
+          "formato": "06-02-2027",
+          "status": 200,
+          "chaves_raiz": [],
+          "amostra_bruta": "{}"
+        }
+      }
     }
   ],
   "debug_amostra": [
-    {
-      "data": "2026-12-06",
-      "tentativa_1": {
-        "formato": "2026-12-06",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-06' does not match format '%d-%m-%Y'"
-      },
-      "tentativa_2": {
-        "formato": "06-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
-      },
-      "n_leagues": 0
-    },
-    {
-      "data": "2026-12-07",
-      "tentativa_1": {
-        "formato": "2026-12-07",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-07' does not match format '%d-%m-%Y'"
-      },
-      "tentativa_2": {
-        "formato": "07-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
-      },
-      "n_leagues": 0
-    },
     {
       "data": "2026-12-08",
       "tentativa_1": {
@@ -1890,6 +1860,36 @@
       },
       "tentativa_2": {
         "formato": "04-02-2027",
+        "status": 200,
+        "chaves_raiz": [],
+        "amostra_bruta": "{}"
+      },
+      "n_leagues": 0
+    },
+    {
+      "data": "2027-02-05",
+      "tentativa_1": {
+        "formato": "2027-02-05",
+        "status": 500,
+        "body": "Issue accurs: time data '2027-02-05' does not match format '%d-%m-%Y'"
+      },
+      "tentativa_2": {
+        "formato": "05-02-2027",
+        "status": 200,
+        "chaves_raiz": [],
+        "amostra_bruta": "{}"
+      },
+      "n_leagues": 0
+    },
+    {
+      "data": "2027-02-06",
+      "tentativa_1": {
+        "formato": "2027-02-06",
+        "status": 500,
+        "body": "Issue accurs: time data '2027-02-06' does not match format '%d-%m-%Y'"
+      },
+      "tentativa_2": {
+        "formato": "06-02-2027",
         "status": 200,
         "chaves_raiz": [],
         "amostra_bruta": "{}"
