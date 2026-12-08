@@ -13,7 +13,7 @@
     "url": "",
     "extra": "status=Jugado; placar=0-0",
     "id": "324e8941880cdcb3",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -29,7 +29,7 @@
     "url": "",
     "extra": "status=Jugado; placar=3-1",
     "id": "c184910de9a28023",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -45,7 +45,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "2e9f489e53bd8aba",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -61,7 +61,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "300d6afec431607e",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -77,13 +77,13 @@
     "url": "",
     "extra": "status=Jugado; placar=4-4",
     "id": "72ce08adc94cb0b4",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
     "competicao": "Peru - Liga 2",
     "data": "2026-12-08",
-    "hora": "19:30",
+    "hora": "20:30",
     "mandante": "Mannucci",
     "visitante": "U. Comercio",
     "pais": "Peru",
@@ -92,8 +92,8 @@
     "rodada": "Repechaje",
     "url": "",
     "extra": "status=Por jugar",
-    "id": "9eee7101155dfaea",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "id": "92bf76e8d0f389c7",
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -109,7 +109,7 @@
     "url": "",
     "extra": "status=Jugado; placar=1-0",
     "id": "9718c1784e53b0c5",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -123,25 +123,9 @@
     "estadio": "",
     "rodada": "Final",
     "url": "",
-    "extra": "status=Por jugar",
+    "extra": "status=Jugado; placar=4-1",
     "id": "7094f024662fb958",
-    "atualizado_em": "2026-12-06T21:09:12"
-  },
-  {
-    "fonte": "FUTBOLPERUANO",
-    "competicao": "Peru - Liga 3",
-    "data": "2026-12-02",
-    "hora": "11:00",
-    "mandante": "S. Cristal",
-    "visitante": "Alianza Lima",
-    "pais": "Peru",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Semifinales",
-    "url": "",
-    "extra": "status=Jugado; placar=0-1",
-    "id": "f6a6f46ed0c5421c",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -157,7 +141,7 @@
     "url": "",
     "extra": "status=Jugado; placar=1-1",
     "id": "83f1a918271837d3",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -171,9 +155,9 @@
     "estadio": "",
     "rodada": "Semifinales",
     "url": "",
-    "extra": "status=En juego; placar=1-0",
+    "extra": "status=Jugado; placar=2-0",
     "id": "00213f22e72f3e46",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -187,8 +171,24 @@
     "estadio": "",
     "rodada": "Semifinales",
     "url": "",
-    "extra": "status=En juego; placar=0-0",
+    "extra": "status=Jugado; placar=1-0",
     "id": "68b061bdd4852e82",
-    "atualizado_em": "2026-12-06T21:09:12"
+    "atualizado_em": "2026-12-08T02:51:18"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-09",
+    "hora": "15:00",
+    "mandante": "Ecosem",
+    "visitante": "Alianza Lima",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Final",
+    "url": "",
+    "extra": "status=Por jugar",
+    "id": "5ba94de754b0c823",
+    "atualizado_em": "2026-12-08T02:51:18"
   }
 ]
