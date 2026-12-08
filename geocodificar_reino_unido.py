@@ -63,7 +63,10 @@ PAIS_OSM = {
 LAT_MIN, LAT_MAX, LNG_MIN, LNG_MAX = 49.8, 61.0, -11.0, 2.0
 DIST_MAX_KM = 40
 # Fontes cujas linhas trazem o campo do mandante em "estadio".
-FONTES_COM_CAMPO = {"Full-Time", "LSL", "MSL"}
+FONTES_COM_CAMPO = {"Full-Time", "LSL", "MSL", "Premier League"}
+# Fontes cujo campo e confiavel mesmo longe da cidade do nome do clube (o
+# sub-21 do Tottenham joga em Stevenage, o do Wolves em Kidderminster).
+FONTES_CAMPO_OFICIAL = {"Premier League"}
 # Ligas regionais irlandesas: o pino tem de cair na regiao da liga (centro, raio
 # em km). Nomes de clube como "Crofton Celtic" ou "College Corinthians" acham
 # lugares homonimos do outro lado do pais.
@@ -192,7 +195,7 @@ def ler_mandantes() -> dict[str, dict]:
             campo = r["estadio"] + (f" - {r['cidade']}" if r.get("cidade") and r["cidade"] not in r["estadio"] else "")
             info["estadios"][campo] = info["estadios"].get(campo, 0) + 1
         # LSL: cidade do campo (plano B quando o campo nao e achado).
-        if r.get("fonte") == "LSL" and r.get("cidade"):
+        if r.get("fonte") in ("LSL", "Premier League") and r.get("cidade"):
             info["cidades"][r["cidade"]] = info["cidades"].get(r["cidade"], 0) + 1
         # A LSL (FAI Connect) informa as coordenadas do campo.
         mlat = re.search(r"campo_lat=(-?[\d.]+)", extra)
@@ -246,13 +249,20 @@ def main() -> None:
             campo = max(t["estadios"], key=t["estadios"].get)
             q_campo = re.sub(r"\(.*?\)", " ", campo).replace(" - ", ", ").strip(" ,")
             achou = geo.buscar(q_campo, pais, t["condado"], cidade=False)
-            lugar = lugar_do_nome(t["time"])
+            if t["fontes"] & FONTES_CAMPO_OFICIAL:
+                # Campo oficial ("Rush Green - London"): confere contra a cidade
+                # do proprio campo, nao a do nome do clube.
+                lugar = campo.split(" - ")[-1] if " - " in campo else ""
+                raio = 25
+            else:
+                lugar = lugar_do_nome(t["time"])
+                raio = 12
             cid = geo.buscar(lugar, pais, t["condado"]) if lugar else None
             if cid is None and lugar and " " in lugar:
                 cid = geo.buscar(lugar.split(" ")[0], pais, t["condado"])
             # Nome de campo se repete ("Miller Park", "King George V"): so aceita
-            # perto da cidade do clube.
-            if achou and (cid is None or dist_km((achou[0], achou[1]), (cid[0], cid[1])) <= 12):
+            # perto da cidade do clube (ou da cidade informada do campo).
+            if achou and (cid is None or dist_km((achou[0], achou[1]), (cid[0], cid[1])) <= raio):
                 ponto = {"lat": achou[0], "lng": achou[1], "local": campo, "fonte": "campo"}
         if ponto is None and t["cidades"]:
             cidade = max(t["cidades"], key=t["cidades"].get)

@@ -75,9 +75,9 @@ TORNEIOS = [
     (1044, INGLATERRA, "Women's Super League", "feminino"),
     (10553, INGLATERRA, "Women's Super League 2", "feminino"),
     (11667, INGLATERRA, "FA Women's League Cup", "feminino"),
-    # Sub-21 das academias (Premier League 2) e a copa dela.
-    (1129, INGLATERRA, "Premier League 2", "reservas"),
-    (1592, INGLATERRA, "Premier League Cup", "reservas"),
+    # Sub-21 e sub-18 (Premier League 2, U18 Premier League, PDL e copas) vem
+    # do site oficial da Premier League, com o campo de cada jogo
+    # (scrap_premier_league_base.py).
     # Women's FA Cup e FA Youth Cup vem do scrap_thefa_copas.py (site da FA,
     # com estadio); o SofaScore so cobre as fases finais.
     # Escocia - SPFL + copas (Highland/Lowland e abaixo: NonLeagueHQ)
@@ -209,32 +209,6 @@ def para_local(ts: int) -> datetime:
     return dt.astimezone(FUSO_UK) if FUSO_UK else dt
 
 
-# O SofaScore nao informa o campo de cada jogo, so o "estadio do time", e nos
-# sub-21 (Premier League 2) ele costuma ser o estadio do time principal, onde
-# eles quase nunca jogam. Campos confirmados pelos clubes para 2026/27 entram
-# fixos aqui (id do time no SofaScore); os estadios principais sao omitidos
-# do nome do campo (o pino continua na cidade do clube).
-VENUE_FIXO = {
-    "36544": {"estadio": "Joie Stadium", "cidade": "Manchester", "lat": 53.48473, "lng": -2.19394},   # Manchester City U21
-    "77865": {"estadio": "Lamex Stadium", "cidade": "Stevenage", "lat": 51.88983, "lng": -0.19372},   # Tottenham U21 (Stevenage FC)
-    # Liverpool joga na Academia de Kirkby, nao em Prenton Park (liverpoolfc.com).
-    "36556": {"estadio": "Kirkby Academy", "cidade": "Kirkby", "lat": 53.48320, "lng": -2.86740},
-    "110507": {"estadio": "Leicester City Training Ground", "cidade": "Seagrave", "lat": 52.74365, "lng": -1.07539},
-    "36546": {"estadio": "Eppleton Colliery Welfare Ground", "cidade": "Hetton-le-Hole", "lat": 54.82050, "lng": -1.44950},  # Sunderland U21 (pino aprox.)
-    "36552": {"estadio": "Rush Green Stadium", "cidade": "Romford", "lat": 51.56507, "lng": 0.16212},  # West Ham U21
-    "457809": {"estadio": "Wheatsheaf Park", "cidade": "Staines", "lat": 51.41973, "lng": -0.50204},  # Brentford U21
-    "54367": {"estadio": "Avant Training Centre", "cidade": "Colney", "lat": 52.61536, "lng": 1.20783},  # Norwich U21
-}
-ESTADIOS_PRINCIPAIS = {
-    "Villa Park", "American Express Stadium", "Turf Moor", "Selhurst Park", "Pride Park Stadium",
-    "Craven Cottage", "Elland Road", "King Power Stadium", "Riverside", "Carrow Road", "City Ground",
-    "Select Car Leasing Stadium", "St. Mary's Stadium", "London Stadium",
-    "St. Andrew's @ Knighthead Park", "Etihad Stadium", "White Hart Lane", "Tottenham Hotspur Stadium",
-    "Old Trafford", "Anfield", "Emirates Stadium", "Stamford Bridge", "St. James' Park", "Molineux Stadium",
-    "Goodison Park", "Hill Dickinson Stadium", "Stadium of Light", "Vitality Stadium", "Gtech Community Stadium",
-}
-
-
 def evento_para_jogo(ev: dict, pais: str, competicao: str, venues: dict, categoria: str = "") -> Jogo | None:
     home = ev.get("homeTeam") or {}
     away = ev.get("awayTeam") or {}
@@ -272,8 +246,6 @@ def evento_para_jogo(ev: dict, pais: str, competicao: str, venues: dict, categor
         rodada = ""
 
     venue = venues.get(str(home.get("id"))) or {}
-    if categoria == "reservas" and venue.get("estadio") in ESTADIOS_PRINCIPAIS:
-        venue = {**venue, "estadio": ""}
     slug = ev.get("slug", "")
     url = f"https://www.sofascore.com/football/match/{slug}/{ev.get('customId', '')}#id:{ev.get('id')}" if slug else ""
 
@@ -325,7 +297,6 @@ def main() -> None:
         venues: dict = json.loads(CACHE_VENUES.read_text(encoding="utf-8"))
     except Exception:
         venues = {}
-    venues.update(VENUE_FIXO)
 
     eventos_por_torneio: list[tuple[str, str, str, list[dict]]] = []
     debug: dict[str, dict] = {}

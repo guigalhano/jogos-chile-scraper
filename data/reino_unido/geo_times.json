@@ -2069,11 +2069,17 @@
 "lng": -0.1084,
 "local": "Emirates Stadium"
 },
+"Inglaterra|Arsenal U18": {
+"fonte": "cidade",
+"lat": 51.69227,
+"lng": -0.28127,
+"local": "Shenley"
+},
 "Inglaterra|Arsenal U21": {
-"fonte": "sofascore",
-"lat": 51.66203,
-"lng": -0.27244,
-"local": "Meadow Park"
+"fonte": "cidade",
+"lat": 51.65553,
+"lng": -0.27641,
+"local": "Borehamwood"
 },
 "Inglaterra|Arundel": {
 "fonte": "nome",
@@ -2159,11 +2165,17 @@
 "lng": -1.88504,
 "local": "Villa Park"
 },
+"Inglaterra|Aston Villa U18": {
+"fonte": "campo",
+"lat": 52.57082,
+"lng": -1.71786,
+"local": "Bodymoor Heath Training Ground"
+},
 "Inglaterra|Aston Villa U21": {
-"fonte": "sofascore",
-"lat": 52.50913,
-"lng": -1.88504,
-"local": "Villa Park"
+"fonte": "campo",
+"lat": 52.57082,
+"lng": -1.71786,
+"local": "Bodymoor Heath Training Ground"
 },
 "Inglaterra|Aston Villa|FA": {
 "fonte": "nome",
@@ -2422,6 +2434,18 @@
 "lat": 53.73995,
 "lng": -1.6717,
 "local": "Oakwell Ground"
+},
+"Inglaterra|Barnsley U18": {
+"fonte": "cidade",
+"lat": 53.55277,
+"lng": -1.48278,
+"local": "Barnsley"
+},
+"Inglaterra|Barnsley U21": {
+"fonte": "cidade",
+"lat": 53.55277,
+"lng": -1.48278,
+"local": "Barnsley"
 },
 "Inglaterra|Barnstaple Town": {
 "fonte": "nome",
@@ -2753,11 +2777,17 @@
 "lng": -1.85184,
 "local": "Birmingham"
 },
-"Inglaterra|Birmingham City U21": {
+"Inglaterra|Birmingham City U18": {
 "fonte": "cidade",
 "lat": 52.4949,
 "lng": -1.85184,
 "local": "Birmingham"
+},
+"Inglaterra|Birmingham City U21": {
+"fonte": "cidade",
+"lat": 52.41302,
+"lng": -1.77689,
+"local": "Solihull"
 },
 "Inglaterra|Birmingham City W.F.C.": {
 "fonte": "sofascore",
@@ -2861,13 +2891,19 @@
 "lng": -2.48922,
 "local": "Ewood Park"
 },
-"Inglaterra|Blackburn Rovers|FA": {
-"fonte": "nome",
-"lat": 53.74933,
-"lng": -2.48406,
-"local": "Blackburn"
+"Inglaterra|Blackburn Rovers U18": {
+"fonte": "cidade",
+"lat": 53.82411,
+"lng": -2.45644,
+"local": "Brockhall Village"
 },
-"Inglaterra|Blackburn U21": {
+"Inglaterra|Blackburn Rovers U21": {
+"fonte": "cidade",
+"lat": 53.69048,
+"lng": -2.69913,
+"local": "Leyland"
+},
+"Inglaterra|Blackburn Rovers|FA": {
 "fonte": "nome",
 "lat": 53.74933,
 "lng": -2.48406,
@@ -2993,11 +3029,17 @@
 "lng": -2.53566,
 "local": "Toughsheet Community Stadium "
 },
+"Inglaterra|Bolton Wanderers U18": {
+"fonte": "cidade",
+"lat": 53.57664,
+"lng": -2.49527,
+"local": "Lostock"
+},
 "Inglaterra|Bolton Wanderers U21": {
-"fonte": "nome",
-"lat": 53.57829,
-"lng": -2.43004,
-"local": "Bolton"
+"fonte": "cidade",
+"lat": 53.57664,
+"lng": -2.49527,
+"local": "Lostock"
 },
 "Inglaterra|Bolton Wanderers|FA": {
 "fonte": "nome",
@@ -3089,11 +3131,17 @@
 "lng": -1.87991,
 "local": "Bournemouth"
 },
-"Inglaterra|Bournemouth U21": {
-"fonte": "nome",
+"Inglaterra|Bournemouth U18": {
+"fonte": "cidade",
 "lat": 50.72015,
 "lng": -1.87991,
 "local": "Bournemouth"
+},
+"Inglaterra|Bournemouth U21": {
+"fonte": "cidade",
+"lat": 50.79952,
+"lng": -1.98734,
+"local": "Wimborne"
 },
 "Inglaterra|Bournemouth|NonLeagueHQ": {
 "fonte": "nome",
@@ -3197,11 +3245,17 @@
 "lng": -0.28898,
 "local": "Brentford Community Stadium"
 },
-"Inglaterra|Brentford U21": {
-"fonte": "sofascore",
+"Inglaterra|Brentford U18": {
+"fonte": "campo",
 "lat": 51.41973,
 "lng": -0.50204,
-"local": "Wheatsheaf Park"
+"local": "Wheatsheaf Park - Staines"
+},
+"Inglaterra|Brentford U21": {
+"fonte": "campo",
+"lat": 51.41973,
+"lng": -0.50204,
+"local": "Wheatsheaf Park - Staines"
 },
 "Inglaterra|Brentford Women": {
 "fonte": "nome",
@@ -3287,17 +3341,23 @@
 "lng": -0.06881,
 "local": "Falmer"
 },
-"Inglaterra|Brighton & Hove Albion U21": {
-"fonte": "sofascore",
-"lat": 50.86155,
-"lng": -0.08369,
-"local": "American Express Stadium"
-},
 "Inglaterra|Brighton Electricity": {
 "fonte": "nome",
 "lat": 50.82146,
 "lng": -0.14006,
 "local": "Brighton"
+},
+"Inglaterra|Brighton and Hove Albion U18": {
+"fonte": "cidade",
+"lat": 50.82587,
+"lng": -0.32255,
+"local": "Lancing"
+},
+"Inglaterra|Brighton and Hove Albion U21": {
+"fonte": "cidade",
+"lat": 50.82587,
+"lng": -0.32255,
+"local": "Lancing"
 },
 "Inglaterra|Brimscombe & Thrupp": {
 "fonte": "nome",
@@ -3322,6 +3382,18 @@
 "lat": 51.43987,
 "lng": -2.62034,
 "local": "Ashton Gate"
+},
+"Inglaterra|Bristol City U18": {
+"fonte": "cidade",
+"lat": 51.44022,
+"lng": -2.69151,
+"local": "Failand"
+},
+"Inglaterra|Bristol City U21": {
+"fonte": "cidade",
+"lat": 51.44022,
+"lng": -2.69151,
+"local": "Failand"
 },
 "Inglaterra|Bristol City WFC": {
 "fonte": "cidade",
@@ -3539,11 +3611,17 @@
 "lng": -2.24392,
 "local": "Burnley"
 },
+"Inglaterra|Burnley U18": {
+"fonte": "cidade",
+"lat": 53.79073,
+"lng": -2.24392,
+"local": "Burnley"
+},
 "Inglaterra|Burnley U21": {
-"fonte": "sofascore",
-"lat": 53.78936,
-"lng": -2.22989,
-"local": "Turf Moor"
+"fonte": "cidade",
+"lat": 53.69048,
+"lng": -2.69913,
+"local": "Leyland"
 },
 "Inglaterra|Burnley|FA": {
 "fonte": "nome",
@@ -3568,6 +3646,12 @@
 "lat": 52.80274,
 "lng": -1.62992,
 "local": "Burton upon Trent"
+},
+"Inglaterra|Burton Albion U18": {
+"fonte": "campo",
+"lat": 52.75886,
+"lng": -1.24266,
+"local": "Loughborough University Stadium"
 },
 "Inglaterra|Burton Park Wanderers": {
 "fonte": "nome",
@@ -3821,11 +3905,17 @@
 "lng": 0.03616,
 "local": "The Valley"
 },
+"Inglaterra|Charlton Athletic U18": {
+"fonte": "cidade",
+"lat": 51.50745,
+"lng": -0.12777,
+"local": "London"
+},
 "Inglaterra|Charlton Athletic U21": {
-"fonte": "nome",
-"lat": 51.48261,
-"lng": 0.03654,
-"local": "Charlton"
+"fonte": "campo",
+"lat": 51.43662,
+"lng": 0.2303,
+"local": "Princes Park - Dartford"
 },
 "Inglaterra|Charlton Athletic WFC": {
 "fonte": "cidade",
@@ -3923,11 +4013,17 @@
 "lng": -0.50204,
 "local": "Wheatsheaf Park"
 },
+"Inglaterra|Chelsea U18": {
+"fonte": "cidade",
+"lat": 51.48886,
+"lng": -0.16538,
+"local": "Chelsea"
+},
 "Inglaterra|Chelsea U21": {
-"fonte": "sofascore",
-"lat": 51.24831,
-"lng": -0.75492,
-"local": "Recreation Ground"
+"fonte": "campo",
+"lat": 51.40513,
+"lng": -0.28196,
+"local": "Kingsmeadow - Kingston upon Thames"
 },
 "Inglaterra|Chelsea|FA": {
 "fonte": "nome",
@@ -4271,6 +4367,18 @@
 "lng": 0.89765,
 "local": "Jobserve Community Stadium"
 },
+"Inglaterra|Colchester United U18": {
+"fonte": "campo",
+"lat": 51.81606,
+"lng": 0.73667,
+"local": "Florence Park - Colchester"
+},
+"Inglaterra|Colchester United U21": {
+"fonte": "campo",
+"lat": 51.81606,
+"lng": 0.73667,
+"local": "Florence Park - Colchester"
+},
 "Inglaterra|Colchester United|FA": {
 "fonte": "nome",
 "lat": 51.88969,
@@ -4409,11 +4517,17 @@
 "lng": -1.49702,
 "local": "Coventry Building Society Arena"
 },
+"Inglaterra|Coventry City U18": {
+"fonte": "campo",
+"lat": 52.3924,
+"lng": -1.47122,
+"local": "The Alan Higgs Centre - Coventry"
+},
 "Inglaterra|Coventry City U21": {
-"fonte": "sofascore",
-"lat": 52.44816,
-"lng": -1.49702,
-"local": "Coventry Building Society Arena"
+"fonte": "campo",
+"lat": 52.3924,
+"lng": -1.47122,
+"local": "The Alan Higgs Centre - Coventry"
 },
 "Inglaterra|Coventry City|FA": {
 "fonte": "nome",
@@ -4637,11 +4751,17 @@
 "lng": -0.08525,
 "local": "Selhurst Park"
 },
+"Inglaterra|Crystal Palace U18": {
+"fonte": "cidade",
+"lat": 51.40709,
+"lng": -0.03032,
+"local": "Beckenham"
+},
 "Inglaterra|Crystal Palace U21": {
-"fonte": "sofascore",
-"lat": 51.39824,
-"lng": -0.08525,
-"local": "Selhurst Park"
+"fonte": "cidade",
+"lat": 51.35744,
+"lng": -0.17361,
+"local": "Sutton"
 },
 "Inglaterra|Crystal Palace|FA": {
 "fonte": "nome",
@@ -4817,11 +4937,17 @@
 "lng": -1.44832,
 "local": "Pride Park Stadium"
 },
+"Inglaterra|Derby County U18": {
+"fonte": "cidade",
+"lat": 52.91422,
+"lng": -1.47199,
+"local": "Derby"
+},
 "Inglaterra|Derby County U21": {
-"fonte": "sofascore",
-"lat": 52.91495,
-"lng": -1.44832,
-"local": "Pride Park Stadium"
+"fonte": "campo",
+"lat": 52.89661,
+"lng": -1.25479,
+"local": "Grange Park - Long Eaton"
 },
 "Inglaterra|Derby County Women": {
 "fonte": "nome",
@@ -5333,11 +5459,17 @@
 "lng": -3.0028,
 "local": "Hill Dickinson Stadium"
 },
+"Inglaterra|Everton U18": {
+"fonte": "campo",
+"lat": 53.35855,
+"lng": -2.81296,
+"local": "Finch Farm - Liverpool"
+},
 "Inglaterra|Everton U21": {
-"fonte": "sofascore",
-"lat": 53.63812,
-"lng": -2.97879,
-"local": "Haig Avenue"
+"fonte": "campo",
+"lat": 53.43869,
+"lng": -2.96642,
+"local": "Goodison Park - Liverpool"
 },
 "Inglaterra|Everton|FA": {
 "fonte": "nome",
@@ -5358,10 +5490,10 @@
 "local": "Exeter"
 },
 "Inglaterra|Exeter City U21": {
-"fonte": "nome",
-"lat": 50.72561,
-"lng": -3.52692,
-"local": "Exeter"
+"fonte": "campo",
+"lat": 50.73073,
+"lng": -3.52112,
+"local": "St James Park - Exeter"
 },
 "Inglaterra|Exeter City Women": {
 "fonte": "nome",
@@ -5627,11 +5759,17 @@
 "lng": -3.00764,
 "local": "Fleetwood"
 },
+"Inglaterra|Fleetwood Town U18": {
+"fonte": "cidade",
+"lat": 52.0155,
+"lng": -0.90538,
+"local": "Thornton"
+},
 "Inglaterra|Fleetwood Town U21": {
-"fonte": "nome",
-"lat": 53.92463,
-"lng": -3.00764,
-"local": "Fleetwood"
+"fonte": "cidade",
+"lat": 52.0155,
+"lng": -0.90538,
+"local": "Thornton"
 },
 "Inglaterra|Fleetwood Town|FA": {
 "fonte": "nome",
@@ -5765,11 +5903,17 @@
 "lng": -0.20681,
 "local": "Fulham"
 },
+"Inglaterra|Fulham U18": {
+"fonte": "campo",
+"lat": 51.39099,
+"lng": -0.2489,
+"local": "Motspur Park - London"
+},
 "Inglaterra|Fulham U21": {
-"fonte": "sofascore",
-"lat": 51.47492,
-"lng": -0.22174,
-"local": "Craven Cottage"
+"fonte": "campo",
+"lat": 51.39099,
+"lng": -0.2489,
+"local": "Motspur Park - London"
 },
 "Inglaterra|Fulham Women": {
 "fonte": "nome",
@@ -5862,10 +6006,10 @@
 "local": "Gillingham"
 },
 "Inglaterra|Gillingham U21": {
-"fonte": "nome",
-"lat": 51.38717,
-"lng": 0.54616,
-"local": "Gillingham"
+"fonte": "campo",
+"lat": 51.38423,
+"lng": 0.56097,
+"local": "Priestfield Stadium - Gillingham"
 },
 "Inglaterra|Glapwell": {
 "fonte": "nome",
@@ -6989,8 +7133,14 @@
 "lng": -1.78416,
 "local": "Accu Stadium"
 },
+"Inglaterra|Huddersfield Town U18": {
+"fonte": "cidade",
+"lat": 53.64666,
+"lng": -1.78225,
+"local": "Huddersfield"
+},
 "Inglaterra|Huddersfield Town U21": {
-"fonte": "nome",
+"fonte": "cidade",
 "lat": 53.64666,
 "lng": -1.78225,
 "local": "Huddersfield"
@@ -7006,6 +7156,18 @@
 "lat": 53.74623,
 "lng": -0.36782,
 "local": "MKM Stadium"
+},
+"Inglaterra|Hull City U18": {
+"fonte": "campo",
+"lat": 53.85012,
+"lng": -0.5036,
+"local": "Bishop Burton College - Hull"
+},
+"Inglaterra|Hull City U21": {
+"fonte": "cidade",
+"lat": 53.71923,
+"lng": -0.50516,
+"local": "North Ferriby"
 },
 "Inglaterra|Hullbridge Sports": {
 "fonte": "nome",
@@ -7145,11 +7307,17 @@
 "lng": 1.14529,
 "local": "Portman Road Stadium"
 },
-"Inglaterra|Ipswich Town U21": {
-"fonte": "nome",
+"Inglaterra|Ipswich Town U18": {
+"fonte": "cidade",
 "lat": 52.05793,
 "lng": 1.15281,
 "local": "Ipswich"
+},
+"Inglaterra|Ipswich Town U21": {
+"fonte": "campo",
+"lat": 52.05728,
+"lng": 1.14585,
+"local": "Portman Road - Ipswich"
 },
 "Inglaterra|Ipswich Town Women": {
 "fonte": "nome",
@@ -7577,11 +7745,17 @@
 "lng": -1.54379,
 "local": "Leeds"
 },
+"Inglaterra|Leeds United U18": {
+"fonte": "campo",
+"lat": 53.91958,
+"lng": -1.33028,
+"local": "Thorp Arch Grange - Leeds"
+},
 "Inglaterra|Leeds United U21": {
-"fonte": "sofascore",
-"lat": 53.77564,
-"lng": -1.57575,
-"local": "Elland Road"
+"fonte": "campo",
+"lat": 53.98429,
+"lng": -1.05274,
+"local": "LNER Community Stadium - York"
 },
 "Inglaterra|Leeds United Women": {
 "fonte": "nome",
@@ -7625,11 +7799,17 @@
 "lng": -1.14234,
 "local": "King Power Stadium"
 },
+"Inglaterra|Leicester City U18": {
+"fonte": "cidade",
+"lat": 52.77239,
+"lng": -1.2078,
+"local": "Loughborough"
+},
 "Inglaterra|Leicester City U21": {
-"fonte": "sofascore",
-"lat": 52.74365,
-"lng": -1.07539,
-"local": "Leicester City Training Ground"
+"fonte": "cidade",
+"lat": 52.77239,
+"lng": -1.2078,
+"local": "Loughborough"
 },
 "Inglaterra|Leicester City|FA": {
 "fonte": "nome",
@@ -7871,11 +8051,17 @@
 "lng": -2.91664,
 "local": "Liverpool"
 },
+"Inglaterra|Liverpool U18": {
+"fonte": "campo",
+"lat": 53.4832,
+"lng": -2.8674,
+"local": "Liverpool Academy"
+},
 "Inglaterra|Liverpool U21": {
-"fonte": "cidade",
-"lat": 54.4461,
-"lng": -1.17044,
-"local": "Kirkby"
+"fonte": "campo",
+"lat": 53.4832,
+"lng": -2.8674,
+"local": "Liverpool Academy"
 },
 "Inglaterra|Liversedge": {
 "fonte": "nome",
@@ -8093,11 +8279,17 @@
 "lng": -0.42303,
 "local": "Luton"
 },
+"Inglaterra|Luton Town U18": {
+"fonte": "campo",
+"lat": 51.87347,
+"lng": -0.40208,
+"local": "The Brache - Luton"
+},
 "Inglaterra|Luton Town U21": {
-"fonte": "sofascore",
-"lat": 51.871,
-"lng": -0.40212,
-"local": "The Brache"
+"fonte": "cidade",
+"lat": 51.65209,
+"lng": -0.08102,
+"local": "Enfield"
 },
 "Inglaterra|Luton Town|FA": {
 "fonte": "nome",
@@ -8285,11 +8477,17 @@
 "lng": -2.20025,
 "local": "Etihad Stadium"
 },
+"Inglaterra|Manchester City U18": {
+"fonte": "campo",
+"lat": 53.48016,
+"lng": -2.1891,
+"local": "City Football Academy - Manchester"
+},
 "Inglaterra|Manchester City U21": {
-"fonte": "sofascore",
-"lat": 53.48473,
-"lng": -2.19394,
-"local": "Joie Stadium"
+"fonte": "campo",
+"lat": 53.48016,
+"lng": -2.1891,
+"local": "City Football Academy - Manchester"
 },
 "Inglaterra|Manchester City|FA": {
 "fonte": "nome",
@@ -8309,11 +8507,17 @@
 "lng": -2.29139,
 "local": "Old Trafford"
 },
+"Inglaterra|Manchester United U18": {
+"fonte": "cidade",
+"lat": 53.42538,
+"lng": -2.38605,
+"local": "Carrington"
+},
 "Inglaterra|Manchester United U21": {
-"fonte": "sofascore",
-"lat": 53.49112,
-"lng": -2.52979,
-"local": "Progress With Unity Stadium"
+"fonte": "cidade",
+"lat": 53.49605,
+"lng": -2.51715,
+"local": "Leigh"
 },
 "Inglaterra|Mangotsfield United": {
 "fonte": "nome",
@@ -8489,11 +8693,17 @@
 "lng": -1.2344,
 "local": "Middlesbrough"
 },
-"Inglaterra|Middlesbrough U21": {
+"Inglaterra|Middlesbrough U18": {
 "fonte": "cidade",
 "lat": 54.57604,
 "lng": -1.2344,
 "local": "Middlesbrough"
+},
+"Inglaterra|Middlesbrough U21": {
+"fonte": "cidade",
+"lat": 54.66408,
+"lng": -1.67529,
+"local": "Bishop Auckland"
 },
 "Inglaterra|Middlesbrough Women": {
 "fonte": "nome",
@@ -8554,6 +8764,18 @@
 "lat": 51.48595,
 "lng": -0.05092,
 "local": "The Den"
+},
+"Inglaterra|Millwall U18": {
+"fonte": "cidade",
+"lat": 51.50745,
+"lng": -0.12777,
+"local": "London"
+},
+"Inglaterra|Millwall U21": {
+"fonte": "cidade",
+"lat": 51.50745,
+"lng": -0.12777,
+"local": "London"
 },
 "Inglaterra|Milton": {
 "fonte": "nome",
@@ -8807,11 +9029,17 @@
 "lng": -1.62187,
 "local": "St James' Park"
 },
+"Inglaterra|Newcastle United U18": {
+"fonte": "campo",
+"lat": 55.00283,
+"lng": -1.5663,
+"local": "Newcastle United Academy - Newcastle upon Tyne"
+},
 "Inglaterra|Newcastle United U21": {
-"fonte": "sofascore",
+"fonte": "cidade",
 "lat": 54.97385,
 "lng": -1.61316,
-"local": "Whitley Park"
+"local": "Newcastle"
 },
 "Inglaterra|Newcastle United WFC": {
 "fonte": "cidade",
@@ -9029,11 +9257,17 @@
 "lng": 1.30932,
 "local": "Carrow Road"
 },
+"Inglaterra|Norwich City U18": {
+"fonte": "cidade",
+"lat": 52.62571,
+"lng": 1.22154,
+"local": "Colney"
+},
 "Inglaterra|Norwich City U21": {
-"fonte": "sofascore",
-"lat": 52.61536,
-"lng": 1.20783,
-"local": "Avant Training Centre"
+"fonte": "cidade",
+"lat": 52.62571,
+"lng": 1.22154,
+"local": "Colney"
 },
 "Inglaterra|Norwich City Women": {
 "fonte": "nome",
@@ -9065,11 +9299,17 @@
 "lng": -1.12633,
 "local": "City Ground"
 },
+"Inglaterra|Nottingham Forest U18": {
+"fonte": "cidade",
+"lat": 52.95342,
+"lng": -1.14965,
+"local": "Nottingham"
+},
 "Inglaterra|Nottingham Forest U21": {
-"fonte": "sofascore",
-"lat": 52.93733,
-"lng": -1.12633,
-"local": "City Ground"
+"fonte": "campo",
+"lat": 52.75886,
+"lng": -1.24266,
+"local": "Loughborough University Stadium"
 },
 "Inglaterra|Nottingham Forest Women": {
 "fonte": "nome",
@@ -9371,6 +9611,18 @@
 "lng": -0.24006,
 "local": "Weston Homes Stadium"
 },
+"Inglaterra|Peterborough United U18": {
+"fonte": "cidade",
+"lat": 52.57258,
+"lng": -0.24273,
+"local": "Peterborough"
+},
+"Inglaterra|Peterborough United U21": {
+"fonte": "cidade",
+"lat": 52.57258,
+"lng": -0.24273,
+"local": "Peterborough"
+},
 "Inglaterra|Peterborough United Women": {
 "fonte": "nome",
 "lat": 52.57258,
@@ -9432,10 +9684,10 @@
 "local": "Home Park"
 },
 "Inglaterra|Plymouth Argyle U21": {
-"fonte": "nome",
-"lat": 50.37141,
-"lng": -4.14245,
-"local": "Plymouth"
+"fonte": "campo",
+"lat": 50.38812,
+"lng": -4.15087,
+"local": "Home Park - Plymouth"
 },
 "Inglaterra|Plymouth Argyle Women": {
 "fonte": "nome",
@@ -9582,10 +9834,10 @@
 "local": "Deepdale"
 },
 "Inglaterra|Preston North End U21": {
-"fonte": "nome",
-"lat": 53.75934,
-"lng": -2.69927,
-"local": "Preston"
+"fonte": "campo",
+"lat": 53.64603,
+"lng": -2.62944,
+"local": "Victory Park - Chorley"
 },
 "Inglaterra|Preston North End Women": {
 "fonte": "nome",
@@ -9623,11 +9875,17 @@
 "lng": -0.23211,
 "local": "Loftus Road Stadium"
 },
+"Inglaterra|Queens Park Rangers U18": {
+"fonte": "campo",
+"lat": 51.48969,
+"lng": -0.40301,
+"local": "TSG Training Centre - Hounslow"
+},
 "Inglaterra|Queens Park Rangers U21": {
-"fonte": "nome",
-"lat": 50.39326,
-"lng": -4.93162,
-"local": "Indian Queens"
+"fonte": "campo",
+"lat": 51.48969,
+"lng": -0.40301,
+"local": "TSG Training Centre - Hounslow"
 },
 "Inglaterra|Queens Park Rangers Women": {
 "fonte": "nome",
@@ -9725,11 +9983,17 @@
 "lng": -0.97007,
 "local": "Reading"
 },
+"Inglaterra|Reading U18": {
+"fonte": "cidade",
+"lat": 51.45642,
+"lng": -0.97007,
+"local": "Reading"
+},
 "Inglaterra|Reading U21": {
-"fonte": "sofascore",
+"fonte": "campo",
 "lat": 51.42233,
 "lng": -0.98312,
-"local": "Select Car Leasing Stadium"
+"local": "Select Car Leasing Stadium - Reading"
 },
 "Inglaterra|Reading|FA": {
 "fonte": "nome",
@@ -10355,11 +10619,17 @@
 "lng": -1.47071,
 "local": "Bramall Lane"
 },
+"Inglaterra|Sheffield United U18": {
+"fonte": "campo",
+"lat": 53.40646,
+"lng": -1.4694,
+"local": "Sheffield United Football Academy"
+},
 "Inglaterra|Sheffield United U21": {
-"fonte": "sofascore",
-"lat": 53.37034,
-"lng": -1.47071,
-"local": "Bramall Lane"
+"fonte": "campo",
+"lat": 53.40646,
+"lng": -1.4694,
+"local": "Sheffield United Football Academy"
 },
 "Inglaterra|Sheffield United Women": {
 "fonte": "sofascore",
@@ -10384,6 +10654,18 @@
 "lat": 53.41138,
 "lng": -1.50063,
 "local": "Hillsborough Stadium"
+},
+"Inglaterra|Sheffield Wednesday U18": {
+"fonte": "campo",
+"lat": 53.40576,
+"lng": -1.38736,
+"local": "Sheffield Hallam University Sports Park"
+},
+"Inglaterra|Sheffield Wednesday U21": {
+"fonte": "cidade",
+"lat": 53.38066,
+"lng": -1.47023,
+"local": "Sheffield"
 },
 "Inglaterra|Sheffield Wednesday|FA": {
 "fonte": "nome",
@@ -10727,11 +11009,17 @@
 "lng": -1.39088,
 "local": "St. Mary's Stadium"
 },
+"Inglaterra|Southampton U18": {
+"fonte": "cidade",
+"lat": 50.90253,
+"lng": -1.40419,
+"local": "Southampton"
+},
 "Inglaterra|Southampton U21": {
-"fonte": "sofascore",
-"lat": 50.90586,
-"lng": -1.39088,
-"local": "St. Mary's Stadium"
+"fonte": "campo",
+"lat": 50.95245,
+"lng": -1.37191,
+"local": "Silverlake Stadium - Eastleigh"
 },
 "Inglaterra|Southend Manor": {
 "fonte": "nome",
@@ -11177,7 +11465,7 @@
 "lng": -2.16024,
 "local": "Stockport"
 },
-"Inglaterra|Stockport County Reserves U21": {
+"Inglaterra|Stockport County U21": {
 "fonte": "nome",
 "lat": 53.4079,
 "lng": -2.16024,
@@ -11243,11 +11531,17 @@
 "lng": -2.17559,
 "local": "bet365 Stadium"
 },
+"Inglaterra|Stoke City U18": {
+"fonte": "cidade",
+"lat": 53.0162,
+"lng": -2.18126,
+"local": "Stoke"
+},
 "Inglaterra|Stoke City U21": {
-"fonte": "sofascore",
+"fonte": "campo",
 "lat": 52.98834,
 "lng": -2.17559,
-"local": "bet365 Stadium"
+"local": "bet365 Stadium - Stoke"
 },
 "Inglaterra|Stoke City Women": {
 "fonte": "nome",
@@ -11411,11 +11705,17 @@
 "lng": -1.38287,
 "local": "Sunderland"
 },
+"Inglaterra|Sunderland U18": {
+"fonte": "campo",
+"lat": 54.94131,
+"lng": -1.39375,
+"local": "Academy of Light - Sunderland"
+},
 "Inglaterra|Sunderland U21": {
-"fonte": "sofascore",
-"lat": 54.8205,
-"lng": -1.4495,
-"local": "Eppleton Colliery Welfare Ground"
+"fonte": "cidade",
+"lat": 54.90585,
+"lng": -1.38287,
+"local": "Sunderland"
 },
 "Inglaterra|Sunderland West End": {
 "fonte": "nome",
@@ -11849,11 +12149,17 @@
 "lng": -0.06615,
 "local": "Tottenham Hotspur Stadium"
 },
-"Inglaterra|Tottenham U21": {
-"fonte": "sofascore",
-"lat": 51.88983,
-"lng": -0.19372,
-"local": "Lamex Stadium"
+"Inglaterra|Tottenham Hotspur U18": {
+"fonte": "campo",
+"lat": 51.67902,
+"lng": -0.06438,
+"local": "Hotspur Way - Enfield"
+},
+"Inglaterra|Tottenham Hotspur U21": {
+"fonte": "cidade",
+"lat": 51.90167,
+"lng": -0.20272,
+"local": "Stevenage"
 },
 "Inglaterra|Totterdown United": {
 "fonte": "nome",
@@ -12329,11 +12635,17 @@
 "lng": -1.96366,
 "local": "The Hawthorns"
 },
+"Inglaterra|West Bromwich Albion U18": {
+"fonte": "cidade",
+"lat": 52.51866,
+"lng": -1.99231,
+"local": "West Bromwich"
+},
 "Inglaterra|West Bromwich Albion U21": {
-"fonte": "sofascore",
-"lat": 52.38436,
-"lng": -2.23848,
-"local": "Aggborough"
+"fonte": "campo",
+"lat": 52.53093,
+"lng": -1.9062,
+"local": "Alexander Stadium - Birmingham"
 },
 "Inglaterra|West Bromwich Albion Women": {
 "fonte": "nome",
@@ -12353,17 +12665,23 @@
 "lng": -0.01662,
 "local": "London Stadium"
 },
-"Inglaterra|West Ham U21": {
-"fonte": "sofascore",
-"lat": 51.56507,
-"lng": 0.16212,
-"local": "Rush Green Stadium"
-},
 "Inglaterra|West Ham United": {
 "fonte": "sofascore",
 "lat": 51.53862,
 "lng": -0.01662,
 "local": "London Stadium"
+},
+"Inglaterra|West Ham United U18": {
+"fonte": "cidade",
+"lat": 51.50745,
+"lng": -0.12777,
+"local": "London"
+},
+"Inglaterra|West Ham United U21": {
+"fonte": "campo",
+"lat": 51.56632,
+"lng": 0.17,
+"local": "Rush Green - London"
 },
 "Inglaterra|West Ham United|FA": {
 "fonte": "nome",
@@ -12568,6 +12886,18 @@
 "lat": 53.54572,
 "lng": -2.62646,
 "local": "The Brick Community Stadium"
+},
+"Inglaterra|Wigan Athletic U18": {
+"fonte": "cidade",
+"lat": 53.54621,
+"lng": -2.63191,
+"local": "Wigan"
+},
+"Inglaterra|Wigan Athletic U21": {
+"fonte": "cidade",
+"lat": 53.54621,
+"lng": -2.63191,
+"local": "Wigan"
 },
 "Inglaterra|Wigan Athletic Women": {
 "fonte": "nome",
@@ -12803,17 +13133,23 @@
 "lng": -2.12757,
 "local": "Wolverhampton"
 },
-"Inglaterra|Wolverhampton U21": {
-"fonte": "sofascore",
-"lat": 52.69732,
-"lng": -2.50155,
-"local": "New Bucks Head"
-},
 "Inglaterra|Wolverhampton W.F.C.": {
 "fonte": "nome",
 "lat": 52.58477,
 "lng": -2.12757,
 "local": "Wolverhampton"
+},
+"Inglaterra|Wolverhampton Wanderers U18": {
+"fonte": "campo",
+"lat": 52.59209,
+"lng": -2.16168,
+"local": "Sir Jack Hayward Training Ground - Wolverhampton"
+},
+"Inglaterra|Wolverhampton Wanderers U21": {
+"fonte": "campo",
+"lat": 52.38048,
+"lng": -2.24274,
+"local": "Aggborough Stadium - Kidderminster"
 },
 "Inglaterra|Wolverhampton Wanderers Women": {
 "fonte": "nome",
@@ -13044,10 +13380,10 @@
 "local": "Adams Park"
 },
 "Inglaterra|Wycombe Wanderers U21": {
-"fonte": "nome",
-"lat": 51.63174,
-"lng": -0.75596,
-"local": "High Wycombe"
+"fonte": "cidade",
+"lat": 51.53447,
+"lng": -0.3205,
+"local": "Perivale"
 },
 "Inglaterra|Wycombe Wanderers|FA": {
 "fonte": "nome",
@@ -15647,6 +15983,18 @@
 "lng": -3.17919,
 "local": "Cardiff"
 },
+"País de Gales|Cardiff City U18": {
+"fonte": "campo",
+"lat": 51.47269,
+"lng": -3.21037,
+"local": "Cardiff International Sports Stadium - Leckwith"
+},
+"País de Gales|Cardiff City U21": {
+"fonte": "campo",
+"lat": 51.47269,
+"lng": -3.21037,
+"local": "Cardiff International Sports Stadium - Leckwith"
+},
 "País de Gales|Cardiff Corinthians": {
 "fonte": "nome",
 "lat": 51.48165,
@@ -16606,6 +16954,18 @@
 "lat": 51.6196,
 "lng": -3.94592,
 "local": "Swansea"
+},
+"País de Gales|Swansea City U18": {
+"fonte": "campo",
+"lat": 51.64746,
+"lng": -3.93267,
+"local": "Landore Training Centre - Swansea"
+},
+"País de Gales|Swansea City U21": {
+"fonte": "campo",
+"lat": 51.64746,
+"lng": -3.93267,
+"local": "Landore Training Centre - Swansea"
 },
 "País de Gales|Taffs Well": {
 "fonte": "nome",
