@@ -77,6 +77,12 @@
   "lat": 53.383384,
   "lng": -2.335228
  },
+ "110507": {
+  "cidade": "Leicester",
+  "estadio": "King Power Stadium",
+  "lat": 52.620397,
+  "lng": -1.142335
+ },
  "1107001": {
   "cidade": "Birmingham",
   "estadio": "Triplex Sports Ground",
@@ -315,6 +321,18 @@
   "cidade": "",
   "estadio": ""
  },
+ "1261251": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "1261252": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "1261415": {
+  "cidade": "",
+  "estadio": ""
+ },
  "1269488": {
   "cidade": "",
   "estadio": ""
@@ -537,6 +555,10 @@
   "lat": 51.889648,
   "lng": -0.193741
  },
+ "133866": {
+  "cidade": "",
+  "estadio": ""
+ },
  "134": {
   "cidade": "Burton upon Trent",
   "estadio": "Pirelli Stadium",
@@ -622,6 +644,18 @@
   "estadio": "Shaw View",
   "lat": 53.4467979,
   "lng": -2.3722628
+ },
+ "169148": {
+  "cidade": "Derby",
+  "estadio": "Pride Park Stadium",
+  "lat": 52.914945,
+  "lng": -1.44832
+ },
+ "169150": {
+  "cidade": "Falmer",
+  "estadio": "American Express Stadium",
+  "lat": 50.8615471,
+  "lng": -0.0836931
  },
  "169724": {
   "cidade": "Craigavon",
@@ -788,6 +822,28 @@
  "201798": {
   "cidade": "",
   "estadio": ""
+ },
+ "202404": {
+  "cidade": "Birmingham",
+  "estadio": "St. Andrew's @ Knighthead Park",
+  "lat": 53.641637,
+  "lng": -2.301317
+ },
+ "202954": {
+  "cidade": "Leeds",
+  "estadio": "Elland Road",
+  "lat": 53.775644,
+  "lng": -1.575748
+ },
+ "203281": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "203540": {
+  "cidade": "Sheffield",
+  "estadio": "Bramall Lane",
+  "lat": 53.370343,
+  "lng": -1.470714
  },
  "206410": {
   "cidade": "Cumbernauld",
@@ -1599,6 +1655,10 @@
   "lat": 52.620397,
   "lng": -1.142335
  },
+ "310802": {
+  "cidade": "",
+  "estadio": ""
+ },
  "313059": {
   "cidade": "",
   "estadio": ""
@@ -1725,6 +1785,10 @@
   "lat": 52.054952,
   "lng": 1.145285
  },
+ "322204": {
+  "cidade": "",
+  "estadio": ""
+ },
  "323955": {
   "cidade": "Swansea",
   "estadio": "Sketty Lane",
@@ -1736,6 +1800,26 @@
   "estadio": "Fahy's Field",
   "lat": null,
   "lng": null
+ },
+ "324738": {
+  "cidade": "Nottingham",
+  "estadio": "City Ground",
+  "lat": 52.93733,
+  "lng": -1.12633
+ },
+ "325681": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "325682": {
+  "cidade": "Coventry",
+  "estadio": "Coventry Building Society Arena",
+  "lat": 52.448158,
+  "lng": -1.497017
+ },
+ "325745": {
+  "cidade": "",
+  "estadio": ""
  },
  "326573": {
   "cidade": "Dartford",
@@ -1806,6 +1890,10 @@
   "estadio": ""
  },
  "334614": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "335099": {
   "cidade": "",
   "estadio": ""
  },
@@ -1929,6 +2017,12 @@
   "lat": 51.358107153382,
   "lng": -1.1358480116303
  },
+ "36380": {
+  "cidade": "Leigh",
+  "estadio": "Progress With Unity Stadium",
+  "lat": 53.491115,
+  "lng": -2.529788
+ },
  "36381": {
   "cidade": "Buxton",
   "estadio": "The Silverlands",
@@ -1940,6 +2034,84 @@
   "estadio": "Meadow Park",
   "lat": 51.662031,
   "lng": -0.27244
+ },
+ "36539": {
+  "cidade": "Aldershot",
+  "estadio": "Recreation Ground",
+  "lat": 51.248313,
+  "lng": -0.75492
+ },
+ "36541": {
+  "cidade": "Birmingham",
+  "estadio": "Villa Park",
+  "lat": 52.509126,
+  "lng": -1.885035
+ },
+ "36543": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "36544": {
+  "cidade": "Manchester",
+  "estadio": "Joie Stadium",
+  "lat": 53.48473,
+  "lng": -2.19394
+ },
+ "36545": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "36546": {
+  "cidade": "",
+  "estadio": ""
+ },
+ "36548": {
+  "cidade": "London",
+  "estadio": "Craven Cottage",
+  "lat": 51.474922,
+  "lng": -0.221745
+ },
+ "36549": {
+  "cidade": "Stoke",
+  "estadio": "bet365 Stadium",
+  "lat": 52.98834,
+  "lng": -2.175592
+ },
+ "36550": {
+  "cidade": "Burnley",
+  "estadio": "Turf Moor",
+  "lat": 53.789355,
+  "lng": -2.229895
+ },
+ "36551": {
+  "cidade": "Telford",
+  "estadio": "New Bucks Head",
+  "lat": 52.697324,
+  "lng": -2.50155
+ },
+ "36552": {
+  "cidade": "London",
+  "estadio": "London Stadium",
+  "lat": 51.538621,
+  "lng": -0.016624
+ },
+ "36553": {
+  "cidade": "Southport",
+  "estadio": "Haig Avenue",
+  "lat": 53.6381177,
+  "lng": -2.978788
+ },
+ "36554": {
+  "cidade": "Borehamwood",
+  "estadio": "Meadow Park",
+  "lat": 51.662031,
+  "lng": -0.27244
+ },
+ "36556": {
+  "cidade": "Wirral",
+  "estadio": "Prenton Park",
+  "lat": 53.373679,
+  "lng": -3.032617
  },
  "36704": {
   "cidade": "Crosby",
@@ -2088,6 +2260,12 @@
   "estadio": "Afoneitha Road",
   "lat": 53.002699,
   "lng": -3.061883
+ },
+ "37483": {
+  "cidade": "Middlesbrough",
+  "estadio": "Riverside",
+  "lat": 33.704769,
+  "lng": -117.175285
  },
  "377765": {
   "cidade": "Limerick",
@@ -2347,6 +2525,18 @@
   "cidade": "",
   "estadio": ""
  },
+ "43510": {
+  "cidade": "Kidderminster",
+  "estadio": "Aggborough",
+  "lat": 52.384359,
+  "lng": -2.238479
+ },
+ "43511": {
+  "cidade": "Newcastle upon Tyne",
+  "estadio": "Whitley Park",
+  "lat": 54.9738474,
+  "lng": -1.6131572
+ },
  "44": {
   "cidade": "Liverpool",
   "estadio": "Anfield",
@@ -2453,6 +2643,10 @@
   "lat": 58.00833,
   "lng": -3.858492
  },
+ "457809": {
+  "cidade": "",
+  "estadio": ""
+ },
  "459718": {
   "cidade": "Tralee",
   "estadio": "Mounthawk Park",
@@ -2543,11 +2737,21 @@
   "cidade": "",
   "estadio": ""
  },
+ "486874": {
+  "cidade": "",
+  "estadio": ""
+ },
  "4875": {
   "cidade": "Crawley",
   "estadio": "Broadfield Stadium",
   "lat": 51.099573,
   "lng": -0.194743
+ },
+ "487810": {
+  "cidade": "Luton",
+  "estadio": "The Brache",
+  "lat": 51.8709954912,
+  "lng": -0.40212077251774
  },
  "488700": {
   "cidade": "",
@@ -2845,6 +3049,12 @@
   "lat": 52.56445,
   "lng": -0.240057
  },
+ "54367": {
+  "cidade": "Norwich",
+  "estadio": "Carrow Road",
+  "lat": 52.622031,
+  "lng": 1.309322
+ },
  "549292": {
   "cidade": "",
   "estadio": ""
@@ -3127,6 +3337,30 @@
   "lat": 51.602636,
   "lng": -0.291708
  },
+ "77865": {
+  "cidade": "Stevenage",
+  "estadio": "Lamex Stadium",
+  "lat": 51.88983,
+  "lng": -0.19372
+ },
+ "77867": {
+  "cidade": "Reading",
+  "estadio": "Select Car Leasing Stadium",
+  "lat": 51.422335,
+  "lng": -0.983124
+ },
+ "77869": {
+  "cidade": "London",
+  "estadio": "Selhurst Park",
+  "lat": 51.398243,
+  "lng": -0.085255
+ },
+ "77871": {
+  "cidade": "Southampton",
+  "estadio": "St. Mary's Stadium",
+  "lat": 50.905862,
+  "lng": -1.390877
+ },
  "78": {
   "cidade": "Carlisle",
   "estadio": "Brunton Park",
@@ -3222,6 +3456,10 @@
   "estadio": "Matchroom Stadium",
   "lat": -0.0135625,
   "lng": 51.5599719
+ },
+ "831452": {
+  "cidade": "",
+  "estadio": ""
  },
  "84": {
   "cidade": "Doncaster",
