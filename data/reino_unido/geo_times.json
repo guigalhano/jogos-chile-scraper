@@ -1679,6 +1679,12 @@
 "lng": -0.58555,
 "local": "Hayden Road"
 },
+"Inglaterra|AFC Rushden & Diamonds|NPL": {
+"fonte": "nome",
+"lat": 52.29116,
+"lng": -0.59882,
+"local": "Rushden"
+},
 "Inglaterra|AFC Rushden & Diamonds|NonLeagueHQ": {
 "fonte": "nome",
 "lat": 52.29116,
@@ -1950,10 +1956,10 @@
 "local": "Moss Lane"
 },
 "Inglaterra|Alvechurch": {
-"fonte": "nome",
-"lat": 52.35071,
-"lng": -1.95791,
-"local": "Alvechurch CP"
+"fonte": "campo",
+"lat": 52.34485,
+"lng": -1.95617,
+"local": "Lye Meadow"
 },
 "Inglaterra|Alvechurch FC": {
 "fonte": "sofascore",
@@ -2020,6 +2026,12 @@
 "lat": 52.67316,
 "lng": -1.1958,
 "local": "Anstey"
+},
+"Inglaterra|Anstey Nomads|Southern League": {
+"fonte": "campo",
+"lat": 52.67514,
+"lng": -1.18153,
+"local": "Cropston Road"
 },
 "Inglaterra|Anstey Town": {
 "fonte": "nome",
@@ -2261,6 +2273,12 @@
 "lng": -2.69554,
 "local": "Avonmouth"
 },
+"Inglaterra|Avro": {
+"fonte": "campo",
+"lat": 53.51864,
+"lng": -2.12177,
+"local": "Vestacare Stadium"
+},
 "Inglaterra|Awsworth Villa": {
 "fonte": "nome",
 "lat": 52.99203,
@@ -2370,10 +2388,10 @@
 "local": "Ball"
 },
 "Inglaterra|Bamber Bridge": {
-"fonte": "nome",
-"lat": 53.72911,
-"lng": -2.6607,
-"local": "Bamber Bridge"
+"fonte": "campo",
+"lat": 53.72705,
+"lng": -2.67798,
+"local": "Irongate"
 },
 "Inglaterra|Banbury United": {
 "fonte": "nome",
@@ -2694,10 +2712,16 @@
 "local": "Bexhill-on-Sea"
 },
 "Inglaterra|Bideford": {
+"fonte": "campo",
+"lat": 51.02323,
+"lng": -4.20885,
+"local": "The Sports Ground"
+},
+"Inglaterra|Biggleswade": {
 "fonte": "nome",
-"lat": 51.01814,
-"lng": -4.20642,
-"local": "Bideford"
+"lat": 52.0882,
+"lng": -0.2589,
+"local": "Biggleswade"
 },
 "Inglaterra|Biggleswade FC": {
 "fonte": "nome",
@@ -2842,6 +2866,18 @@
 "lat": 54.66408,
 "lng": -1.67529,
 "local": "Bishop Auckland"
+},
+"Inglaterra|Bishop's Stortford": {
+"fonte": "nome",
+"lat": 52.49363,
+"lng": -2.99792,
+"local": "Bishop's Castle"
+},
+"Inglaterra|Bishops Cleeve": {
+"fonte": "nome",
+"lat": 52.49363,
+"lng": -2.99792,
+"local": "Bishop's Castle"
 },
 "Inglaterra|Bishops Cleeve Development": {
 "fonte": "nome",
@@ -2992,6 +3028,12 @@
 "lat": 52.56667,
 "lng": -1.81667,
 "local": "Trevor Brown Memorial Ground"
+},
+"Inglaterra|Boldmere St Michael's": {
+"fonte": "nome",
+"lat": 52.54769,
+"lng": -1.84045,
+"local": "Boldmere"
 },
 "Inglaterra|Boldmere St Michaels": {
 "fonte": "nome",
@@ -3204,6 +3246,12 @@
 "local": "Valley Parade"
 },
 "Inglaterra|Bradford City|FA": {
+"fonte": "nome",
+"lat": 53.79442,
+"lng": -1.75192,
+"local": "Bradford"
+},
+"Inglaterra|Bradford Park Avenue": {
 "fonte": "nome",
 "lat": 53.79442,
 "lng": -1.75192,
@@ -4062,10 +4110,10 @@
 "local": "Whaddon Road"
 },
 "Inglaterra|Chertsey Town": {
-"fonte": "nome",
-"lat": 51.3923,
-"lng": -0.50383,
-"local": "Chertsey"
+"fonte": "campo",
+"lat": 51.39303,
+"lng": -0.50633,
+"local": "Alwyns Lane"
 },
 "Inglaterra|Chesham United": {
 "fonte": "sofascore",
@@ -4134,10 +4182,10 @@
 "local": "Chesterfield"
 },
 "Inglaterra|Chichester City": {
-"fonte": "nome",
-"lat": 50.83649,
-"lng": -0.77917,
-"local": "Chichester"
+"fonte": "campo",
+"lat": 50.84298,
+"lng": -0.77718,
+"local": "Oaklands Park"
 },
 "Inglaterra|Chichester City B": {
 "fonte": "nome",
@@ -4464,10 +4512,10 @@
 "local": "Congresbury"
 },
 "Inglaterra|Consett": {
-"fonte": "nome",
-"lat": 54.85188,
-"lng": -1.83337,
-"local": "Consett"
+"fonte": "campo",
+"lat": 54.85029,
+"lng": -1.8238,
+"local": "Belle View Stadium"
 },
 "Inglaterra|Copthorne": {
 "fonte": "nome",
@@ -4482,10 +4530,10 @@
 "local": "Corby"
 },
 "Inglaterra|Corby Town": {
-"fonte": "nome",
-"lat": 52.48773,
-"lng": -0.70327,
-"local": "Corby"
+"fonte": "campo",
+"lat": 52.50678,
+"lng": -0.71687,
+"local": "Steel Park"
 },
 "Inglaterra|Cornard United": {
 "fonte": "nome",
@@ -4828,6 +4876,12 @@
 "lat": 50.85791,
 "lng": -3.39281,
 "local": "Cullompton"
+},
+"Inglaterra|Curzon Ashton": {
+"fonte": "campo",
+"lat": 53.49425,
+"lng": -2.11524,
+"local": "Tameside Stadium"
 },
 "Inglaterra|Cuxton 1991": {
 "fonte": "nome",
@@ -5189,6 +5243,12 @@
 "lng": -0.52093,
 "local": "Dunstable"
 },
+"Inglaterra|Dunston": {
+"fonte": "nome",
+"lat": 54.95393,
+"lng": -1.64594,
+"local": "Dunston"
+},
 "Inglaterra|Dunston UTS": {
 "fonte": "nome",
 "lat": 54.95393,
@@ -5429,6 +5489,12 @@
 "lng": 0.26204,
 "local": "Ely"
 },
+"Inglaterra|Emley": {
+"fonte": "nome",
+"lat": 53.61538,
+"lng": -1.62925,
+"local": "Emley"
+},
 "Inglaterra|Emley AFC": {
 "fonte": "nome",
 "lat": 53.61538,
@@ -5645,6 +5711,12 @@
 "lng": -2.18038,
 "local": "Broadhurst Park"
 },
+"Inglaterra|FC United of Manchester|NPL": {
+"fonte": "nome",
+"lat": 52.59342,
+"lng": -0.2492,
+"local": "New England"
+},
 "Inglaterra|FC United of Manchester|NonLeagueHQ": {
 "fonte": "nome",
 "lat": 52.59342,
@@ -5682,10 +5754,10 @@
 "local": "Falconwood"
 },
 "Inglaterra|Falmouth Town": {
-"fonte": "nome",
-"lat": 50.15522,
-"lng": -5.06883,
-"local": "Falmouth"
+"fonte": "campo",
+"lat": 50.15607,
+"lng": -5.0988,
+"local": "Bickland Park"
 },
 "Inglaterra|Falmouth Town Reserves": {
 "fonte": "nome",
@@ -5981,6 +6053,12 @@
 "lng": -0.7745,
 "local": "The Northolme"
 },
+"Inglaterra|Gainsborough Trinity|NPL": {
+"fonte": "campo",
+"lat": 53.40333,
+"lng": -0.77447,
+"local": "The Kal Group Stadium"
+},
 "Inglaterra|Gainsborough Trinity|NonLeagueHQ": {
 "fonte": "nome",
 "lat": 53.39954,
@@ -6077,6 +6155,12 @@
 "lng": -2.24582,
 "local": "Gloucester"
 },
+"Inglaterra|Gloucester City|Southern League": {
+"fonte": "nome",
+"lat": 51.86537,
+"lng": -2.24582,
+"local": "Gloucester"
+},
 "Inglaterra|Godalming Town": {
 "fonte": "nome",
 "lat": 51.18558,
@@ -6162,10 +6246,10 @@
 "local": "Grangetown"
 },
 "Inglaterra|Grantham Town": {
-"fonte": "nome",
-"lat": 52.91319,
-"lng": -0.6439,
-"local": "Grantham"
+"fonte": "campo",
+"lat": 52.90575,
+"lng": -0.66684,
+"local": "South Kesteven Stadium"
 },
 "Inglaterra|Grays Athletic": {
 "fonte": "nome",
@@ -6294,10 +6378,10 @@
 "local": "Guisborough"
 },
 "Inglaterra|Guiseley": {
-"fonte": "nome",
-"lat": 53.87483,
-"lng": -1.70751,
-"local": "Guiseley"
+"fonte": "campo",
+"lat": 53.87727,
+"lng": -1.71933,
+"local": "Nethermoor Park"
 },
 "Inglaterra|Guiseley AFC": {
 "fonte": "sofascore",
@@ -6354,6 +6438,12 @@
 "local": "Halesowen"
 },
 "Inglaterra|Halesowen Town|NonLeagueHQ": {
+"fonte": "nome",
+"lat": 52.44921,
+"lng": -2.05146,
+"local": "Halesowen"
+},
+"Inglaterra|Halesowen Town|Southern League": {
 "fonte": "nome",
 "lat": 52.44921,
 "lng": -2.05146,
@@ -6485,11 +6575,17 @@
 "lng": -0.33816,
 "local": "Hanwell"
 },
-"Inglaterra|Hanworth Villa": {
+"Inglaterra|Hanwell Town|Southern League": {
 "fonte": "nome",
-"lat": 51.43485,
-"lng": -0.39036,
-"local": "Hanworth"
+"lat": 51.50898,
+"lng": -0.33816,
+"local": "Hanwell"
+},
+"Inglaterra|Hanworth Villa": {
+"fonte": "campo",
+"lat": 51.43339,
+"lng": -0.39609,
+"local": "Rectory Meadow"
 },
 "Inglaterra|Harborough Town": {
 "fonte": "nome",
@@ -6522,10 +6618,10 @@
 "local": "Harefield"
 },
 "Inglaterra|Haringey Borough": {
-"fonte": "nome",
-"lat": 51.58794,
-"lng": -0.10544,
-"local": "London Borough of Haringey"
+"fonte": "campo",
+"lat": 51.60547,
+"lng": -0.09348,
+"local": "Coles Park"
 },
 "Inglaterra|Haringey Borough Women's": {
 "fonte": "nome",
@@ -6652,6 +6748,12 @@
 "lat": 51.30784,
 "lng": -0.89094,
 "local": "Hartley Wintney"
+},
+"Inglaterra|Hartpury FC": {
+"fonte": "campo",
+"lat": 51.90492,
+"lng": -2.31028,
+"local": "Hartpury House"
 },
 "Inglaterra|Hartpury University": {
 "fonte": "nome",
@@ -6918,10 +7020,10 @@
 "local": "Hertford"
 },
 "Inglaterra|Hertford Town": {
-"fonte": "nome",
-"lat": 51.79574,
-"lng": -0.07852,
-"local": "Hertford"
+"fonte": "campo",
+"lat": 51.79021,
+"lng": -0.09537,
+"local": "Hertingfordbury Park"
 },
 "Inglaterra|Heybridge Swifts": {
 "fonte": "nome",
@@ -7487,6 +7589,12 @@
 "lng": -0.728,
 "local": "Kettering"
 },
+"Inglaterra|Kettering Town|Southern League": {
+"fonte": "nome",
+"lat": 52.39942,
+"lng": -0.728,
+"local": "Kettering"
+},
 "Inglaterra|Keynsham Town": {
 "fonte": "nome",
 "lat": 51.41518,
@@ -7931,6 +8039,12 @@
 "lng": 1.57643,
 "local": "Leiston"
 },
+"Inglaterra|Leiston|Southern League": {
+"fonte": "nome",
+"lat": 52.20648,
+"lng": 1.57643,
+"local": "Leiston"
+},
 "Inglaterra|Letchworth Garden City Eagles": {
 "fonte": "nome",
 "lat": 51.9795,
@@ -8106,10 +8220,10 @@
 "local": "Liverpool Academy"
 },
 "Inglaterra|Liversedge": {
-"fonte": "nome",
-"lat": 53.71253,
-"lng": -1.69426,
-"local": "Liversedge"
+"fonte": "campo",
+"lat": 53.71754,
+"lng": -1.71184,
+"local": "Clayborn"
 },
 "Inglaterra|Locks Heath": {
 "fonte": "campo",
@@ -8244,10 +8358,10 @@
 "local": "Loughborough"
 },
 "Inglaterra|Loughborough Students": {
-"fonte": "nome",
-"lat": 52.77239,
-"lng": -1.2078,
-"local": "Loughborough"
+"fonte": "campo",
+"lat": 52.75886,
+"lng": -1.24266,
+"local": "Loughborough University Stadium"
 },
 "Inglaterra|Loughborough Students Development": {
 "fonte": "nome",
@@ -8664,10 +8778,10 @@
 "local": "Melbourne CP"
 },
 "Inglaterra|Melksham Town": {
-"fonte": "nome",
-"lat": 51.37593,
-"lng": -2.13146,
-"local": "Melksham"
+"fonte": "campo",
+"lat": 51.36573,
+"lng": -2.11558,
+"local": "Oakfield Stadium"
 },
 "Inglaterra|Melton Town": {
 "fonte": "nome",
@@ -8910,10 +9024,10 @@
 "local": "Morpeth"
 },
 "Inglaterra|Mossley": {
-"fonte": "nome",
-"lat": 53.51306,
-"lng": -2.03583,
-"local": "Mossley"
+"fonte": "campo",
+"lat": 53.51633,
+"lng": -2.04443,
+"local": "Seel Park"
 },
 "Inglaterra|Moulton": {
 "fonte": "nome",
@@ -9767,6 +9881,12 @@
 "lng": -4.14245,
 "local": "Plymouth"
 },
+"Inglaterra|Plymouth Parkway|Southern League": {
+"fonte": "campo",
+"lat": 50.40781,
+"lng": -4.14741,
+"local": "Bolitho Park"
+},
 "Inglaterra|Plymstock United": {
 "fonte": "nome",
 "lat": 50.36001,
@@ -9953,6 +10073,12 @@
 "lng": -1.17005,
 "local": "Quorn"
 },
+"Inglaterra|Racing Club Warwick": {
+"fonte": "campo",
+"lat": 51.37679,
+"lng": -0.24059,
+"local": "Hampton Road"
+},
 "Inglaterra|Radcliffe": {
 "fonte": "nome",
 "lat": 53.55934,
@@ -10110,6 +10236,12 @@
 "local": "Redditch"
 },
 "Inglaterra|Redditch United|NonLeagueHQ": {
+"fonte": "nome",
+"lat": 52.30577,
+"lng": -1.94174,
+"local": "Redditch"
+},
+"Inglaterra|Redditch United|Southern League": {
 "fonte": "nome",
 "lat": 52.30577,
 "lng": -1.94174,
@@ -10368,10 +10500,10 @@
 "local": "Rugby"
 },
 "Inglaterra|Runcorn Linnets": {
-"fonte": "nome",
-"lat": 53.34215,
-"lng": -2.73349,
-"local": "Runcorn"
+"fonte": "campo",
+"lat": 53.31679,
+"lng": -2.66959,
+"local": "Apec Taxis Stadium"
 },
 "Inglaterra|Runcorn Town": {
 "fonte": "nome",
@@ -11195,6 +11327,12 @@
 "lng": -1.97843,
 "local": "Inkberrow"
 },
+"Inglaterra|Sporting Club Inkberrow FC": {
+"fonte": "nome",
+"lat": 52.21177,
+"lng": -1.97843,
+"local": "Inkberrow"
+},
 "Inglaterra|Sporting Club Thamesmead": {
 "fonte": "nome",
 "lat": 51.49893,
@@ -11340,10 +11478,10 @@
 "local": "St Albans"
 },
 "Inglaterra|Stafford Rangers": {
-"fonte": "nome",
-"lat": 52.80632,
-"lng": -2.11638,
-"local": "Stafford"
+"fonte": "campo",
+"lat": 52.81867,
+"lng": -2.11685,
+"local": "The Stan Robinson Stadium"
 },
 "Inglaterra|Stafford Rangers FC": {
 "fonte": "sofascore",
@@ -11376,10 +11514,10 @@
 "local": "Staithes"
 },
 "Inglaterra|Stalybridge Celtic": {
-"fonte": "nome",
-"lat": 53.48402,
-"lng": -2.05625,
-"local": "Stalybridge"
+"fonte": "campo",
+"lat": 53.47529,
+"lng": -2.04384,
+"local": "Bower Fold"
 },
 "Inglaterra|Stamford": {
 "fonte": "nome",
@@ -11993,6 +12131,12 @@
 "lng": -0.97818,
 "local": "Thame"
 },
+"Inglaterra|Thame United|Southern League": {
+"fonte": "campo",
+"lat": 51.75581,
+"lng": -0.97597,
+"local": "The ASM Stadium"
+},
 "Inglaterra|Thatcham Town": {
 "fonte": "nome",
 "lat": 51.40242,
@@ -12389,6 +12533,12 @@
 "lng": -0.48167,
 "local": "Uxbridge"
 },
+"Inglaterra|Uxbridge|Southern League": {
+"fonte": "campo",
+"lat": 51.54495,
+"lng": -0.48167,
+"local": "Uxbridge FC"
+},
 "Inglaterra|Vauxhall Motors": {
 "fonte": "nome",
 "lat": 51.48748,
@@ -12516,10 +12666,10 @@
 "local": "Warboys"
 },
 "Inglaterra|Ware": {
-"fonte": "nome",
-"lat": 51.81091,
-"lng": -0.03117,
-"local": "Ware"
+"fonte": "campo",
+"lat": 51.82446,
+"lng": -0.03493,
+"local": "Wodson Park"
 },
 "Inglaterra|Ware United": {
 "fonte": "nome",
@@ -12540,10 +12690,10 @@
 "local": "Warminster"
 },
 "Inglaterra|Warrington Rylands": {
-"fonte": "nome",
-"lat": 53.40157,
-"lng": -2.56819,
-"local": "Warrington"
+"fonte": "campo",
+"lat": 53.40169,
+"lng": -2.5756,
+"local": "Rylands Recreation Club"
 },
 "Inglaterra|Warrington Rylands 1906": {
 "fonte": "nome",
@@ -12618,10 +12768,10 @@
 "local": "Welling"
 },
 "Inglaterra|Wellingborough Town": {
-"fonte": "nome",
-"lat": 52.30189,
-"lng": -0.69373,
-"local": "Wellingborough"
+"fonte": "campo",
+"lat": 52.29298,
+"lng": -0.68191,
+"local": "Dog & Duck Stadium"
 },
 "Inglaterra|Wellingborough Whitworth": {
 "fonte": "nome",
@@ -12654,10 +12804,10 @@
 "local": "Welton"
 },
 "Inglaterra|Welwyn Garden City": {
-"fonte": "nome",
-"lat": 51.80311,
-"lng": -0.20689,
-"local": "Welwyn Garden City"
+"fonte": "campo",
+"lat": 51.80519,
+"lng": -0.17771,
+"local": "Herns Way"
 },
 "Inglaterra|Wembley": {
 "fonte": "nome",
@@ -12816,10 +12966,10 @@
 "local": "Weston-super-Mare"
 },
 "Inglaterra|Weymouth": {
-"fonte": "nome",
-"lat": 50.60963,
-"lng": -2.45434,
-"local": "Weymouth"
+"fonte": "campo",
+"lat": 50.62037,
+"lng": -2.48568,
+"local": "Bob Lucas Stadium"
 },
 "Inglaterra|Weymouth FC": {
 "fonte": "sofascore",
@@ -13019,6 +13169,12 @@
 "lng": -1.98734,
 "local": "Wimborne Minster"
 },
+"Inglaterra|Wimborne Town|Southern League": {
+"fonte": "nome",
+"lat": 50.79952,
+"lng": -1.98734,
+"local": "Wimborne Minster"
+},
 "Inglaterra|Wincanton Town": {
 "fonte": "nome",
 "lat": 51.05604,
@@ -13092,10 +13248,10 @@
 "local": "The Barton Stadium"
 },
 "Inglaterra|Winslow United": {
-"fonte": "nome",
-"lat": 51.94205,
-"lng": -0.88174,
-"local": "Winslow"
+"fonte": "campo",
+"lat": 51.9447,
+"lng": -0.8788,
+"local": "Elmfields Gate"
 },
 "Inglaterra|Winslow United Development": {
 "fonte": "nome",
@@ -13319,6 +13475,12 @@
 "lng": -2.20956,
 "local": "Worcester"
 },
+"Inglaterra|Worcester City|Southern League": {
+"fonte": "nome",
+"lat": 52.19653,
+"lng": -2.20956,
+"local": "Worcester"
+},
 "Inglaterra|Worcester Raiders": {
 "fonte": "nome",
 "lat": 52.19653,
@@ -13332,10 +13494,10 @@
 "local": "Worcester"
 },
 "Inglaterra|Workington": {
-"fonte": "nome",
-"lat": 54.64338,
-"lng": -3.54535,
-"local": "Workington"
+"fonte": "campo",
+"lat": 54.64797,
+"lng": -3.55575,
+"local": "Derwent Park"
 },
 "Inglaterra|Workington AFC": {
 "fonte": "nome",
@@ -13462,6 +13624,12 @@
 "lat": 51.63174,
 "lng": -0.75596,
 "local": "High Wycombe"
+},
+"Inglaterra|Wythenshawe": {
+"fonte": "campo",
+"lat": 53.40058,
+"lng": -2.28927,
+"local": "Altrincham Road"
 },
 "Inglaterra|Wythenshawe FC": {
 "fonte": "nome",

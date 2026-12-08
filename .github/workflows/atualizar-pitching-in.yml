@@ -1,4 +1,4 @@
-name: Atualizar Inglaterra Isthmian League (site oficial) - diário
+name: Atualizar Inglaterra Isthmian, Northern Premier e Southern League (sites oficiais) - diário
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  atualizar_isthmian:
+  atualizar_pitching_in:
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
@@ -29,7 +29,7 @@ jobs:
 
       - name: Rodar scraper
         run: |
-          python scrap_isthmian.py --dias 270 --dias-atras 15
+          python scrap_pitching_in.py --dias 270 --dias-atras 15
 
       - name: Salvar arquivos atualizados
         run: |
@@ -37,7 +37,7 @@ jobs:
           git config user.email "github-actions@github.com"
 
           mkdir -p /tmp/dados_novos
-          cp data/debug_isthmian_raw.json data/debug_isthmian_hist_raw.json data/debug_isthmian_pages.json /tmp/dados_novos/ 2>/dev/null || true
+          cp data/debug_pitching_in_raw.json data/debug_pitching_in_hist_raw.json data/debug_pitching_in_pages.json /tmp/dados_novos/ 2>/dev/null || true
 
           for tentativa in 1 2 3 4 5; do
             git fetch origin main
@@ -48,20 +48,20 @@ jobs:
             # como o merge_apos_reset.py faz.
             cp /tmp/dados_novos/* data/ 2>/dev/null || true
             mkdir -p data/reino_unido
-            python reino_unido_comum.py --raw data/debug_isthmian_raw.json --raw-historico data/debug_isthmian_hist_raw.json
+            python reino_unido_comum.py --raw data/debug_pitching_in_raw.json --raw-historico data/debug_pitching_in_hist_raw.json
             # Pinos dos clubes novos (campo oficial de cada jogo; poucas consultas
             # ao Nominatim, 1 req/s). Roda pos-reset para nao sobrescrever o
             # geo_times.json do workflow do NonLeagueHQ.
             python geocodificar_reino_unido.py --max-consultas 40
 
-            git add data/reino_unido/ data/debug_isthmian_raw.json data/debug_isthmian_hist_raw.json data/debug_isthmian_pages.json 2>/dev/null || true
+            git add data/reino_unido/ data/debug_pitching_in_raw.json data/debug_pitching_in_hist_raw.json data/debug_pitching_in_pages.json 2>/dev/null || true
 
             if git diff --cached --quiet; then
               echo "Sem mudanças para commitar"
               break
             fi
 
-            git commit -m "Atualiza jogos Isthmian League (site oficial) - diario"
+            git commit -m "Atualiza jogos Isthmian, NPL e Southern League (sites oficiais) - diario"
 
             if git push origin HEAD:main; then
               echo "Push OK na tentativa $tentativa"
