@@ -3,7 +3,7 @@
     "id": 155,
     "categoria": 48,
     "temporada": "Primera LPF 2026",
-    "eventos_janela": 3,
+    "eventos_janela": 4,
     "erro": null
   },
   "Copa de la Liga Profesional": {
@@ -24,14 +24,14 @@
     "id": 703,
     "categoria": 48,
     "temporada": "Primera Nacional 2026",
-    "eventos_janela": 4,
+    "eventos_janela": 6,
     "erro": null
   },
   "Primera B Metropolitana": {
     "id": 1347,
     "categoria": 48,
     "temporada": "Primera B 2026",
-    "eventos_janela": 2,
+    "eventos_janela": 4,
     "erro": null
   },
   "Primera C Metropolitana": {
@@ -864,7 +864,7 @@
     "id": 40059,
     "categoria": 1783,
     "temporada": "26/27",
-    "eventos_janela": 57,
+    "eventos_janela": 60,
     "erro": null
   },
   "Liga del Sur de Bahía Blanca": {
@@ -886,6 +886,13 @@
     "categoria": 1783,
     "temporada": "Torneo Cristiano San Luis - Copa del Rey 2026",
     "eventos_janela": 12,
+    "erro": null
+  },
+  "Torneo Cristiano San Luis - Liga Promesas de Dios": {
+    "id": 40957,
+    "categoria": 1783,
+    "temporada": "Torneo Cristiano San Luis - Apertura Liga Promesas de Dios 2027",
+    "eventos_janela": 0,
     "erro": null
   },
   "U13 Liga Mercedina": {
