@@ -3,7 +3,7 @@
     "liga": "LSL",
     "url": "https://lsl.ie/results-fixtures",
     "status": 200,
-    "bytes": 145599
+    "bytes": 144390
   },
   {
     "liga": "LSL",
@@ -139,7 +139,7 @@
     "liga": "LSL",
     "competicao": "LSL Premier Sunday",
     "id": 51023318,
-    "jogos": 52
+    "jogos": 61
   },
   {
     "liga": "LSL",
@@ -205,15 +205,15 @@
     "liga": "MSL",
     "url": "https://www.munsterseniorleague.ie/fixtures/",
     "post": {
-      "fdate": "07-12-2026",
-      "tdate": "03-09-2027",
+      "fdate": "08-12-2026",
+      "tdate": "04-09-2027",
       "sort": "date"
     },
     "status": 200,
-    "bytes": 152538
+    "bytes": 130819
   },
   {
     "liga": "MSL",
-    "jogos": 16
+    "jogos": 11
   }
 ]
