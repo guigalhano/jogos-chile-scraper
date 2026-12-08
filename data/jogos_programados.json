@@ -1,5 +1,133 @@
 [
   {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "S. Huancayo",
+    "visitante": "Universitario",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=0-0",
+    "id": "9ad04c4ae098dfac",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "ADA Jaén",
+    "visitante": "San Martín",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Final",
+    "url": "",
+    "extra": "status=Jugado; placar=1-0",
+    "id": "07b2bee4efb448fa",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-11-29",
+    "hora": "15:00",
+    "mandante": "U. Comercio",
+    "visitante": "Mannucci",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Repechaje",
+    "url": "",
+    "extra": "status=Jugado; placar=4-4",
+    "id": "71c24d48407f65ad",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-02",
+    "hora": "15:00",
+    "mandante": "Valle Sagrado",
+    "visitante": "Ecosem",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=1-1",
+    "id": "7c4afb6732aaa575",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 1",
+    "data": "2026-12-04",
+    "hora": "20:30",
+    "mandante": "Universitario",
+    "visitante": "S. Huancayo",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=3-1",
+    "id": "7b5cfad9a6edfa83",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 2",
+    "data": "2026-12-06",
+    "hora": "11:00",
+    "mandante": "San Martín",
+    "visitante": "ADA Jaén",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Final",
+    "url": "",
+    "extra": "status=Jugado; placar=4-1",
+    "id": "ade69eef8988b25f",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-06",
+    "hora": "15:00",
+    "mandante": "Ecosem",
+    "visitante": "Valle Sagrado",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=2-0",
+    "id": "145cae21c8950424",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
+    "fonte": "FUTBOLPERUANO",
+    "competicao": "Peru - Liga 3",
+    "data": "2026-12-06",
+    "hora": "15:30",
+    "mandante": "Alianza Lima",
+    "visitante": "S. Cristal",
+    "pais": "Peru",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Semifinales",
+    "url": "",
+    "extra": "status=Jugado; placar=1-0",
+    "id": "21ecdb1557825c7a",
+    "atualizado_em": "2026-12-08T23:57:57"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Peru - Liga 1",
     "data": "2026-12-08",
@@ -27,9 +155,9 @@
     "estadio": "",
     "rodada": "Final",
     "url": "",
-    "extra": "status=Por jugar; placar=0-0",
+    "extra": "status=½ tiempo; placar=0-0",
     "id": "96c4349a8080d8ef",
-    "atualizado_em": "2026-12-08T02:51:18"
+    "atualizado_em": "2026-12-08T23:57:57"
   },
   {
     "fonte": "AFA",
@@ -108,7 +236,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "5bc48c3756e322ce",
-    "atualizado_em": "2026-12-08T02:51:18"
+    "atualizado_em": "2026-12-08T23:57:57"
   },
   {
     "fonte": "SofaScore",
@@ -174,7 +302,7 @@
     "url": "",
     "extra": "status=Por jugar",
     "id": "b78e1a2e4f23b978",
-    "atualizado_em": "2026-12-08T02:51:18"
+    "atualizado_em": "2026-12-08T23:57:57"
   },
   {
     "fonte": "SofaScore",
@@ -1377,7 +1505,7 @@
     "url": "",
     "extra": "status=Por jugar; placar=0-0",
     "id": "88c0a154cc4d7e14",
-    "atualizado_em": "2026-12-08T02:51:18"
+    "atualizado_em": "2026-12-08T23:57:57"
   },
   {
     "fonte": "FMF",
