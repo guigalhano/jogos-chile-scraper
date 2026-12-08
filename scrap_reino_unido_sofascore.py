@@ -217,11 +217,18 @@ def para_local(ts: int) -> datetime:
 VENUE_FIXO = {
     "36544": {"estadio": "Joie Stadium", "cidade": "Manchester", "lat": 53.48473, "lng": -2.19394},   # Manchester City U21
     "77865": {"estadio": "Lamex Stadium", "cidade": "Stevenage", "lat": 51.88983, "lng": -0.19372},   # Tottenham U21 (Stevenage FC)
+    # Liverpool joga na Academia de Kirkby, nao em Prenton Park (liverpoolfc.com).
+    "36556": {"estadio": "Kirkby Academy", "cidade": "Kirkby", "lat": 53.48320, "lng": -2.86740},
+    "110507": {"estadio": "Leicester City Training Ground", "cidade": "Seagrave", "lat": 52.74365, "lng": -1.07539},
+    "36546": {"estadio": "Eppleton Colliery Welfare Ground", "cidade": "Hetton-le-Hole", "lat": 54.82050, "lng": -1.44950},  # Sunderland U21 (pino aprox.)
+    "36552": {"estadio": "Rush Green Stadium", "cidade": "Romford", "lat": 51.56507, "lng": 0.16212},  # West Ham U21
+    "457809": {"estadio": "Wheatsheaf Park", "cidade": "Staines", "lat": 51.41973, "lng": -0.50204},  # Brentford U21
+    "54367": {"estadio": "Avant Training Centre", "cidade": "Colney", "lat": 52.61536, "lng": 1.20783},  # Norwich U21
 }
 ESTADIOS_PRINCIPAIS = {
     "Villa Park", "American Express Stadium", "Turf Moor", "Selhurst Park", "Pride Park Stadium",
     "Craven Cottage", "Elland Road", "King Power Stadium", "Riverside", "Carrow Road", "City Ground",
-    "Select Car Leasing Stadium", "St. Mary's Stadium", "bet365 Stadium", "London Stadium",
+    "Select Car Leasing Stadium", "St. Mary's Stadium", "London Stadium",
     "St. Andrew's @ Knighthead Park", "Etihad Stadium", "White Hart Lane", "Tottenham Hotspur Stadium",
     "Old Trafford", "Anfield", "Emirates Stadium", "Stamford Bridge", "St. James' Park", "Molineux Stadium",
     "Goodison Park", "Hill Dickinson Stadium", "Stadium of Light", "Vitality Stadium", "Gtech Community Stadium",

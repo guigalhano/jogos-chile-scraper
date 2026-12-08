@@ -3198,10 +3198,10 @@
 "local": "Brentford Community Stadium"
 },
 "Inglaterra|Brentford U21": {
-"fonte": "nome",
-"lat": 51.4864,
-"lng": -0.32166,
-"local": "Brentford"
+"fonte": "sofascore",
+"lat": 51.41973,
+"lng": -0.50204,
+"local": "Wheatsheaf Park"
 },
 "Inglaterra|Brentford Women": {
 "fonte": "nome",
@@ -7627,9 +7627,9 @@
 },
 "Inglaterra|Leicester City U21": {
 "fonte": "sofascore",
-"lat": 52.6204,
-"lng": -1.14234,
-"local": "King Power Stadium"
+"lat": 52.74365,
+"lng": -1.07539,
+"local": "Leicester City Training Ground"
 },
 "Inglaterra|Leicester City|FA": {
 "fonte": "nome",
@@ -7872,10 +7872,10 @@
 "local": "Liverpool"
 },
 "Inglaterra|Liverpool U21": {
-"fonte": "sofascore",
-"lat": 53.37368,
-"lng": -3.03262,
-"local": "Prenton Park"
+"fonte": "cidade",
+"lat": 54.4461,
+"lng": -1.17044,
+"local": "Kirkby"
 },
 "Inglaterra|Liversedge": {
 "fonte": "nome",
@@ -9031,9 +9031,9 @@
 },
 "Inglaterra|Norwich City U21": {
 "fonte": "sofascore",
-"lat": 52.62203,
-"lng": 1.30932,
-"local": "Carrow Road"
+"lat": 52.61536,
+"lng": 1.20783,
+"local": "Avant Training Centre"
 },
 "Inglaterra|Norwich City Women": {
 "fonte": "nome",
@@ -11412,10 +11412,10 @@
 "local": "Sunderland"
 },
 "Inglaterra|Sunderland U21": {
-"fonte": "nome",
-"lat": 54.90585,
-"lng": -1.38287,
-"local": "Sunderland"
+"fonte": "sofascore",
+"lat": 54.8205,
+"lng": -1.4495,
+"local": "Eppleton Colliery Welfare Ground"
 },
 "Inglaterra|Sunderland West End": {
 "fonte": "nome",
@@ -12355,9 +12355,9 @@
 },
 "Inglaterra|West Ham U21": {
 "fonte": "sofascore",
-"lat": 51.53862,
-"lng": -0.01662,
-"local": "London Stadium"
+"lat": 51.56507,
+"lng": 0.16212,
+"local": "Rush Green Stadium"
 },
 "Inglaterra|West Ham United": {
 "fonte": "sofascore",
