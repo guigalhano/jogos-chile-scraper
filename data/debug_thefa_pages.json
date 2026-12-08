@@ -67,7 +67,7 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139341
+    "bytes": 139226
   },
   {
     "copa": "Women's FA Cup",
@@ -95,7 +95,7 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
     "status": 200,
-    "bytes": 10273
+    "bytes": 7445
   },
   {
     "copa": "FA Youth Cup",
@@ -110,11 +110,11 @@
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "jogos_parseados": 8,
+    "jogos_parseados": 5,
     "amostra": [
-      "2027-01-23 19:00 Portsmouth v West Brom / Watford @ ",
-      "2027-01-23 19:00 Leeds United AFC v Southampton @ ",
-      "2027-01-23 19:00 Chelsea v AFC B'mouth / Solihull M @ "
+      "2027-01-23 19:00 Nottingham Forest v Crewe Alexandra @ ",
+      "2027-01-23 19:00 Wigan Athletic v West Ham United @ ",
+      "2027-01-23 19:00 Shrewsbury / Blackpool v QPR / Middlesboro @ "
     ]
   }
 ]
