@@ -155,6 +155,72 @@ def sem_duplicatas_sofascore(rows: list[dict]) -> list[dict]:
     ]
 
 
+def _opcoes(time_: str) -> list[str]:
+    """Times possiveis de um lado: "Barnet / AFC Sudbury" -> 2, "Undecided" -> 0 (qualquer um)."""
+    t = (time_ or "").strip()
+    if t.lower() in ("", "undecided", "tbc", "tbd"):
+        return []
+    return [x.strip().lower() for x in t.split(" / ") if x.strip()]
+
+
+def _mesmo_time(a: str, b: str) -> bool:
+    """Tolera as abreviacoes do site da FA ("Oxford U" = "Oxford United",
+    "Bristol Rov" = "Bristol Rovers")."""
+    if a == b:
+        return True
+    ta, tb = a.replace(".", "").split(), b.replace(".", "").split()
+    if not ta or len(ta) != len(tb):
+        return False
+
+    def abrev(x: str, y: str) -> bool:
+        # "u" = "united", "man" = "manchester", "nth" = "north" (letras em ordem).
+        if x.startswith(y) or y.startswith(x):
+            return True
+        curto, longo = sorted((x, y), key=len)
+        if curto[0] != longo[0]:
+            return False
+        it = iter(longo)
+        return all(ch in it for ch in curto)
+
+    return all(abrev(x, y) for x, y in zip(ta, tb))
+
+
+def _cabe(aberto: list[str], fechado: list[str]) -> bool:
+    """O lado 'fechado' e uma versao mais definida do 'aberto'?"""
+    if not aberto:
+        return True
+    return bool(fechado) and all(any(_mesmo_time(f, a) for a in aberto) for f in fechado)
+
+
+def sem_placeholders_fa(rows: list[dict]) -> list[dict]:
+    """Nas copas do site da FA o jogo de uma fase e publicado antes de os
+    times estarem definidos ("Undecided", "Barnet / AFC Sudbury") e o
+    codigo_fa muda quando eles saem. Mesma copa + fase + data: uma linha e
+    descartada se outra tem os dois lados iguais ou mais definidos."""
+    grupos: dict[tuple, list[dict]] = {}
+    for r in rows:
+        if r.get("fonte") == "FA":
+            grupos.setdefault((r.get("competicao"), r.get("rodada"), r.get("data")), []).append(r)
+
+    def indefinicao(r: dict) -> int:
+        return sum(len(o) if o else 99 for o in (_opcoes(r.get("mandante")), _opcoes(r.get("visitante"))))
+
+    fora: set[int] = set()
+    for g in grupos.values():
+        for x in g:
+            ox = (_opcoes(x.get("mandante")), _opcoes(x.get("visitante")))
+            if indefinicao(x) <= 2:  # os dois lados ja definidos
+                continue
+            for y in g:
+                if y is x or id(y) in fora or indefinicao(y) >= indefinicao(x):
+                    continue
+                oy = (_opcoes(y.get("mandante")), _opcoes(y.get("visitante")))
+                if _cabe(ox[0], oy[0]) and _cabe(ox[1], oy[1]):
+                    fora.add(id(x))
+                    break
+    return [r for r in rows if id(r) not in fora]
+
+
 def salvar(rows_prog: list[dict], rows_hist: list[dict]) -> tuple[int, int]:
     """Mescla os jogos novos em data/reino_unido/. rows_prog entra nos
     programados E no historico; rows_hist so no historico."""
@@ -166,7 +232,7 @@ def salvar(rows_prog: list[dict], rows_hist: list[dict]) -> tuple[int, int]:
     # Programados = so de hoje em diante; o que ja passou fica so no historico.
     hoje = date.today().isoformat()
     merged = [r for r in merge_rows(load_json_rows(jogos_json), rows_prog) if r.get("data", "") >= hoje]
-    merged = sem_duplicatas_sofascore(merged)
+    merged = sem_placeholders_fa(sem_duplicatas_sofascore(merged))
     # Compacto (uma linha por jogo): com a temporada inteira sao ~20 mil jogos e
     # o reino-unido.html baixa este arquivo inteiro.
     jogos_json.write_text(
@@ -175,7 +241,7 @@ def salvar(rows_prog: list[dict], rows_hist: list[dict]) -> tuple[int, int]:
     )
     write_csv(jogos_csv, merged)
 
-    merged_hist = sem_duplicatas_sofascore(merge_rows(load_csv_rows(hist_csv), rows_prog + rows_hist))
+    merged_hist = sem_placeholders_fa(sem_duplicatas_sofascore(merge_rows(load_csv_rows(hist_csv), rows_prog + rows_hist)))
     write_csv(hist_csv, merged_hist)
     return len(merged), len(merged_hist)
 
