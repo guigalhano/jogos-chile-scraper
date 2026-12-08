@@ -79,7 +79,14 @@ HEADERS = {
 }
 
 # Paginas do indice ingles que NAO entram (ja cobertas pelo SofaScore).
-PULAR_INGLATERRA = {"english-next-fixtures-national-league-premier"}
+PULAR_INGLATERRA = {
+    "english-next-fixtures-national-league-premier",
+    # Isthmian League: vem do site oficial, com horario e campo (scrap_isthmian.py).
+    "england-next-fixtures-isthmian-league-premier",
+    "england-next-fixtures-isthmian-league-north",
+    "england-next-fixtures-isthmian-league-south-central",
+    "england-next-fixtures-isthmian-league-south-east",
+}
 
 # Codigos dos fixture finders -> nome da liga. Montado em 11/10/2026 a
 # partir dos clubes de cada codigo; so entram os que deu para confirmar.

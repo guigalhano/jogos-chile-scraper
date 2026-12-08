@@ -2723,6 +2723,7 @@
 -0.18011,
 "Crawley"
 ],
+"Cray Valley PM, England": null,
 "Cray Valley, England": null,
 "Cray, England": [
 54.20836,
@@ -8849,6 +8850,11 @@
 -5.20092,
 "St. Agnes"
 ],
+"St Albans, England": [
+51.75305,
+-0.33797,
+"St Albans"
+],
 "St Andrews, Scotland": [
 56.34037,
 -2.79504,
@@ -10651,6 +10657,11 @@
 "The AEC Protection Ground"
 ],
 "campo: AFC Bournemouth Training Pavilion, England": null,
+"campo: AFC Sudbury, England": [
+52.04019,
+0.71612,
+"AFC Sudbury (King's Marsh Stadium)"
+],
 "campo: ALSAA Sports Centre, Toberbunny, Ireland": null,
 "campo: AUL Complex, Cloghran, Ireland": null,
 "campo: AUL Grounds, Cloghran, Ireland": null,
@@ -10670,11 +10681,18 @@
 -1.9062,
 "Alexander Stadium"
 ],
+"campo: Aquatherm Stadium, England": null,
 "campo: Archfield, Victoria Road., Greystones, Ireland": null,
+"campo: Ascot United FC, England": null,
 "campo: Ashbourne United AFC, Ireland": [
 53.5112,
 -6.38626,
 "Ashbourne United AFC"
+],
+"campo: Aspect Arena, England": [
+53.80499,
+-1.54065,
+"Aspect 14"
 ],
 "campo: Avant Training Centre, Colney, England": null,
 "campo: Aylesbury Park, Ireland": [
@@ -10721,6 +10739,7 @@
 -1.71786,
 "Bodymoor Heath Training Ground"
 ],
+"campo: Bourne Stadium, Greatness Park, England": null,
 "campo: Brackenstown Road, Swords, Ireland": [
 53.4597,
 -6.24364,
@@ -10728,6 +10747,11 @@
 ],
 "campo: Bremore AW, Balbriggan FC, BALBRIGGAN, Ireland": null,
 "campo: Brickfield Astro, Drimnagh, Ireland": null,
+"campo: Brightlingsea Regent Football Club, England": [
+51.81554,
+1.02568,
+"Brightlingsea Regent Football Club"
+],
 "campo: Broombridge Astro, Dublin, Ireland": null,
 "campo: Broughton Sports Field, Hampshire, England": [
 51.09379,
@@ -10753,17 +10777,34 @@
 "campo: Carrigwood Green, Dublin, Ireland": null,
 "campo: Carrington Training Complex, England": null,
 "campo: Celtic Park St Margarets Road, St Margarets Road Finglas, Ireland": null,
+"campo: Champion Hill Stadium, England": [
+51.46131,
+-0.08396,
+"Champion Hill"
+],
 "campo: Chanel College, Coolock, Ireland": [
 53.38707,
 -6.2015,
 "Chanel College"
 ],
+"campo: Charles Century Community Stadium, England": null,
 "campo: Charlton Athletic Training Ground, London, England": null,
+"campo: Charters Community Stadium, England": null,
+"campo: Cheshunt Stadium, England": [
+51.6944,
+-0.04243,
+"Cheshunt Football Club"
+],
 "campo: Christopher Park, Wigan, England": null,
 "campo: City Football Academy, Manchester, England": [
 53.48016,
 -2.1891,
 "City Football Academy"
+],
+"campo: Clarence Park, England": [
+51.75329,
+-0.32406,
+"Clarence Park"
 ],
 "campo: Clayton Wood, Stoke, England": null,
 "campo: Clondalkin Sports Centre, Ireland": [
@@ -10791,25 +10832,52 @@
 ],
 "campo: Core Credit Union Park, Loughlinstown, Ireland": null,
 "campo: Corinthians Park, Cork, Ireland": null,
+"campo: Court Lodge Road, England": [
+51.029,
+0.78702,
+"Court Lodge Road"
+],
+"campo: Cricket Field Road, England": [
+50.53208,
+-3.6076,
+"Cricket Field Road"
+],
 "campo: Crofton Saints, Hampshire, England": null,
 "campo: Crosschapel, Blessington, Ireland": [
 53.19113,
 -6.51255,
 "Crosschapel"
 ],
+"campo: Crown Meadow, England": [
+52.89984,
+-2.14824,
+"Crown Meadow"
+],
 "campo: Crystal Palace Training Ground, Beckenham, England": null,
 "campo: Daly Ground, Hampshire, England": null,
+"campo: David Bryant Stadium, England": null,
 "campo: Derby County Football Academy, England": null,
 "campo: Dublin Port Stadium, Ireland": null,
 "campo: Elmdale, Cherry Orchard Football Club, BALLYFERMOT, Ireland": null,
 "campo: Eppleton Colliery Welfare Ground, Sunderland, England": null,
 "campo: Everton Park, Cork, Ireland": null,
+"campo: FND & KMCO Community Stadium, England": null,
 "campo: Farrell Park, Kiltipper, Ireland": null,
 "campo: Father Collins Park, Donaghmede, Ireland": null,
+"campo: Fetcham Grove, England": [
+51.29346,
+-0.33507,
+"Fetcham Grove"
+],
 "campo: Finch Farm, Liverpool, England": [
 53.35855,
 -2.81296,
 "Finch Farm (Everton F.C. academy)"
+],
+"campo: Flamingo Park, England": [
+51.42976,
+0.08117,
+"Flamingo Park"
 ],
 "campo: Florence Park, Colchester, England": [
 51.81606,
@@ -10848,11 +10916,22 @@
 "Greenhills"
 ],
 "campo: Greentrees Park, Perrystown, Ireland": null,
+"campo: Hartsdown Park, England": [
+51.38041,
+1.37405,
+"Hartsdown Park"
+],
+"campo: Hastings United FC, The Pilot Field, England": null,
 "campo: Heritage Park, Bishop Auckland, England": null,
 "campo: Hermitage Park, Dublin, Ireland": [
 53.3562,
 -6.41528,
 "Hermitage Park"
+],
+"campo: Hill Farm Lane, England": [
+51.77766,
+-0.39638,
+"Hill Farm Lane"
 ],
 "campo: Home Park, Plymouth, England": [
 50.38812,
@@ -10872,6 +10951,11 @@
 53.28486,
 -6.39599,
 "Jobstown Park"
+],
+"campo: Jubilee Walk, England": [
+51.59882,
+-0.41894,
+"Jubilee Walk"
 ],
 "campo: Kilbogget Park, Glenageary, Ireland": null,
 "campo: Kildonan Road Astro, Finglas, Ireland": null,
@@ -10913,6 +10997,7 @@
 ],
 "campo: Le Fanu Park, Ballyfermot, Ireland": null,
 "campo: Leeside Park, Cork, Ireland": null,
+"campo: Len Salmon Stadium, England": null,
 "campo: Liphook Recreation Ground, Hampshire, England": null,
 "campo: Little Heath Sports Centre, London, England": null,
 "campo: Liverpool Academy, England": [
@@ -10938,10 +11023,27 @@
 "Loughlinstown Road"
 ],
 "campo: Lusk United FC, Rathmore Road, Ireland": null,
+"campo: MKM Arena, England": null,
+"campo: Maldon Stadium, England": null,
 "campo: Mangata Developments Stadium Meadow Park, Borehamwood, England": null,
 "campo: Marley Park Astro Pitch, Dublin 14, Ireland": null,
+"campo: Maurice Rebak Stadium, England": [
+51.60686,
+-0.17148,
+"The Maurice Rebak Stadium"
+],
 "campo: Mayfield Utd park, Cork, Ireland": null,
 "campo: Meadowbrook Park, Dundrum, Ireland": null,
+"campo: Memorial Ground Ground, England": [
+50.85561,
+0.58,
+"The Memorial"
+],
+"campo: Memorial Playing Fields, England": [
+54.05123,
+-2.78424,
+"Memorial Playing Fields"
+],
 "campo: Middlewood Training Ground, Sheffield, England": null,
 "campo: Mill Lane, Palmerstown, Ireland": [
 53.35607,
@@ -10996,6 +11098,17 @@
 -6.37603,
 "Pobalscoil Iosolde - Palmerstown Community School"
 ],
+"campo: Park Lane, England": [
+51.51211,
+-0.15836,
+"Park Lane"
+],
+"campo: Park View Road Stadium, England": null,
+"campo: Parkside, England": [
+52.83134,
+-2.12616,
+"Parkside"
+],
 "campo: Parnell's GAA, Ireland": [
 53.38866,
 -6.20479,
@@ -11007,6 +11120,8 @@
 -6.14276,
 "Pearse Park"
 ],
+"campo: Penny Roofing Stadium, Holm Park, England": null,
+"campo: Peter Humphreys Memorial Ground, England": null,
 "campo: Phoenix FC All Weather, Cabra, Ireland": null,
 "campo: Poolfoot Farm, Thornton, England": [
 53.88504,
@@ -11028,10 +11143,21 @@
 0.56097,
 "MEMS Priestfield Stadium"
 ],
+"campo: Prince George's Playing Field, England": null,
+"campo: Princes Park Stadium, England": [
+51.43718,
+0.23168,
+"Princes Park Stadium"
+],
 "campo: Princes Park, Dartford, England": [
 51.43662,
 0.2303,
 "Princes Park"
+],
+"campo: Priory Lane, England": [
+50.80421,
+0.32037,
+"Priory Lane"
 ],
 "campo: Priory Park, Hampshire, England": [
 50.85859,
@@ -11050,6 +11176,11 @@
 -6.46379,
 "Ratoath Harps Football Club"
 ],
+"campo: Reg Madgwick Stadium, England": [
+51.32922,
+-0.41638,
+"Reg Madgwick Stadium"
+],
 "campo: Ridgewood Park, Swords, Ireland": [
 53.44711,
 -6.24646,
@@ -11061,9 +11192,15 @@
 "Ringsend Park"
 ],
 "campo: Rivervalley Astro, Swords, Ireland": null,
+"campo: Robert Parker Stadium, England": null,
 "campo: Robins High Performance Centre, Failand, England": null,
 "campo: Rockliffe Park, Middlesbrough, England": null,
 "campo: Rockmount Park, Cork, Ireland": null,
+"campo: Roding Lane, England": [
+51.62731,
+0.07085,
+"Roding Lane"
+],
 "campo: Rosemount park, Churchtown, Ireland": null,
 "campo: Rush Green, London, England": [
 51.56632,
@@ -11098,6 +11235,11 @@
 -1.4694,
 "SUFC Academy"
 ],
+"campo: Silver Jubilee Park, England": [
+51.58157,
+-0.25583,
+"Silver Jubilee Park"
+],
 "campo: Silverlake Stadium, Eastleigh, England": [
 50.95245,
 -1.37191,
@@ -11108,7 +11250,14 @@
 -2.16168,
 "Sir Jack Hayward Training Ground"
 ],
+"campo: SkyEx Community Stadium, Baconsfield Road, England": null,
 "campo: Sobha Realty Training Centre, Shenley, England": null,
+"campo: Southwood Stadium, England": [
+51.33276,
+1.39974,
+"Southwood Stadium"
+],
+"campo: Springfield Stadium, England": null,
 "campo: St Anne's Park, St Annes Park, Ireland": null,
 "campo: St Catherines Park, Lucan, Ireland": null,
 "campo: St James Park, Exeter, England": [
@@ -11121,12 +11270,28 @@
 -9.11559,
 "St.Marys Park"
 ],
+"campo: Stag Meadow, England": [
+51.46949,
+-0.62295,
+"Stag Meadow"
+],
 "campo: Stanaway Park, Crumlin, Ireland": [
 53.3167,
 -6.31198,
 "Stanaway Park"
 ],
+"campo: Stanmore Stadium, England": null,
 "campo: Staplewood Training Ground, Southampton, England": null,
+"campo: Station Road, England": [
+53.957,
+-1.09261,
+"Station Road"
+],
+"campo: Stoneham Lane Football Complex, England": [
+50.9485,
+-1.37738,
+"Stoneham Lane Football Complex"
+],
 "campo: Stradbrook, Killiney, Ireland": null,
 "campo: Summerhill Road Dunboyne AFC, Ireland": null,
 "campo: TRINITY COLLEGE SPORTS CENTRE, Santry, Ireland": null,
@@ -11136,20 +11301,49 @@
 "TSG Elite Training & Performance Centre"
 ],
 "campo: Tameside Stadium, Curzon Ashton, England": null,
+"campo: The 1878 Stadium, England": [
+51.53781,
+-0.6669,
+"The 1878 Stadium"
+],
 "campo: The 360 Engage Stadium, Sutton, England": null,
 "campo: The AEI Stadium, Hampshire, England": null,
+"campo: The Abode Arena at Mulberry Park, England": null,
+"campo: The Air Engineering Stadium, England": null,
 "campo: The Alan Higgs Centre, Coventry, England": [
 52.3924,
 -1.47122,
 "The Alan Higgs Centre"
 ],
 "campo: The Amex Elite Football Performance Centre, Lancing, England": null,
+"campo: The Arena,The Brentwood Centre, England": null,
+"campo: The Artic Stadium, England": null,
+"campo: The Bauvill Stadium, England": [
+51.36864,
+0.52134,
+"The Bauvill Stadium"
+],
+"campo: The Belmont Stadium, England": null,
 "campo: The Brache, Luton, England": [
 51.87347,
 -0.40208,
 "The Brache"
 ],
+"campo: The Charles Ground, England": null,
+"campo: The Community Building, Woking Park, England": null,
+"campo: The Daily Group Stadium, England": null,
+"campo: The Dripping Pan, England": [
+50.86901,
+0.01227,
+"The Dripping Pan (Lewes FC)"
+],
+"campo: The EMR Stadium, England": null,
 "campo: The Eddie Davies Football Academy, Lostock, England": null,
+"campo: The Enclosed Ground, England": [
+50.82141,
+-0.09628,
+"The Enclosed Ground"
+],
 "campo: The Farm, Cork, Ireland": [
 51.8721,
 -8.54707,
@@ -11157,12 +11351,36 @@
 ],
 "campo: The Fitlife Foods Performance Centre, West Bromwich, England": null,
 "campo: The Gold Exchange Stadium, Solihull, England": null,
+"campo: The Homecall Carpets Community Stadium, England": null,
+"campo: The Homelands, England": [
+52.07409,
+-2.67132,
+"The Homelands"
+],
+"campo: The Hybrid Fitness Stadium, England": null,
 "campo: The John Jenkins Stadium, Hampshire, England": null,
 "campo: The Knighthead Training and Academy Grounds, Birmingham, England": null,
+"campo: The Martello Ground, England": null,
+"campo: The Mayfield Stadium, England": null,
 "campo: The Nigel Doughty Academy, Nottingham, England": null,
 "campo: The Oliver Connell & Son Community Stadium, Perivale, England": null,
+"campo: The On-Site Group Stadium, England": null,
+"campo: The Recreation Ground, England": [
+51.24831,
+-0.75492,
+"The Recreation Ground"
+],
+"campo: The Rogers Family Stadium, Earlsmead, England": null,
+"campo: The Runnymede Stadium, England": null,
+"campo: The Saffrons Sports Club, England": null,
+"campo: The Simarco Stadium, England": null,
+"campo: The Sportsfield, England": null,
+"campo: The Steve Cook Stadium, England": null,
 "campo: The Versa Sportswear Stadium, North Ferriby, England": null,
+"campo: The Wellesley Recreation Ground, England": null,
+"campo: The Window Workshop Stadium, England": null,
 "campo: The Wyatt Homes Stadium, Wimborne, England": null,
+"campo: The techsoc.com Stadium, England": null,
 "campo: Thorp Arch Grange, Leeds, England": [
 53.91958,
 -1.33028,
@@ -11173,6 +11391,11 @@
 52.35291,
 -8.68549,
 "Town Park"
+],
+"campo: Trafford Park, England": [
+53.45478,
+-2.3117,
+"Trafford Park"
 ],
 "campo: Transport Club, Crumlin, Ireland": [
 53.3278,
@@ -11193,11 +11416,31 @@
 "Victory Park"
 ],
 "campo: Victory Stadium, Hampshire, England": null,
+"campo: Wadham Lodge Sports Ground, England": [
+51.59836,
+-0.01001,
+"Wadham Lodge Sports Ground"
+],
+"campo: War Memorial Grounds, England": [
+50.39706,
+-3.55814,
+"War Memorial Grounds"
+],
 "campo: Waterside Mountgarry Swords, Ireland": null,
+"campo: West Way, England": [
+51.36973,
+-0.04328,
+"West Way"
+],
 "campo: Wheatsheaf Park, Staines, England": [
 51.41973,
 -0.50204,
 "Wheatsheaf Park"
+],
+"campo: Whitehall Lane, England": [
+51.46681,
+0.18667,
+"Whitehall Lane"
 ],
 "campo: Whitley Park, Newcastle, England": null,
 "campo: Willsbrook Park, Lucan, Ireland": [
@@ -11205,12 +11448,22 @@
 -6.42875,
 "Willsbrook Park"
 ],
+"campo: Winch's Field, England": [
+51.36471,
+1.12989,
+"Herne Bay Football Club"
+],
 "campo: Winchester City U23, Hampshire, England": [
 51.06128,
 -1.31317,
 "Winchester"
 ],
 "campo: Wolfe Tone Community Centre, Bray, Ireland": null,
+"campo: Woodstock Park, England": [
+53.40258,
+-2.36378,
+"Woodstock Park"
+],
 "campo: bet365 Stadium, Stoke, England": [
 52.98834,
 -2.17559,

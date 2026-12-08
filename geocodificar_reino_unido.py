@@ -63,7 +63,7 @@ PAIS_OSM = {
 LAT_MIN, LAT_MAX, LNG_MIN, LNG_MAX = 49.8, 61.0, -11.0, 2.0
 DIST_MAX_KM = 40
 # Fontes cujas linhas trazem o campo do mandante em "estadio".
-FONTES_COM_CAMPO = {"Full-Time", "LSL", "MSL", "Premier League"}
+FONTES_COM_CAMPO = {"Full-Time", "LSL", "MSL", "Premier League", "Isthmian"}
 # Fontes cujo campo e confiavel mesmo longe da cidade do nome do clube (o
 # sub-21 do Tottenham joga em Stevenage, o do Wolves em Kidderminster).
 FONTES_CAMPO_OFICIAL = {"Premier League"}

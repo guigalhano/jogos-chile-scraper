@@ -1716,16 +1716,16 @@
 "local": "St. Austell"
 },
 "Inglaterra|AFC Stoneham": {
-"fonte": "nome",
-"lat": 50.96103,
-"lng": -1.37283,
-"local": "Middle Stoneham"
+"fonte": "campo",
+"lat": 50.9485,
+"lng": -1.37738,
+"local": "Stoneham Lane Football Complex"
 },
 "Inglaterra|AFC Sudbury": {
-"fonte": "nome",
-"lat": 52.04015,
-"lng": 0.72995,
-"local": "Sudbury"
+"fonte": "campo",
+"lat": 52.04019,
+"lng": 0.71612,
+"local": "AFC Sudbury"
 },
 "Inglaterra|AFC Sudbury Reserves": {
 "fonte": "nome",
@@ -2112,6 +2112,12 @@
 "local": "Ashby-de-la-Zouch"
 },
 "Inglaterra|Ashford Town (Middlesex)": {
+"fonte": "nome",
+"lat": 51.14856,
+"lng": 0.87226,
+"local": "Ashford"
+},
+"Inglaterra|Ashford Town FC (Middx)": {
 "fonte": "nome",
 "lat": 51.14856,
 "lng": 0.87226,
@@ -3269,6 +3275,12 @@
 "lng": 0.30187,
 "local": "Brentwood"
 },
+"Inglaterra|Brentwood Town|Isthmian": {
+"fonte": "nome",
+"lat": 51.62017,
+"lng": 0.30187,
+"local": "Brentwood"
+},
 "Inglaterra|Brentwood Town|NonLeagueHQ": {
 "fonte": "nome",
 "lat": 51.62017,
@@ -3324,10 +3336,10 @@
 "local": "Brigg"
 },
 "Inglaterra|Brightlingsea Regent": {
-"fonte": "nome",
-"lat": 51.81958,
-"lng": 1.0143,
-"local": "Brightlingsea"
+"fonte": "campo",
+"lat": 51.81554,
+"lng": 1.02568,
+"local": "Brightlingsea Regent Football Club"
 },
 "Inglaterra|Brighton": {
 "fonte": "cidade",
@@ -3522,10 +3534,10 @@
 "local": "Broughton Sports Field"
 },
 "Inglaterra|Buckhurst Hill": {
-"fonte": "nome",
-"lat": 51.62686,
-"lng": 0.04153,
-"local": "Buckhurst Hill"
+"fonte": "campo",
+"lat": 51.62731,
+"lng": 0.07085,
+"local": "Roding Lane"
 },
 "Inglaterra|Buckingham FC": {
 "fonte": "nome",
@@ -3761,6 +3773,12 @@
 "lng": 0.13915,
 "local": "Cambridge"
 },
+"Inglaterra|Cambridge City|Isthmian": {
+"fonte": "nome",
+"lat": 52.19758,
+"lng": 0.13915,
+"local": "Cambridge"
+},
 "Inglaterra|Cambridge City|NonLeagueHQ": {
 "fonte": "nome",
 "lat": 52.19758,
@@ -3936,10 +3954,10 @@
 "local": "Chasetown"
 },
 "Inglaterra|Chatham Town": {
-"fonte": "nome",
-"lat": 51.38192,
-"lng": 0.52656,
-"local": "Chatham"
+"fonte": "campo",
+"lat": 51.36864,
+"lng": 0.52134,
+"local": "The Bauvill Stadium"
 },
 "Inglaterra|Cheadle / Sheff Wed": {
 "fonte": "nome",
@@ -4068,10 +4086,10 @@
 "local": "Chesham"
 },
 "Inglaterra|Cheshunt": {
-"fonte": "nome",
-"lat": 51.70205,
-"lng": -0.03359,
-"local": "Cheshunt"
+"fonte": "campo",
+"lat": 51.6944,
+"lng": -0.04243,
+"local": "Cheshunt Stadium"
 },
 "Inglaterra|Cheshunt Development": {
 "fonte": "nome",
@@ -4320,10 +4338,10 @@
 "local": "Owen Street Sports Ground"
 },
 "Inglaterra|Cobham": {
-"fonte": "nome",
-"lat": 51.33001,
-"lng": -0.41208,
-"local": "Cobham"
+"fonte": "campo",
+"lat": 51.32922,
+"lng": -0.41638,
+"local": "Reg Madgwick Stadium"
 },
 "Inglaterra|Cobham / Merstham": {
 "fonte": "nome",
@@ -4625,6 +4643,12 @@
 "lng": -2.091,
 "local": "Cray"
 },
+"Inglaterra|Cray Valley PM": {
+"fonte": "nome",
+"lat": 54.20836,
+"lng": -2.091,
+"local": "Cray"
+},
 "Inglaterra|Cray Wanderers": {
 "fonte": "sofascore",
 "lat": 51.42967,
@@ -4632,6 +4656,12 @@
 "local": "Flamingo Park"
 },
 "Inglaterra|Cray Wanderers|FA": {
+"fonte": "nome",
+"lat": 54.20836,
+"lng": -2.091,
+"local": "Cray"
+},
+"Inglaterra|Cray Wanderers|Isthmian": {
 "fonte": "nome",
 "lat": 54.20836,
 "lng": -2.091,
@@ -4714,6 +4744,12 @@
 "lat": 51.04199,
 "lng": 0.16559,
 "local": "Crowborough Community Stadium"
+},
+"Inglaterra|Crowborough Athletic|Isthmian": {
+"fonte": "nome",
+"lat": 51.059,
+"lng": 0.16359,
+"local": "Crowborough"
 },
 "Inglaterra|Crowborough Athletic|NonLeagueHQ": {
 "fonte": "nome",
@@ -4842,10 +4878,10 @@
 "local": "Darlington"
 },
 "Inglaterra|Dartford": {
-"fonte": "nome",
-"lat": 51.44431,
-"lng": 0.21807,
-"local": "Dartford"
+"fonte": "campo",
+"lat": 51.43718,
+"lng": 0.23168,
+"local": "Princes Park Stadium"
 },
 "Inglaterra|Dartmouth": {
 "fonte": "nome",
@@ -5124,10 +5160,10 @@
 "local": "Dukinfield"
 },
 "Inglaterra|Dulwich Hamlet": {
-"fonte": "nome",
-"lat": 51.44188,
-"lng": -0.08432,
-"local": "Dulwich"
+"fonte": "campo",
+"lat": 51.46131,
+"lng": -0.08396,
+"local": "Champion Hill Stadium"
 },
 "Inglaterra|Dulwich Hamlet Women": {
 "fonte": "nome",
@@ -5268,10 +5304,10 @@
 "local": "East Tilbury"
 },
 "Inglaterra|Eastbourne Borough": {
-"fonte": "nome",
-"lat": 50.76644,
-"lng": 0.27815,
-"local": "Eastbourne"
+"fonte": "campo",
+"lat": 50.80421,
+"lng": 0.32037,
+"local": "Priory Lane"
 },
 "Inglaterra|Eastbourne Town": {
 "fonte": "nome",
@@ -6810,10 +6846,10 @@
 "local": "Henbury"
 },
 "Inglaterra|Hendon": {
-"fonte": "nome",
-"lat": 51.58972,
-"lng": -0.2216,
-"local": "Hendon"
+"fonte": "campo",
+"lat": 51.58157,
+"lng": -0.25583,
+"local": "Silver Jubilee Park"
 },
 "Inglaterra|Hengrove Athletic": {
 "fonte": "nome",
@@ -6858,10 +6894,10 @@
 "local": "Hereford"
 },
 "Inglaterra|Herne Bay": {
-"fonte": "nome",
-"lat": 51.37195,
-"lng": 1.1307,
-"local": "Herne Bay"
+"fonte": "campo",
+"lat": 51.36471,
+"lng": 1.12989,
+"local": "Winch's Field"
 },
 "Inglaterra|Hertford Heath": {
 "fonte": "nome",
@@ -7709,6 +7745,12 @@
 "lng": -0.32931,
 "local": "Leatherhead"
 },
+"Inglaterra|Leatherhead|Isthmian": {
+"fonte": "campo",
+"lat": 51.29346,
+"lng": -0.33507,
+"local": "Fetcham Grove"
+},
 "Inglaterra|Leatherhead|NonLeagueHQ": {
 "fonte": "nome",
 "lat": 51.2955,
@@ -7908,10 +7950,10 @@
 "local": "Leverstock Green"
 },
 "Inglaterra|Lewes": {
-"fonte": "nome",
-"lat": 50.87461,
-"lng": 0.00512,
-"local": "Lewes"
+"fonte": "campo",
+"lat": 50.86901,
+"lng": 0.01227,
+"local": "The Dripping Pan"
 },
 "Inglaterra|Lewisham Borough": {
 "fonte": "nome",
@@ -8544,10 +8586,10 @@
 "local": "March"
 },
 "Inglaterra|Margate": {
-"fonte": "nome",
-"lat": 51.38782,
-"lng": 1.38197,
-"local": "Margate"
+"fonte": "campo",
+"lat": 51.38041,
+"lng": 1.37405,
+"local": "Hartsdown Park"
 },
 "Inglaterra|Marine": {
 "fonte": "nome",
@@ -8896,6 +8938,12 @@
 "lat": 52.56227,
 "lng": 1.23777,
 "local": "Abode Arena"
+},
+"Inglaterra|Mulbarton Wanderers|Isthmian": {
+"fonte": "nome",
+"lat": 52.56048,
+"lng": 1.24231,
+"local": "Mulbarton"
 },
 "Inglaterra|Mulbarton Wanderers|NonLeagueHQ": {
 "fonte": "nome",
@@ -9942,10 +9990,10 @@
 "local": "Ramsey"
 },
 "Inglaterra|Ramsgate": {
-"fonte": "nome",
-"lat": 51.33347,
-"lng": 1.41965,
-"local": "Ramsgate"
+"fonte": "campo",
+"lat": 51.33276,
+"lng": 1.39974,
+"local": "Southwood Stadium"
 },
 "Inglaterra|Raunds Town": {
 "fonte": "nome",
@@ -10979,6 +11027,12 @@
 "lng": -1.33928,
 "local": "South Normanton"
 },
+"Inglaterra|South Park": {
+"fonte": "campo",
+"lat": 51.46681,
+"lng": 0.18667,
+"local": "Whitehall Lane"
+},
 "Inglaterra|South Shields": {
 "fonte": "nome",
 "lat": 54.99874,
@@ -11200,6 +11254,12 @@
 "lat": 50.29514,
 "lng": -5.20092,
 "local": "St. Agnes"
+},
+"Inglaterra|St Albans City": {
+"fonte": "campo",
+"lat": 51.75329,
+"lng": -0.32406,
+"local": "Clarence Park"
 },
 "Inglaterra|St Blazey": {
 "fonte": "nome",
@@ -11430,6 +11490,12 @@
 "local": "Stewkley"
 },
 "Inglaterra|Steyning Town": {
+"fonte": "nome",
+"lat": 50.89022,
+"lng": -0.33022,
+"local": "Steyning"
+},
+"Inglaterra|Steyning Town Community": {
 "fonte": "nome",
 "lat": 50.89022,
 "lng": -0.33022,
@@ -12426,10 +12492,10 @@
 "local": "London Borough of Waltham Forest"
 },
 "Inglaterra|Walthamstow": {
-"fonte": "nome",
-"lat": 51.58447,
-"lng": -0.01882,
-"local": "Walthamstow"
+"fonte": "campo",
+"lat": 51.59836,
+"lng": -0.01001,
+"local": "Wadham Lodge Sports Ground"
 },
 "Inglaterra|Walton & Hersham": {
 "fonte": "nome",
@@ -12810,10 +12876,10 @@
 "local": "Black Notley"
 },
 "Inglaterra|Whitehawk": {
-"fonte": "nome",
-"lat": 50.82587,
-"lng": -0.10721,
-"local": "Whitehawk"
+"fonte": "campo",
+"lat": 50.82141,
+"lng": -0.09628,
+"local": "The Enclosed Ground"
 },
 "Inglaterra|Whitehill & Bordon": {
 "fonte": "nome",
@@ -12978,10 +13044,10 @@
 "local": "Winchester City U23"
 },
 "Inglaterra|Windsor & Eton": {
-"fonte": "nome",
-"lat": 51.48003,
-"lng": -0.61257,
-"local": "Windsor"
+"fonte": "campo",
+"lat": 51.46949,
+"lng": -0.62295,
+"local": "Stag Meadow"
 },
 "Inglaterra|Wingate & Finchley": {
 "fonte": "cidade",
@@ -12990,6 +13056,12 @@
 "local": "Finchley"
 },
 "Inglaterra|Wingate & Finchley|FA": {
+"fonte": "nome",
+"lat": 54.73094,
+"lng": -1.38103,
+"local": "Wingate"
+},
+"Inglaterra|Wingate & Finchley|Isthmian": {
 "fonte": "nome",
 "lat": 54.73094,
 "lng": -1.38103,
