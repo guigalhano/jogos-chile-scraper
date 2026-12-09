@@ -6005,12 +6005,6 @@
 "lng": -0.22174,
 "local": "Craven Cottage"
 },
-"Inglaterra|Fulham / Swansea": {
-"fonte": "nome",
-"lat": 51.47441,
-"lng": -0.20681,
-"local": "Fulham"
-},
 "Inglaterra|Fulham U18": {
 "fonte": "campo",
 "lat": 51.39099,
@@ -7013,12 +7007,6 @@
 "lng": -0.07852,
 "local": "Hertford"
 },
-"Inglaterra|Hertford T / Worthing": {
-"fonte": "nome",
-"lat": 51.79574,
-"lng": -0.07852,
-"local": "Hertford"
-},
 "Inglaterra|Hertford Town": {
 "fonte": "campo",
 "lat": 51.79021,
@@ -7913,12 +7901,6 @@
 "lng": -1.54379,
 "local": "Leeds"
 },
-"Inglaterra|Leeds United Women / Rotherham United Women": {
-"fonte": "nome",
-"lat": 53.79742,
-"lng": -1.54379,
-"local": "Leeds"
-},
 "Inglaterra|Leek CSOB": {
 "fonte": "nome",
 "lat": 53.10576,
@@ -8423,12 +8405,6 @@
 "lng": -0.42986,
 "local": "Kenilworth Road"
 },
-"Inglaterra|Luton Town / Cambridge U": {
-"fonte": "nome",
-"lat": 51.89107,
-"lng": -0.42303,
-"local": "Luton"
-},
 "Inglaterra|Luton Town Ladies": {
 "fonte": "nome",
 "lat": 51.89107,
@@ -8442,10 +8418,10 @@
 "local": "The Brache - Luton"
 },
 "Inglaterra|Luton Town U21": {
-"fonte": "cidade",
-"lat": 51.65209,
-"lng": -0.08102,
-"local": "Enfield"
+"fonte": "campo",
+"lat": 51.89213,
+"lng": -0.53681,
+"local": "Creasey Park - Dunstable"
 },
 "Inglaterra|Luton Town|FA": {
 "fonte": "nome",
@@ -8520,12 +8496,6 @@
 "local": "Lye"
 },
 "Inglaterra|Lye Town Women / Coton Green Ladies": {
-"fonte": "nome",
-"lat": 52.45858,
-"lng": -2.11703,
-"local": "Lye"
-},
-"Inglaterra|Lye Town Women / Peterborough United Women": {
 "fonte": "nome",
 "lat": 52.45858,
 "lng": -2.11703,
@@ -10787,12 +10757,6 @@
 "lng": -1.47023,
 "local": "Sheffield"
 },
-"Inglaterra|Sheffield / Boldon CA_": {
-"fonte": "nome",
-"lat": 53.38066,
-"lng": -1.47023,
-"local": "Sheffield"
-},
 "Inglaterra|Sheffield United": {
 "fonte": "sofascore",
 "lat": 53.37034,
@@ -11651,12 +11615,6 @@
 "lng": -4.83862,
 "local": "Sticker"
 },
-"Inglaterra|Stockport C / Blyth Spar": {
-"fonte": "nome",
-"lat": 53.4079,
-"lng": -2.16024,
-"local": "Stockport"
-},
 "Inglaterra|Stockport County": {
 "fonte": "sofascore",
 "lat": 53.39964,
@@ -11879,12 +11837,6 @@
 "lng": -1.38826,
 "local": "Stadium of Light"
 },
-"Inglaterra|Sunderland / Aston Villa": {
-"fonte": "nome",
-"lat": 54.90585,
-"lng": -1.38287,
-"local": "Sunderland"
-},
 "Inglaterra|Sunderland AFC": {
 "fonte": "nome",
 "lat": 54.90585,
@@ -12006,12 +11958,6 @@
 "local": "County Ground"
 },
 "Inglaterra|Swindon Town Women": {
-"fonte": "nome",
-"lat": 51.56153,
-"lng": -1.78543,
-"local": "Swindon"
-},
-"Inglaterra|Swindon Town Women / Bridgwater United Women": {
 "fonte": "nome",
 "lat": 51.56153,
 "lng": -1.78543,
