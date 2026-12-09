@@ -67,7 +67,7 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139226
+    "bytes": 139323
   },
   {
     "copa": "Women's FA Cup",
@@ -89,32 +89,32 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 176375
+    "bytes": 175532
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
     "status": 200,
-    "bytes": 7445
+    "bytes": 5623
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "jogos_parseados": 20,
     "amostra": [
-      "2026-12-08 19:00 Shrewsbury Town v Blackpool @ ",
-      "2026-12-08 19:00 Stoke City v Charlton Athletic @ ",
-      "2026-12-08 19:00 Kingstonian v Bristol City @ "
+      "2026-12-10 19:00 AFC Bournemouth v Solihull Moors @ ",
+      "2026-12-10 19:00 Queens Park Rangers v Middlesbrough @ ",
+      "2026-12-10 19:00 Wrexham AFC v Exeter City @ "
     ]
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "jogos_parseados": 5,
+    "jogos_parseados": 3,
     "amostra": [
-      "2027-01-23 19:00 Nottingham Forest v Crewe Alexandra @ ",
-      "2027-01-23 19:00 Wigan Athletic v West Ham United @ ",
-      "2027-01-23 19:00 Shrewsbury / Blackpool v QPR / Middlesboro @ "
+      "2027-01-23 19:00 Shrewsbury Town v QPR / Middlesboro @ ",
+      "2027-01-23 19:00 Birmingham City v Charlton Athletic @ ",
+      "2027-01-23 19:00 Aston Villa v Manchester United @ "
     ]
   }
 ]
