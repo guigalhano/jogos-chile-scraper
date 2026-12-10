@@ -1,40 +1,8 @@
 {
-  "gerado_em": "2026-12-08T23:40:18",
+  "gerado_em": "2026-12-10T02:56:54",
   "dias_verificados": 61,
   "total_eventos_lidos_nos_paises_alvo": 0,
   "dias_com_erro": [
-    {
-      "data": "2026-12-08",
-      "debug": {
-        "tentativa_1": {
-          "formato": "2026-12-08",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-08' does not match format '%d-%m-%Y'"
-        },
-        "tentativa_2": {
-          "formato": "08-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
-        }
-      }
-    },
-    {
-      "data": "2026-12-09",
-      "debug": {
-        "tentativa_1": {
-          "formato": "2026-12-09",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-09' does not match format '%d-%m-%Y'"
-        },
-        "tentativa_2": {
-          "formato": "09-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
-        }
-      }
-    },
     {
       "data": "2026-12-10",
       "debug": {
@@ -72,8 +40,8 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-12",
-          "status": 502,
-          "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+          "status": 500,
+          "body": "Issue accurs: time data '2026-12-12' does not match format '%d-%m-%Y'"
         },
         "tentativa_2": {
           "formato": "12-12-2026",
@@ -978,39 +946,41 @@
           "amostra_bruta": "{}"
         }
       }
+    },
+    {
+      "data": "2027-02-07",
+      "debug": {
+        "tentativa_1": {
+          "formato": "2027-02-07",
+          "status": 500,
+          "body": "Issue accurs: time data '2027-02-07' does not match format '%d-%m-%Y'"
+        },
+        "tentativa_2": {
+          "formato": "07-02-2027",
+          "status": 200,
+          "chaves_raiz": [],
+          "amostra_bruta": "{}"
+        }
+      }
+    },
+    {
+      "data": "2027-02-08",
+      "debug": {
+        "tentativa_1": {
+          "formato": "2027-02-08",
+          "status": 500,
+          "body": "Issue accurs: time data '2027-02-08' does not match format '%d-%m-%Y'"
+        },
+        "tentativa_2": {
+          "formato": "08-02-2027",
+          "status": 200,
+          "chaves_raiz": [],
+          "amostra_bruta": "{}"
+        }
+      }
     }
   ],
   "debug_amostra": [
-    {
-      "data": "2026-12-08",
-      "tentativa_1": {
-        "formato": "2026-12-08",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-08' does not match format '%d-%m-%Y'"
-      },
-      "tentativa_2": {
-        "formato": "08-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
-      },
-      "n_leagues": 0
-    },
-    {
-      "data": "2026-12-09",
-      "tentativa_1": {
-        "formato": "2026-12-09",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-09' does not match format '%d-%m-%Y'"
-      },
-      "tentativa_2": {
-        "formato": "09-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
-      },
-      "n_leagues": 0
-    },
     {
       "data": "2026-12-10",
       "tentativa_1": {
@@ -1045,8 +1015,8 @@
       "data": "2026-12-12",
       "tentativa_1": {
         "formato": "2026-12-12",
-        "status": 502,
-        "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+        "status": 500,
+        "body": "Issue accurs: time data '2026-12-12' does not match format '%d-%m-%Y'"
       },
       "tentativa_2": {
         "formato": "12-12-2026",
@@ -1890,6 +1860,36 @@
       },
       "tentativa_2": {
         "formato": "06-02-2027",
+        "status": 200,
+        "chaves_raiz": [],
+        "amostra_bruta": "{}"
+      },
+      "n_leagues": 0
+    },
+    {
+      "data": "2027-02-07",
+      "tentativa_1": {
+        "formato": "2027-02-07",
+        "status": 500,
+        "body": "Issue accurs: time data '2027-02-07' does not match format '%d-%m-%Y'"
+      },
+      "tentativa_2": {
+        "formato": "07-02-2027",
+        "status": 200,
+        "chaves_raiz": [],
+        "amostra_bruta": "{}"
+      },
+      "n_leagues": 0
+    },
+    {
+      "data": "2027-02-08",
+      "tentativa_1": {
+        "formato": "2027-02-08",
+        "status": 500,
+        "body": "Issue accurs: time data '2027-02-08' does not match format '%d-%m-%Y'"
+      },
+      "tentativa_2": {
+        "formato": "08-02-2027",
         "status": 200,
         "chaves_raiz": [],
         "amostra_bruta": "{}"
