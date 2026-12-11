@@ -3,7 +3,7 @@
     "copa": "FA Trophy",
     "url": "https://www.thefa.com/competitions/fa-trophy/fixtures",
     "status": 200,
-    "bytes": 177574
+    "bytes": 177554
   },
   {
     "copa": "FA Trophy",
@@ -35,7 +35,7 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 173190
+    "bytes": 173170
   },
   {
     "copa": "FA Vase",
@@ -51,29 +51,29 @@
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
     "status": 200,
-    "bytes": 160908
+    "bytes": 161334
   },
   {
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
     "jogos_parseados": 8,
     "amostra": [
-      "2027-01-17 13:00 Home Bargains v Hartlepool AFC Supporters @ ",
       "2027-01-17 13:00 FC Childwall v Custys @ ",
-      "2027-01-17 13:00 Southside Athletico v Sileby Athletic @ "
+      "2027-01-17 13:00 FC Circus v Mepal & Sutton @ ",
+      "2027-01-17 13:00 Wrekin View v AFC Sandwell United @ "
     ]
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139323
+    "bytes": 139319
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 177268
+    "bytes": 177248
   },
   {
     "copa": "Women's FA Cup",
@@ -89,32 +89,16 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 175532
-  },
-  {
-    "copa": "FA Youth Cup",
-    "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "status": 200,
-    "bytes": 5623
+    "bytes": 174047
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
-    "jogos_parseados": 20,
+    "jogos_parseados": 19,
     "amostra": [
-      "2026-12-10 19:00 AFC Bournemouth v Solihull Moors @ ",
-      "2026-12-10 19:00 Queens Park Rangers v Middlesbrough @ ",
-      "2026-12-10 19:00 Wrexham AFC v Exeter City @ "
-    ]
-  },
-  {
-    "copa": "FA Youth Cup",
-    "url": "https://www.thefa.com/Competitions/Fixtures/Fixtures?competitionId=6&page=2",
-    "jogos_parseados": 3,
-    "amostra": [
-      "2027-01-23 19:00 Shrewsbury Town v QPR / Middlesboro @ ",
-      "2027-01-23 19:00 Birmingham City v Charlton Athletic @ ",
-      "2027-01-23 19:00 Aston Villa v Manchester United @ "
+      "2026-12-11 19:00 Stockport County v Leicester City @ ",
+      "2026-12-11 19:00 Grimsby Town v Brighton & Hove Albion @ ",
+      "2026-12-12 11:00 Bolton Wanderers v Tottenham Hotspur @ "
     ]
   }
 ]
