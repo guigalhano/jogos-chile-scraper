@@ -2,17 +2,13 @@
   {
     "liga": "LigaPro Serie A",
     "slug": "ecu.1",
-    "jogos": 19,
+    "jogos": 18,
     "erros": 0
-  },
-  {
-    "liga": "LigaPro Serie B",
-    "erro_amostra": "20261227: SSLError: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/soccer/ecu.2/scoreboard?dates=20261227 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)')))"
   },
   {
     "liga": "LigaPro Serie B",
     "slug": "ecu.2",
     "jogos": 0,
-    "erros": 1
+    "erros": 0
   }
 ]
