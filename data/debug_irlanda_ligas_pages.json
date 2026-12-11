@@ -3,7 +3,7 @@
     "liga": "LSL",
     "url": "https://lsl.ie/results-fixtures",
     "status": 200,
-    "bytes": 144398
+    "bytes": 144702
   },
   {
     "liga": "LSL",
@@ -205,15 +205,15 @@
     "liga": "MSL",
     "url": "https://www.munsterseniorleague.ie/fixtures/",
     "post": {
-      "fdate": "09-12-2026",
-      "tdate": "05-09-2027",
+      "fdate": "11-12-2026",
+      "tdate": "07-09-2027",
       "sort": "date"
     },
     "status": 200,
-    "bytes": 130819
+    "bytes": 126119
   },
   {
     "liga": "MSL",
-    "jogos": 11
+    "jogos": 10
   }
 ]
