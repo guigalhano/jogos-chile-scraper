@@ -1169,7 +1169,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17692711; time_sofascore=1072343; status=Programado; fonte_dados=sofascore",
     "categoria": "Femenino",
     "id": "9598b84ac8fec412",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "ESPN",
@@ -1205,7 +1205,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "d8359c1336dc6286",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "FPF",
@@ -1239,7 +1239,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3aa898f58c25e095",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1257,7 +1257,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "962dbc2b7ba0c463",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1275,7 +1275,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "175d0c37021f0cde",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "FPF",
@@ -1405,7 +1405,7 @@
     "lat": -31.89628,
     "lng": -61.85972,
     "id": "3dac536211971ae5",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "FPF",
@@ -1465,12 +1465,15 @@
     "mandante": "Rosario Central",
     "visitante": "River, en Estadio Único Diego Armando Maradona",
     "estadio": "Tricampeones del Mundo, en La Plata.",
-    "rodada": "",
+    "rodada": "Final",
     "url": "https://www.afa.com.ar/Sitio/posts/la-agenda-de-la-afa",
     "extra": "",
     "pais": "Argentina",
     "id": "fabc39b5c8789531",
-    "atualizado_em": "2026-12-11T05:36:18"
+    "atualizado_em": "2026-12-11T05:36:18",
+    "cidade": "Rosario",
+    "lat": -32.914023,
+    "lng": -60.674499
   },
   {
     "fonte": "SofaScore",
@@ -1487,7 +1490,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17707201; time_sofascore=1322614; status=Programado; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "ede84a87ede25189",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1504,7 +1507,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17707198; time_sofascore=1322621; status=Programado; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "733dd82940db7288",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1521,7 +1524,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17682268; time_sofascore=264858; status=Programado; fonte_dados=sofascore",
     "categoria": "Femenino",
     "id": "c0a5c0da6103842f",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "FPF",
@@ -1713,7 +1716,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5ac727cd75c7ff37",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1731,7 +1734,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "074040bc895bcb82",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1749,7 +1752,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "35e1512ab53b9304",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "ESPN",
@@ -2036,7 +2039,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17677036; time_sofascore=265452; status=Programado; fonte_dados=sofascore",
     "categoria": "Femenino",
     "id": "5db68756bfe3a1ca",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2052,7 +2055,7 @@
     "url": "https://www.sofascore.com/football/match/camioneros-arsenal-de-sarandi/wobshBbc#id:17715885",
     "extra": "pais=Argentina; codigo_sofascore=17715885; time_sofascore=253807; status=Programado; fonte_dados=sofascore",
     "id": "277b1e1c2d87cc8b",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "AFA",
@@ -2085,7 +2088,7 @@
     "lat": -34.758744,
     "lng": -58.197052,
     "id": "94435a01daa5ff82",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "AFA",
@@ -2133,7 +2136,7 @@
     "lat": -38.936392,
     "lng": -68.003754,
     "id": "7e4e6be5c4b577b3",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2151,7 +2154,7 @@
     "lat": -33.32771,
     "lng": -60.21659,
     "id": "ad3661ffaac39571",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2169,7 +2172,7 @@
     "lat": -38.95197,
     "lng": -68.05917,
     "id": "67730da12ab28683",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "ESPN",
@@ -2236,7 +2239,7 @@
     "lng": -61.9334,
     "escopo": "Regional",
     "id": "03ff134615872936",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -2283,7 +2286,7 @@
     "lng": -63.066462,
     "escopo": "Regional",
     "id": "1423da73066923b0",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2302,7 +2305,7 @@
     "lng": -62.0095892,
     "escopo": "Regional",
     "id": "1f1e01f3b2fd3e8b",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2321,7 +2324,7 @@
     "lng": -62.713176,
     "escopo": "Regional",
     "id": "4edacbafa733fa97",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2340,7 +2343,7 @@
     "lng": -67.5833,
     "escopo": "Regional",
     "id": "12fd76a57007f3cd",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "AFA",
@@ -2373,7 +2376,7 @@
     "lat": -31.41669,
     "lng": -64.18342,
     "id": "ce6ed7753c31729d",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "ESPN",
@@ -2408,7 +2411,7 @@
     "lng": -62.828637,
     "escopo": "Regional",
     "id": "883650a1fa2a843d",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2426,7 +2429,7 @@
     "lat": -31.663217,
     "lng": -60.725246,
     "id": "cb94e43ab01fe85d",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "campeonatochileno.cl",
@@ -2473,7 +2476,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17707199; time_sofascore=1322620; status=Programado; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "8f8105f9c57f9d6f",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "AFA",
@@ -2538,7 +2541,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "d6250ed0264a8dcc",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2556,7 +2559,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "7690f7c6e68ac879",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2574,7 +2577,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5fe1b5125b159797",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2592,7 +2595,7 @@
     "lat": -34.67839,
     "lng": -58.340605,
     "id": "2ba49eff9d439217",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2610,7 +2613,7 @@
     "lat": -42.7692,
     "lng": -65.03851,
     "id": "2b356e703bbb8fe3",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "ESPN",
@@ -2644,7 +2647,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f8e1a8a1161ec640",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2662,7 +2665,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "609ab1c7c570f638",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2680,7 +2683,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5517d5ea734623b3",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2698,7 +2701,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "dd43f48b20a2ea35",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2716,7 +2719,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "87d53496c531fde5",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2734,7 +2737,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "2e9a631c24f32ea0",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2752,7 +2755,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "088adb49b360f05c",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2770,7 +2773,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "795bbcce8a60fbce",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2788,7 +2791,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f8000931c364a669",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2806,7 +2809,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "0272183840a176fe",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2824,7 +2827,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f38c87005929f76f",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2842,7 +2845,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3b12aba21f2c1202",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2860,7 +2863,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "4f57cbec72e5e37e",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2878,7 +2881,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "75890b9e62b476aa",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2896,7 +2899,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "83b49c54f10368ab",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2914,7 +2917,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "bcf1b5276228c18b",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2932,7 +2935,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "05606fb939b66bac",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2950,7 +2953,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8c03469a9381665d",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2968,7 +2971,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "30c1b9fc550590c6",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -2986,7 +2989,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "7b7421e7e406d91b",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3004,7 +3007,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f793b42957e9c8a6",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3022,7 +3025,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3f13b386959ccba8",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3040,7 +3043,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "1e639aaad5359cd7",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3058,7 +3061,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "7860c7769a5d5250",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3076,7 +3079,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8d1f1fb0245f36b6",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3094,7 +3097,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "513eccb1a94f24d3",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3112,7 +3115,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f69d6f184cb0ac45",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3130,7 +3133,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "075d0ca6a174ad83",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3148,7 +3151,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f4aee70cb36a0b70",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3166,7 +3169,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f3572164eae8f9e8",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3184,7 +3187,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "77bea87101e7f4bb",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3202,7 +3205,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5c8deea85ae73d85",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3220,7 +3223,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "0c53dced2bea6fa4",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3238,7 +3241,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "74fc6fa108973d72",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3256,7 +3259,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3c4f7e49e61a32ef",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3274,7 +3277,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "4f5845ce67114fdd",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3292,7 +3295,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "9a11b7713833686a",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3310,7 +3313,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "e7f1e731d25db390",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3328,7 +3331,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "dd453a9d5ad0b8e5",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3346,7 +3349,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8d7cfd3c9d68544d",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3364,7 +3367,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "b4d6e1506f89951a",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3382,7 +3385,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3d3eb3ce286d9c87",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3400,7 +3403,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "bac04a96b877170c",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3418,7 +3421,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "4acd0355ee5154c6",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -3436,6 +3439,6 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "139588f30cd080e0",
-    "atualizado_em": "2026-12-10T23:07:48+00:00"
+    "atualizado_em": "2026-12-11T13:02:37+00:00"
   }
 ]
