@@ -11,7 +11,7 @@
     "rodada": "Rodada 19",
     "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Brasileiro_Serie_B_2026_30_11_98c2b16ce6.pdf",
     "extra": "pais=Brasil; cidade=Goiânia; data_estimada=true",
-    "id": "0b2511ec59ff33ea",
+    "id": "e9e46b9ce64707af",
     "atualizado_em": "2026-12-11T19:29:45"
   },
   {
@@ -1057,6 +1057,21 @@
     "atualizado_em": "2026-12-11T07:36:05"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Série A",
+    "data": "2026-11-29",
+    "hora": "19:30",
+    "mandante": "Atlético (MG)",
+    "visitante": "Vasco da Gama (RJ)",
+    "estadio": "Arena MRV",
+    "cidade": "Belo Horizonte",
+    "rodada": "Rodada 37",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_02_12_88cdb9d8c3.pdf",
+    "extra": "pais=Brasil; cidade=Belo Horizonte",
+    "id": "04991053e604bb56",
+    "atualizado_em": "2026-12-11T19:29:45"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Bolivia - Liga Profesional Boliviana",
     "data": "2026-11-29",
@@ -1071,21 +1086,6 @@
     "extra": "codigo_espn=401930023; status=Full Time; placar=2-0",
     "id": "6bb4dc3c53d5aed7",
     "atualizado_em": "2026-12-11T07:25:27"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Série A",
-    "data": "2026-11-29",
-    "hora": "19:30",
-    "mandante": "Atlético (MG)",
-    "visitante": "Vasco da Gama (RJ)",
-    "estadio": "Arena MRV",
-    "cidade": "Belo Horizonte",
-    "rodada": "Rodada 37",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_02_12_88cdb9d8c3.pdf",
-    "extra": "pais=Brasil; cidade=Belo Horizonte",
-    "id": "04991053e604bb56",
-    "atualizado_em": "2026-12-11T19:29:45"
   },
   {
     "fonte": "ESPN",
@@ -1690,6 +1690,21 @@
     "atualizado_em": "2026-12-11T06:27:47"
   },
   {
+    "fonte": "CBF",
+    "competicao": "Brasil - Copa do Brasil",
+    "data": "2026-12-06",
+    "hora": "16:00",
+    "mandante": "Grêmio (RS)",
+    "visitante": "Palmeiras (SP)",
+    "estadio": "Mané Garrincha",
+    "cidade": "Brasília",
+    "rodada": "Ida",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Copa_do_Brasil_2026_23_11_771762522c.pdf",
+    "extra": "pais=Brasil; cidade=Brasília",
+    "id": "a6982cea3bd7a20f",
+    "atualizado_em": "2026-12-11T19:29:45"
+  },
+  {
     "fonte": "ESPN",
     "competicao": "Bolivia - Liga Profesional Boliviana",
     "data": "2026-12-06",
@@ -1736,21 +1751,6 @@
     "extra": "codigo_espn=401936943; status=Full Time; placar=2-0",
     "id": "40763dd50177a591",
     "atualizado_em": "2026-12-11T07:25:27"
-  },
-  {
-    "fonte": "CBF",
-    "competicao": "Brasil - Copa do Brasil",
-    "data": "2026-12-06",
-    "hora": "16:00",
-    "mandante": "Grêmio (RS)",
-    "visitante": "Palmeiras (SP)",
-    "estadio": "Mané Garrincha",
-    "cidade": "Brasília",
-    "rodada": "Ida",
-    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Copa_do_Brasil_2026_23_11_771762522c.pdf",
-    "extra": "pais=Brasil; cidade=Brasília",
-    "id": "a6982cea3bd7a20f",
-    "atualizado_em": "2026-12-11T19:29:45"
   },
   {
     "fonte": "ESPN",
@@ -2845,6 +2845,20 @@
     "atualizado_em": "2026-12-11T07:50:58"
   },
   {
+    "fonte": "campeonatochileno.cl",
+    "competicao": "Campeonato Nacional De Futbol Sala Primera",
+    "data": "2026-12-13",
+    "hora": "17:00",
+    "mandante": "Colo Colo Futsal",
+    "visitante": "Coquimbo Unido Futsal",
+    "estadio": "Polideportivo La Granja",
+    "rodada": "",
+    "url": "https://www.campeonatochileno.cl/ligas/campeonato-nacional-de-futbol-sala-primera/",
+    "extra": "",
+    "id": "942317ae917e044b",
+    "atualizado_em": "2026-12-10T02:42:13"
+  },
+  {
     "fonte": "SofaScore",
     "competicao": "Argentina - Fútbol Femenino Primera División A",
     "data": "2026-12-13",
@@ -2995,20 +3009,6 @@
     "atualizado_em": "2026-12-11T13:02:37+00:00"
   },
   {
-    "fonte": "campeonatochileno.cl",
-    "competicao": "Campeonato Nacional De Futbol Sala Primera",
-    "data": "2026-12-13",
-    "hora": "17:00",
-    "mandante": "Colo Colo Futsal",
-    "visitante": "Coquimbo Unido Futsal",
-    "estadio": "Polideportivo La Granja",
-    "rodada": "",
-    "url": "https://www.campeonatochileno.cl/ligas/campeonato-nacional-de-futbol-sala-primera/",
-    "extra": "",
-    "id": "942317ae917e044b",
-    "atualizado_em": "2026-12-10T02:42:13"
-  },
-  {
     "fonte": "ESPN",
     "competicao": "Peru - Liga 1",
     "data": "2026-12-13",
@@ -3074,6 +3074,34 @@
     "escopo": "Regional",
     "id": "03ff134615872936",
     "atualizado_em": "2026-12-11T13:02:37+00:00"
+  },
+  {
+    "fonte": "campeonatochileno.cl",
+    "competicao": "Copa Chile Coca-Cola Zero Azúcar",
+    "data": "2026-12-13",
+    "hora": "18:00",
+    "mandante": "Colo Colo",
+    "visitante": "Universidad de Chile",
+    "estadio": "Estadio Codelco El Teniente",
+    "rodada": "",
+    "url": "https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/",
+    "extra": "",
+    "id": "80817036be064980",
+    "atualizado_em": "2026-12-11T05:36:16"
+  },
+  {
+    "fonte": "campeonatochileno.cl",
+    "competicao": "Copa Chile Coca-Cola Zero Azúcar",
+    "data": "2026-12-13",
+    "hora": "18:00",
+    "mandante": "Finalista 1",
+    "visitante": "Finalista 2",
+    "estadio": "Estadio Codelco El Teniente",
+    "rodada": "",
+    "url": "https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/",
+    "extra": "",
+    "id": "27f858d552830527",
+    "atualizado_em": "2026-12-10T02:42:13"
   },
   {
     "fonte": "SofaScore",
@@ -3183,34 +3211,6 @@
     "lng": -64.18342,
     "id": "ce6ed7753c31729d",
     "atualizado_em": "2026-12-11T13:02:37+00:00"
-  },
-  {
-    "fonte": "campeonatochileno.cl",
-    "competicao": "Copa Chile Coca-Cola Zero Azúcar",
-    "data": "2026-12-13",
-    "hora": "18:00",
-    "mandante": "Colo Colo",
-    "visitante": "Universidad de Chile",
-    "estadio": "Estadio Codelco El Teniente",
-    "rodada": "",
-    "url": "https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/",
-    "extra": "",
-    "id": "80817036be064980",
-    "atualizado_em": "2026-12-11T05:36:16"
-  },
-  {
-    "fonte": "campeonatochileno.cl",
-    "competicao": "Copa Chile Coca-Cola Zero Azúcar",
-    "data": "2026-12-13",
-    "hora": "18:00",
-    "mandante": "Finalista 1",
-    "visitante": "Finalista 2",
-    "estadio": "Estadio Codelco El Teniente",
-    "rodada": "",
-    "url": "https://www.campeonatochileno.cl/ligas/copa-chile-coca-cola-zero-azucar/",
-    "extra": "",
-    "id": "27f858d552830527",
-    "atualizado_em": "2026-12-10T02:42:13"
   },
   {
     "fonte": "ESPN",
