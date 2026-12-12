@@ -80,7 +80,7 @@
     "id": 18817,
     "categoria": 48,
     "temporada": "Primera LPF, Reserves 2026",
-    "eventos_janela": 2,
+    "eventos_janela": 1,
     "erro": null
   },
   "Supercopa Internacional": {
@@ -346,7 +346,7 @@
     "id": 24107,
     "categoria": 1783,
     "temporada": "Copa Hermes Desio 2026",
-    "eventos_janela": 17,
+    "eventos_janela": 9,
     "erro": null
   },
   "U20 Liga Regional de Fútbol General Roca": {
@@ -731,14 +731,7 @@
     "id": 36087,
     "categoria": 1783,
     "temporada": "Liga de Fútbol Centro Santa Cruz  2026",
-    "eventos_janela": 0,
-    "erro": null
-  },
-  "Campeonato No Federado San Luis - Liga Promesas": {
-    "id": 40957,
-    "categoria": 1783,
-    "temporada": "Torneo Cristiano San Luis - Apertura Liga Promesas de Dios 2027",
-    "eventos_janela": 0,
+    "eventos_janela": 4,
     "erro": null
   },
   "Cuba Nuñez": {
@@ -829,7 +822,7 @@
     "id": 36552,
     "categoria": 1783,
     "temporada": "Liga Regional de Fútbol de Laboulaye 2026",
-    "eventos_janela": 2,
+    "eventos_janela": 4,
     "erro": null
   },
   "Liga Regional de Fútbol del Bermejo, Reserve": {
@@ -893,6 +886,13 @@
     "categoria": 1783,
     "temporada": "Torneo Cristiano San Luis - Copa del Rey 2026",
     "eventos_janela": 10,
+    "erro": null
+  },
+  "Torneo Cristiano San Luis - Liga Promesas de Dios": {
+    "id": 40957,
+    "categoria": 1783,
+    "temporada": "Torneo Cristiano San Luis - Apertura Liga Promesas de Dios 2027",
+    "eventos_janela": 0,
     "erro": null
   },
   "U13 Liga Mercedina": {
