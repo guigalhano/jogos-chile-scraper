@@ -51,7 +51,7 @@
     "copa": "FA Sunday Cup",
     "url": "https://www.thefa.com/competitions/grassroots/fa-sunday-cup/fixtures",
     "status": 200,
-    "bytes": 161334
+    "bytes": 161552
   },
   {
     "copa": "FA Sunday Cup",
@@ -67,7 +67,7 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139319
+    "bytes": 139275
   },
   {
     "copa": "Women's FA Cup",
@@ -89,16 +89,16 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 174047
+    "bytes": 173543
   },
   {
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
-    "jogos_parseados": 19,
+    "jogos_parseados": 17,
     "amostra": [
-      "2026-12-11 19:00 Stockport County v Leicester City @ ",
-      "2026-12-11 19:00 Grimsby Town v Brighton & Hove Albion @ ",
-      "2026-12-12 11:00 Bolton Wanderers v Tottenham Hotspur @ "
+      "2026-12-12 11:00 Bolton Wanderers v Tottenham Hotspur @ ",
+      "2027-01-16 19:00 Nottingham Forest v Crewe Alexandra @ ",
+      "2027-01-21 19:00 Ilkeston Town v Liverpool @ "
     ]
   }
 ]
