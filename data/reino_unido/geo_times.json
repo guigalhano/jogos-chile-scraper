@@ -3401,6 +3401,12 @@
 "lng": -0.06881,
 "local": "Falmer"
 },
+"Inglaterra|Brighton & Hove Albion|FA": {
+"fonte": "nome",
+"lat": 50.84541,
+"lng": -0.14972,
+"local": "Brighton and Hove"
+},
 "Inglaterra|Brighton Electricity": {
 "fonte": "nome",
 "lat": 50.82146,
@@ -12311,6 +12317,12 @@
 "lng": -0.20272,
 "local": "Stevenage"
 },
+"Inglaterra|Tottenham Hotspur|FA": {
+"fonte": "nome",
+"lat": 51.5977,
+"lng": -0.06729,
+"local": "Tottenham"
+},
 "Inglaterra|Totterdown United": {
 "fonte": "nome",
 "lat": 51.44094,
@@ -13554,10 +13566,10 @@
 "local": "Adams Park"
 },
 "Inglaterra|Wycombe Wanderers U21": {
-"fonte": "cidade",
-"lat": 51.53447,
-"lng": -0.3205,
-"local": "Perivale"
+"fonte": "campo",
+"lat": 51.63041,
+"lng": -0.80028,
+"local": "Adams Park - Wycombe"
 },
 "Inglaterra|Wycombe Wanderers|FA": {
 "fonte": "nome",
@@ -14431,9 +14443,9 @@
 },
 "Irlanda|Blackrock College AFC": {
 "fonte": "cidade",
-"lat": 53.30186,
-"lng": -6.17883,
-"local": "Blackrock"
+"lat": 53.26424,
+"lng": -6.11484,
+"local": "Killiney"
 },
 "Irlanda|Blarney United FC": {
 "fonte": "nome",
@@ -14533,9 +14545,9 @@
 },
 "Irlanda|Clondalkin Celtic FC": {
 "fonte": "campo",
-"lat": 53.35102,
-"lng": -6.46974,
-"local": "Airlie Heights - Lucan"
+"lat": 53.32183,
+"lng": -6.39894,
+"local": "Clondalkin Sports Centre"
 },
 "Irlanda|Cobh Ramblers": {
 "fonte": "nome",
@@ -14767,9 +14779,9 @@
 },
 "Irlanda|Esker Celtic FC Seniors": {
 "fonte": "cidade",
-"lat": 53.35672,
-"lng": -6.45015,
-"local": "Lucan"
+"lat": 53.34938,
+"lng": -6.26056,
+"local": "Dublin"
 },
 "Irlanda|Everton": {
 "fonte": "nome",
@@ -14941,9 +14953,9 @@
 },
 "Irlanda|Jobstown Celtic FC": {
 "fonte": "campo",
-"lat": 53.28486,
-"lng": -6.39599,
-"local": "Jobstown Park - Tallaght"
+"lat": 53.34132,
+"lng": -6.40979,
+"local": "South Dublin Football League - Lucan"
 },
 "Irlanda|Kanturk AFC": {
 "fonte": "nome",
@@ -15103,9 +15115,9 @@
 },
 "Irlanda|Liffey Wanderers": {
 "fonte": "campo",
-"lat": 53.34036,
-"lng": -6.21984,
-"local": "Ringsend Astro"
+"lat": 53.34028,
+"lng": -6.21997,
+"local": "Irishtown Stadium"
 },
 "Irlanda|Liffeybank FC": {
 "fonte": "cidade",
@@ -15301,9 +15313,9 @@
 },
 "Irlanda|Palmerstown FC": {
 "fonte": "campo",
-"lat": 53.35102,
-"lng": -6.46974,
-"local": "Airlie Heights - Lucan"
+"lat": 53.35607,
+"lng": -6.36472,
+"local": "Mill Lane - Palmerstown"
 },
 "Irlanda|Peamount United": {
 "fonte": "nome",
@@ -15655,9 +15667,9 @@
 },
 "Irlanda|Tallaght United FC": {
 "fonte": "campo",
-"lat": 53.27581,
-"lng": -6.36303,
-"local": "Aylesbury Park"
+"lat": 53.28141,
+"lng": -6.37309,
+"local": "Sean Walsh Park - Tallaght"
 },
 "Irlanda|Temple United AFC": {
 "fonte": "nome",
