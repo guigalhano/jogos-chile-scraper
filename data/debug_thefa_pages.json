@@ -47,23 +47,19 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139304
+    "bytes": 139281
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 175417
+    "bytes": 157682
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
-    "jogos_parseados": 17,
-    "amostra": [
-      "2026-12-13 12:00 Norwich City Women v Bristol City Women @ ",
-      "2026-12-13 13:00 Sheffield United Women v Burnley Women @ ",
-      "2026-12-13 13:00 Durham Women v Stoke City Women @ "
-    ]
+    "jogos_parseados": 0,
+    "amostra": []
   },
   {
     "copa": "FA Youth Cup",
