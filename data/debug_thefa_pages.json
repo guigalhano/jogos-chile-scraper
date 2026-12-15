@@ -3,13 +3,17 @@
     "copa": "FA Trophy",
     "url": "https://www.thefa.com/competitions/fa-trophy/fixtures",
     "status": 200,
-    "bytes": 158760
+    "bytes": 173992
   },
   {
     "copa": "FA Trophy",
     "url": "https://www.thefa.com/competitions/fa-trophy/fixtures",
-    "jogos_parseados": 0,
-    "amostra": []
+    "jogos_parseados": 16,
+    "amostra": [
+      "2027-01-16 15:00 Southend United v Buxton @ ",
+      "2027-01-16 15:00 Chesham United v FC Halifax Town @ ",
+      "2027-01-16 15:00 Boston United v Eastbourne Borough @ "
+    ]
   },
   {
     "copa": "FA Vase",
@@ -47,19 +51,23 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139281
+    "bytes": 139240
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 157682
+    "bytes": 172718
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
-    "jogos_parseados": 0,
-    "amostra": []
+    "jogos_parseados": 16,
+    "amostra": [
+      "2027-01-17 13:00 London City Lionesses LFC v Manchester City Women @ ",
+      "2027-01-17 13:00 Bristol City Women v Liverpool Women @ ",
+      "2027-01-17 13:00 Manchester United Women v Dulwich Hamlet Women @ "
+    ]
   },
   {
     "copa": "FA Youth Cup",
