@@ -2921,5 +2921,15 @@ window.LOCAIS_BRASIL = [
   ["SP", "Estádio Zézinho Magalhães", "Estádio Zézinho Magalhães", "Jaú", -22.2962, -48.57154, "https://mapcarta.com/pt/W328036304"],
   ["SP", "Ibrachina Arena", "Ibrachina Arena", "São Paulo", -23.566, -46.603, "https://orcascore.com/es/estadio/ibrachina-arena"],
   ["SP", "Estádio Mun. Orlando Batista Novelli", "Estádio Mun. Orlando Batista Novelli", "Barueri", -23.51292, -46.89948, "https://mapcarta.com/pt/W214491463"],
+  // Copa do Brasil 2027, 1ª fase (coordenadas do OpenStreetMap)
+  ["PA", "Modelão", "Estádio Modelão", "Castanhal", -1.28615, -47.92706, "https://www.openstreetmap.org/way/244471728"],
+  ["SC", "Hercílio Luz", "Estádio Doutor Hercílio Luz", "Itajaí", -26.90827, -48.65991, "https://www.openstreetmap.org/way/655680320"],
+  ["TO", "Mirandão", "Estádio Leôncio de Souza Miranda (Mirandão)", "Araguaína", -7.22564, -48.25455, "https://www.openstreetmap.org/way/133500160"],
+  ["AL", "Juca Sampaio", "Estádio Juca Sampaio", "Palmeira dos Índios", -9.41325, -36.6353, "https://www.openstreetmap.org/way/485689402"],
+  ["CE", "Mauro Sampaio", "Arena Mauro Sampaio (Romeirão)", "Juazeiro do Norte", -7.22394, -39.31791, "https://www.openstreetmap.org/way/235239174"],
+  ["BA", "Waldomiro Borges", "Estádio Waldomiro Borges", "Jequié", -13.87612, -40.08376, "https://www.openstreetmap.org/way/265345095"],
+  ["MS", "Virotão", "Estádio Municipal José Cândido dos Santos Virote (Virotão)", "Naviraí", -23.05731, -54.19005, "https://www.openstreetmap.org/way/110352021"],
+  ["PR", "Vila Capanema", "Estádio Durival Britto e Silva (Vila Capanema)", "Curitiba", -25.43939, -49.25584, "https://www.openstreetmap.org/way/634198717"],
+  ["DF", "Augustinho Lima", "Estádio Augustinho Lima", "Sobradinho", -15.6527, -47.78527, "https://www.openstreetmap.org/way/1355788332"],
 ].map(([uf, alias, nome, cidade, lat, lng, fonte]) =>
   ({uf, alias, nome, cidade, lat, lng, fonte, municipal: !fonte}));
