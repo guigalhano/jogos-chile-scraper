@@ -25,7 +25,7 @@ def fixtures():
             if date.fromisoformat(start) < date.today() or start != end:
                 continue
             row = dict(fonte='PDF 2027 ' + game['uf'],
-                       competicao='Brasil - Campeonato ' + game['campeonato'],
+                       competicao='Brasil - ' + ('' if game['campeonato'].startswith('Copa ') else 'Campeonato ') + game['campeonato'],
                        data=start, rodada='Rodada ' + game['rodada'],
                        extra='pais=Brasil; uf=' + game['uf'], pais='Brasil')
             for field in ('hora', 'mandante', 'visitante', 'estadio', 'cidade', 'url'):
