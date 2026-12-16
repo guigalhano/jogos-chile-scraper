@@ -2195,6 +2195,12 @@
 "lng": -1.71786,
 "local": "Bodymoor Heath Training Ground"
 },
+"Inglaterra|Aston Villa Women": {
+"fonte": "nome",
+"lat": 52.50664,
+"lng": -1.88127,
+"local": "Aston"
+},
 "Inglaterra|Aston Villa|FA": {
 "fonte": "nome",
 "lat": 52.50664,
@@ -2825,6 +2831,12 @@
 "lng": -1.70734,
 "local": "The DCS Stadium"
 },
+"Inglaterra|Birmingham City Women": {
+"fonte": "nome",
+"lat": 52.4949,
+"lng": -1.85184,
+"local": "Birmingham"
+},
 "Inglaterra|Birmingham City|FA": {
 "fonte": "nome",
 "lat": 52.4949,
@@ -3401,6 +3413,12 @@
 "lng": -0.06881,
 "local": "Falmer"
 },
+"Inglaterra|Brighton & Hove Albion Women": {
+"fonte": "nome",
+"lat": 50.84541,
+"lng": -0.14972,
+"local": "Brighton and Hove"
+},
 "Inglaterra|Brighton & Hove Albion|FA": {
 "fonte": "nome",
 "lat": 50.84541,
@@ -3466,6 +3484,12 @@
 "lat": 51.51175,
 "lng": -2.572,
 "local": "Filton"
+},
+"Inglaterra|Bristol City Women": {
+"fonte": "nome",
+"lat": 51.44301,
+"lng": -2.58166,
+"local": "City of Bristol"
 },
 "Inglaterra|Bristol Manor Farm": {
 "fonte": "nome",
@@ -3995,6 +4019,12 @@
 "lng": 0.17872,
 "local": "Crayford"
 },
+"Inglaterra|Charlton Athletic Women": {
+"fonte": "nome",
+"lat": 51.48261,
+"lng": 0.03654,
+"local": "Charlton"
+},
 "Inglaterra|Charnock Richard": {
 "fonte": "nome",
 "lat": 53.63472,
@@ -4096,6 +4126,12 @@
 "lat": 51.40513,
 "lng": -0.28196,
 "local": "Kingsmeadow - Kingston upon Thames"
+},
+"Inglaterra|Chelsea Women": {
+"fonte": "nome",
+"lat": 51.48886,
+"lng": -0.16538,
+"local": "Chelsea"
 },
 "Inglaterra|Chelsea|FA": {
 "fonte": "nome",
@@ -7943,6 +7979,12 @@
 "lng": -1.2078,
 "local": "Loughborough"
 },
+"Inglaterra|Leicester City Women": {
+"fonte": "nome",
+"lat": 52.6362,
+"lng": -1.1332,
+"local": "Leicester"
+},
 "Inglaterra|Leicester City|FA": {
 "fonte": "nome",
 "lat": 52.6362,
@@ -8218,6 +8260,12 @@
 "lat": 51.43662,
 "lng": 0.2303,
 "local": "Princes Park"
+},
+"Inglaterra|London City Lionesses LFC": {
+"fonte": "nome",
+"lat": 51.50745,
+"lng": -0.12777,
+"local": "Greater London"
 },
 "Inglaterra|London Colney": {
 "fonte": "nome",
@@ -8644,6 +8692,12 @@
 "lat": 53.49605,
 "lng": -2.51715,
 "local": "Leigh"
+},
+"Inglaterra|Manchester United Women": {
+"fonte": "nome",
+"lat": 53.44246,
+"lng": -2.23245,
+"local": "Manchester"
 },
 "Inglaterra|Mangotsfield United": {
 "fonte": "nome",
@@ -11171,6 +11225,12 @@
 "lng": -1.37191,
 "local": "Silverlake Stadium - Eastleigh"
 },
+"Inglaterra|Southampton Women": {
+"fonte": "nome",
+"lat": 50.90253,
+"lng": -1.40419,
+"local": "Southampton"
+},
 "Inglaterra|Southend Manor": {
 "fonte": "nome",
 "lat": 51.53882,
@@ -11700,10 +11760,10 @@
 "local": "Stoke"
 },
 "Inglaterra|Stoke City U21": {
-"fonte": "campo",
-"lat": 52.98834,
-"lng": -2.17559,
-"local": "bet365 Stadium - Stoke"
+"fonte": "cidade",
+"lat": 53.0162,
+"lng": -2.18126,
+"local": "Stoke"
 },
 "Inglaterra|Stoke City Women": {
 "fonte": "nome",
@@ -12316,6 +12376,12 @@
 "lat": 51.90167,
 "lng": -0.20272,
 "local": "Stevenage"
+},
+"Inglaterra|Tottenham Hotspur Women": {
+"fonte": "nome",
+"lat": 51.5977,
+"lng": -0.06729,
+"local": "Tottenham"
 },
 "Inglaterra|Tottenham Hotspur|FA": {
 "fonte": "nome",
