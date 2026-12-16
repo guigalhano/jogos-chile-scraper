@@ -42,6 +42,9 @@ jobs:
       - name: Corrigir cidades e nomes
         run: python3 corrigir_brasil_cidades.py
       
+      - name: Incorporar jogos com dia definido nos PDFs de 2027
+        run: python3 importar_brasil_2027.py
+
       - name: Commit changes
         run: |
           git config user.name "GitHub Actions"
