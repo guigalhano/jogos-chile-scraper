@@ -71,6 +71,7 @@ const I18N = {
     city_confirm: "Cidade a confirmar",
     round_confirm: "Rodada a confirmar",
     source: "Fonte",
+    city_point: "Localização aproximada da cidade",
     on_map: "No mapa",
     without_coords: "Sem coordenadas",
     championship_fallback: "Competição",
@@ -149,6 +150,7 @@ const I18N = {
     city_confirm: "Ciudad por confirmar",
     round_confirm: "Fecha/rueda por confirmar",
     source: "Fuente",
+    city_point: "Ubicación aproximada de la ciudad",
     on_map: "En el mapa",
     without_coords: "Sin coordenadas",
     championship_fallback: "Competición",
@@ -597,9 +599,34 @@ function extractCidadeFromExtra(extra) {
   return m ? m[1].trim() : "";
 }
 
+const ESTADOS_BR = {
+  AC:"Acre", AL:"Alagoas", AP:"Amapá", AM:"Amazonas", BA:"Bahia", CE:"Ceará",
+  DF:"Distrito Federal", ES:"Espírito Santo", GO:"Goiás", MA:"Maranhão",
+  MT:"Mato Grosso", MS:"Mato Grosso do Sul", MG:"Minas Gerais", PA:"Pará",
+  PB:"Paraíba", PR:"Paraná", PE:"Pernambuco", PI:"Piauí", RJ:"Rio de Janeiro",
+  RN:"Rio Grande do Norte", RS:"Rio Grande do Sul", RO:"Rondônia", RR:"Roraima",
+  SC:"Santa Catarina", SP:"São Paulo", SE:"Sergipe", TO:"Tocantins"
+};
+
+function estadoBrasil(valor) {
+  return ESTADOS_BR[String(valor || "").trim().toUpperCase()] || valor || "";
+}
+
 function extractEstadoFromExtra(extra) {
-  const m = String(extra || "").match(/estado\s*=\s*([^;]+)/i);
-  return m ? m[1].trim() : "";
+  const m = String(extra || "").match(/(?:^|;)\s*(?:estado|uf)\s*=\s*([^;]+)/i);
+  return estadoBrasil(m?.[1].trim());
+}
+
+function localRevisado(j, estado, nome) {
+  if (!estado || !nome) return null;
+  const cidade = j.cidade || extractCidadeFromExtra(j.extra);
+  const candidatos = (window.LOCAIS_BRASIL || []).filter(s =>
+    normalize(ESTADOS_BR[s.uf]) === normalize(estado) &&
+    [s.alias, s.nome].some(n => normalize(n) === normalize(nome)) &&
+    (!cidade || normalize(s.cidade) === normalize(cidade) ||
+      (j.fonte === "FBF" && s.uf === "BA" && normalize(cidade) === "recife")));
+  if (candidatos.length !== 1) return null;
+  return {...candidatos[0], regiao: ESTADOS_BR[candidatos[0].uf]};
 }
 
 // Fallback: quando o scraper não informa o estádio (comum em jogos em casa
@@ -1359,21 +1386,15 @@ function enrichGames(rawGames) {
     // Tigre") - a busca nacional não teria como resolver a cidade sozinha,
     // por isso tenta a base curada ESTADIOS_GOIAS primeiro.
     const ehFGF = j.fonte === "FGF";
-    let stadium = ehFMF ? null
+    const estadoExtra = extractEstadoFromExtra(j.extra);
+    const estado = pais === "Brasil" ? estadoBrasil(j.uf || estadoExtra || j.regiao) : estadoExtra;
+    const revisado = pais === "Brasil" && localRevisado(j, estado, estadioBruto);
+    const generico = /^(arena|campo|parque|estadio|municipal|estadio municipal)$/.test(normalize(estadioBruto));
+    let stadium = revisado || (ehFMF || (pais === "Brasil" && generico) ? null
       : ehFCF ? (matchStadiumInList(estadioBruto, window.ESTADIOS_CEARA || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
       : ehFPFPE ? (matchStadiumInList(estadioBruto, window.ESTADIOS_PERNAMBUCO || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
       : ehFGF ? (matchStadiumInList(estadioBruto, window.ESTADIOS_GOIAS || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
-      : findStadiumInfo(estadioBruto, pais, j.mandante);
-    // Se o estádio casado (nacional ou curado) é de um estado DIFERENTE do
-    // "estado=" explícito gravado pelo scraper no extra, o match é quase
-    // certamente falso positivo por nome parecido (ex.: um estádio genérico
-    // chamado só "Arena" em outro estado batendo por substring com "Arena
-    // Tal Coisa"). Descarta o match inteiro - não só a região, mas também
-    // lat/lng/cidade dele - em vez de confiar parcialmente nele.
-    const estadoExtra = extractEstadoFromExtra(j.extra);
-    if (stadium && estadoExtra && stadium.regiao && normalize(estadoExtra) !== normalize(stadium.regiao)) {
-      stadium = null;
-    }
+      : findStadiumInfo(estadioBruto, pais, j.mandante));
     let estadioFallback = false;
     if (!stadium && !estadioBruto && pais !== "Brasil") {
       stadium = findDefaultHomeStadium(j.mandante, pais);
@@ -1471,24 +1492,32 @@ function enrichGames(rawGames) {
     // generico/padrao, nao a cidade real do jogo). Quando achamos um estadio
     // ou clube com cidade especifica (Barra Mansa, Saquarema, Petropolis...),
     // essa e mais confiavel e deve ter prioridade sobre o valor generico.
+    const cidadeFonte = j.cidade || extractCidadeFromExtra(j.extra);
+    if (stadium && !revisado && (
+      (estado && stadium.regiao && normalize(estado) !== normalize(estadoBrasil(stadium.regiao))) ||
+      (pais === "Brasil" && cidadeFonte && stadium.cidade && j.fonte !== "FFERJ" &&
+       normalize(cidadeFonte) !== normalize(stadium.cidade)))) {
+      stadium = null;
+      estadioFallback = false;
+    }
     const ehFFERJ = j.fonte === "FFERJ";
-    const cidadeResolvida = (ehFFERJ && stadium?.cidade)
+    const cidadeResolvida = revisado || (ehFFERJ && stadium?.cidade)
       ? stadium.cidade
       : (j.cidade || stadium?.cidade || extractCidadeFromExtra(j.extra) || "");
     let cidadeCoords = null;
     let regiaoPorCidade = "";
-    if (!stadium?.lat && !j.lat && cidadeResolvida) {
+    if (pais === "Brasil" && !stadium?.lat && !j.lat && cidadeResolvida) {
       const chave = normalize(cidadeResolvida);
-      if (window.CIDADES_MG && window.CIDADES_MG[chave]) {
+      if ((!estado || normalize(estado) === normalize(ESTADOS_BR.MG)) && window.CIDADES_MG && window.CIDADES_MG[chave]) {
         cidadeCoords = window.CIDADES_MG[chave];
         regiaoPorCidade = "Minas Gerais";
-      } else if (window.CIDADES_SP && window.CIDADES_SP[chave]) {
+      } else if ((!estado || normalize(estado) === normalize(ESTADOS_BR.SP)) && window.CIDADES_SP && window.CIDADES_SP[chave]) {
         cidadeCoords = window.CIDADES_SP[chave];
         regiaoPorCidade = "São Paulo";
-      } else if (window.CIDADES_RJ && window.CIDADES_RJ[chave]) {
+      } else if ((!estado || normalize(estado) === normalize(ESTADOS_BR.RJ)) && window.CIDADES_RJ && window.CIDADES_RJ[chave]) {
         cidadeCoords = window.CIDADES_RJ[chave];
         regiaoPorCidade = "Rio de Janeiro";
-      } else if (window.CIDADES_ES && window.CIDADES_ES[chave]) {
+      } else if ((!estado || normalize(estado) === normalize(ESTADOS_BR.ES)) && window.CIDADES_ES && window.CIDADES_ES[chave]) {
         cidadeCoords = window.CIDADES_ES[chave];
         regiaoPorCidade = "Espírito Santo";
       }
@@ -1501,7 +1530,8 @@ function enrichGames(rawGames) {
       pais,
       escopo,
       categoria,
-      estadio: estadioBruto || (estadioFallback ? stadium.nome : ""),
+      pontoMunicipal: Boolean(cidadeCoords || stadium?.municipal || /aproximado.*cidade/i.test(stadium?.fonte || "")),
+      estadio: revisado?.nome || estadioBruto || (estadioFallback ? stadium.nome : ""),
       cidade: cidadeResolvida,
       // Nome canônico do clube (junta variantes como "Cruzeiro (MG)" /
       // "CRUZEIRO - SAF" / "Cruzeiro" num único rótulo) - ver
@@ -1519,7 +1549,7 @@ function enrichGames(rawGames) {
       // Manoel Ferreira Brito" em Terra Alta/PA por compartilhar "manoel" e
       // "ferreira"). Mantém stadium?.regiao como fallback para fontes que
       // não gravam "estado=" no extra.
-      regiao: j.regiao || estadoExtra || stadium?.regiao || regiaoPorCidade,
+      regiao: estado || j.regiao || stadium?.regiao || regiaoPorCidade,
       lat: j.lat || stadium?.lat || cidadeCoords?.lat || null,
       lng: j.lng || stadium?.lng || cidadeCoords?.lng || null,
       temMapa: Boolean(j.lat && j.lng) || Boolean(stadium?.lat && stadium?.lng) || Boolean(cidadeCoords),
@@ -1775,7 +1805,7 @@ function renderMatchCard(j) {
 
       <div class="badges">
         <span class="badge badge--pais">${BANDEIRA_PAIS[j.pais] || "🏳️"} ${escapeHtml(j.pais)}</span>
-        ${j.temMapa ? `<span class="badge">${t("on_map")}</span>` : `<span class="badge noMap">${t("without_coords")}</span>`}
+        ${j.temMapa ? `<span class="badge">${t(j.pontoMunicipal ? "city_point" : "on_map")}</span>` : `<span class="badge noMap">${t("without_coords")}</span>`}
         ${j.url ? `<span class="badge"><a href="${escapeHtml(j.url)}" target="_blank" rel="noopener">${t("source")}</a></span>` : ""}
       </div>
     </article>
@@ -1790,6 +1820,7 @@ function markerPopup(j) {
       ${escapeHtml(formatDate(j.data))} · ${escapeHtml(j.hora || t("time_confirm"))}<br>
       🏟️ ${escapeHtml(j.estadio || t("stadium_confirm"))}${j._estadioFallback ? ` <em class="estimated">(${t("estimated_venue")})</em>` : ""}<br>
       📍 ${escapeHtml(j.cidade || "")}${j.regiao ? " · " + escapeHtml(j.regiao) : ""}<br>
+      ${j.pontoMunicipal ? `<em>${t("city_point")}</em><br>` : ""}
       ${j.extra ? `ℹ️ ${escapeHtml(j.extra)}<br>` : ""}
       ${j.url ? `<a href="${escapeHtml(j.url)}" target="_blank" rel="noopener">${t("see_source")}</a>` : ""}
     </div>
