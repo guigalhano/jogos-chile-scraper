@@ -51,8 +51,8 @@ window.ESTADIOS_BRASIL = [
     aliases: ["arena mrv"],
     cidade: "Belo Horizonte",
     regiao: "Minas Gerais",
-    lat: -19.8657,
-    lng: -44.0994,
+    lat: -19.930556,
+    lng: -44.016111,
   },
   {
     nome: "Arena da Baixada",
@@ -2809,7 +2809,7 @@ window.ESTADIO_MANDANTE_PADRAO_FPF = {
   "fluminense": { nome: "Estádio Jornalista Mário Filho (Maracanã)", cidade: "Rio de Janeiro", regiao: "Rio de Janeiro", lat: -22.9121, lng: -43.2302 },
   "vasco": { nome: "Estádio São Januário", cidade: "Rio de Janeiro", regiao: "Rio de Janeiro", lat: -22.8917, lng: -43.2286 },
   "botafogo": { nome: "Estádio Nilton Santos (Engenhão)", cidade: "Rio de Janeiro", regiao: "Rio de Janeiro", lat: -22.8925, lng: -43.23 },
-  "atletico-mg": { nome: "Arena MRV", cidade: "Belo Horizonte", regiao: "Minas Gerais", lat: -19.8645, lng: -44.0755 },
+  "atletico-mg": { nome: "Arena MRV", cidade: "Belo Horizonte", regiao: "Minas Gerais", lat: -19.930556, lng: -44.016111 },
   "itabirito-mg": { nome: "Sede do Itabirito EC", cidade: "Itabirito", regiao: "Minas Gerais", lat: -20.2506, lng: -43.8014 },
 };
 
@@ -2851,6 +2851,18 @@ window.ESTADIO_MANDANTE_PADRAO_CBF = {
 // Nome da tabela, nome de exibição e ponto verificado por UF.
 // Fonte nula indica centro municipal (kelvins/municipios-brasileiros).
 window.LOCAIS_BRASIL = [
+  ["MG", "Estádio Municipal Juvêncio Augusto Soares", "Estádio Municipal Juvêncio Augusto Soares", "Montes Claros", -16.74228, -43.83692, "https://mapcarta.com/pt/W159428277"],
+  ["MG", "Irmão Gino Maria Rossi \"Manduzão\"", "Irmão Gino Maria Rossi \"Manduzão\"", "Pouso Alegre", -22.251726, -45.923069, "https://brfirmas.org/Estadio%2BManduzao-2218538"],
+  ["MG", "Estádio Antônio Guimarães de Almeida - Almeidão", "Estádio Antônio Guimarães de Almeida - Almeidão", "Tombos", -20.90744, -42.03142, "https://mapcarta.com/pt/W318109717"],
+  ["MG", "Estádio Vera Cruz - Arena URBSAN", "Estádio Vera Cruz - Arena URBSAN", "Betim", -19.93155, -44.17968, "https://mapcarta.com/pt/W1373790008"],
+  ["MG", "Estádio Municipal Castor Cifuentes \"Alçapão do Bonfim\"", "Estádio Municipal Castor Cifuentes \"Alçapão do Bonfim\"", "Nova Lima", -19.9875, -43.84472, "https://pt.aroundus.com/p/4308928-estadio-municipal-castor-cifuentes"],
+  ["MG", "Arena Vencer Complexo Esportivo Multiuso SPE LTDA - Arena MRV", "Arena Vencer Complexo Esportivo Multiuso SPE LTDA - Arena MRV", "Belo Horizonte", -19.930556, -44.016111, "https://es.wikipedia.org/wiki/Arena_MRV"],
+  ["MG", "Estádio Raimundo Sampaio - Arena Independência", "Estádio Raimundo Sampaio - Arena Independência", "Belo Horizonte", -19.90858, -43.91782, "https://mapcarta.com/pt/26954046"],
+  ["MG", "Parque do Sabiá", "Parque do Sabiá", "Uberlândia", -18.912965, -48.235805, "https://commons.wikimedia.org/wiki/File%3AEst%C3%A1dio_Municipal_Parque_do_Sabi%C3%A1.jpg"],
+  ["MG", "Estádio Zama Maciel - Arena DB", "Estádio Zama Maciel - Arena DB", "Patos de Minas", -18.5967, -46.52152, "https://mapcarta.com/W225759025"],
+  ["MG", "Joaquim Henrique Nogueira \"Arena do Jacaré\"", "Joaquim Henrique Nogueira \"Arena do Jacaré\"", "Sete Lagoas", -19.47842, -44.2221, "https://mapcarta.com/pt/W223412888"],
+  ["MG", "Dilzon Melo \"Melão\"", "Dilzon Melo \"Melão\"", "Varginha", -21.57, -45.414167, "https://es.wikipedia.org/wiki/Estadio_Municipal_Prefeito_Dilzon_Luiz_de_Melo"],
+  ["MG", "Estádio Municipal Governador Magalhães Pinto \"Mineirão\"", "Estádio Municipal Governador Magalhães Pinto \"Mineirão\"", "Belo Horizonte", -19.865962, -43.971124, "https://www.adezfutebol.com.br/copa-2027/sedes/belo-horizonte"],
   ["AM", "Arena", "Arena da Amazônia", "Manaus", -3.08325, -60.02801, "https://mapcarta.com/pt/W832745951"],
   ["AM", "Colina", "Estádio Ismael Benigno (Colina)", "Manaus", -3.12163, -60.03769, "https://mapcarta.com/pt/W43290967"],
   ["AM", "F. Garcia", "Estádio Francisco Garcia", "Rio Preto da Eva", -2.70072, -59.69952, "https://mapcarta.com/pt/W485972581"],

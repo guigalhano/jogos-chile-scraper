@@ -50,7 +50,6 @@ from urllib.parse import urljoin, urlparse, parse_qs
 
 import requests
 from bs4 import BeautifulSoup
-from playwright.sync_api import sync_playwright
 
 
 OUT_DIR = Path("data")
@@ -475,6 +474,51 @@ def walk_json(data: Any, url: str, d: str, competicao_fallback: str, fallback_da
     return out
 
 
+MODULO_I_URL = "https://m.fmf.com.br/competicoes/proxjogos.aspx?d=1"
+
+
+def modulo_i_2027(html: bytes) -> list[Partido]:
+    """A FMF agrupa vários jogos sob uma data e publica alterações fora da ordem numérica."""
+    soup = BeautifulSoup(html, "html.parser")
+    lines = [clean_text(x) for x in soup.stripped_strings]
+    if "MÓDULO I - 2027" not in lines:
+        return []
+    games = {}
+    day = rodada = ""
+    for i, line in enumerate(lines):
+        if re.fullmatch(r"RODADA [1-6]", line, re.I):
+            rodada = line.title()
+            day = ""
+        elif DATE_LONG_RE.search(line):
+            day = parse_date_any(line)
+        elif (m := JOGO_RE.fullmatch(line)) and day.startswith("2027-") and rodada:
+            num = int(m[1])
+            if not 1 <= num <= 36 or i+5 >= len(lines):
+                continue
+            home, sep, away, venue, city = lines[i+1:i+6]
+            hour = lines[i-1]
+            if sep != "X" or not TIME_RE.fullmatch(hour) or int(rodada.split()[1]) != (num-1)//6+1:
+                continue
+            city = normalizar_cidade(city).replace("Uberlandia", "Uberlândia")
+            games[num] = Partido(
+                fonte="FMF", competicao="Brasil - FMF - Campeonato Mineiro - Módulo I 2027",
+                data=day, hora=hour, mandante=home, visitante=away,
+                estadio=venue, cidade=city, rodada=rodada, url=MODULO_I_URL,
+                extra=f"pais=Brasil; estado=Minas Gerais; codigo_mineiro=2027-{num}; jogo_numero={num}",
+            )
+    return list(games.values())
+
+
+def consultar_modulo_i():
+    try:
+        response = requests.get(MODULO_I_URL, headers=HEADERS, timeout=30)
+        response.raise_for_status()
+        return modulo_i_2027(response.content)
+    except requests.RequestException as exc:
+        print(f"[AVISO] FMF móvel indisponível: {exc}")
+        return []
+
+
 def parse_text_patterns(lines: list[str], url: str, d: str, competicao_nome: str) -> list[Partido]:
     out = []
     current_date = ""
@@ -626,6 +670,7 @@ def discover_hierarchy_via_playwright(home_url: str) -> dict:
     DOM. Retorna {} se não conseguir (comportamento atual como fallback)."""
     mapa: dict[str, str] = {}
     try:
+        from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True)
             page = browser.new_page()
@@ -682,6 +727,7 @@ def render_page_collect(item: dict, wait_ms: int, click: bool, debug_html: bool)
     network = []
     network_partidos = []
 
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -883,17 +929,9 @@ def in_window(p: Partido, desde: date, ate: date, incluir_passados: bool) -> boo
     except Exception:
         return False
     hoje = date.today()
-    # Trava de segurança: nunca deixa passar dados de anos claramente errados
-    # (ex.: a FMF às vezes mostra uma tabela antiga por padrão, como vimos com
-    # 2013). Aceita apenas o ano atual.
-    if dt.year != hoje.year:
-        return False
-    # Somente próximos jogos (hoje em diante) — jogos já disputados ficam de
-    # fora mesmo com --incluir-passados, que aqui só amplia o limite superior
-    # (--dias), não reintroduz o passado.
-    if dt < hoje:
-        return False
-    return dt <= ate
+    # A janela futura pode atravessar dezembro. A data final já limita o ano.
+    return hoje <= dt <= ate
+
 
 
 def load_json_rows(path: Path) -> list[dict]:
@@ -940,7 +978,8 @@ def merge_key(row: dict) -> str:
     si na mesma competição, no mesmo dia e horário), então usamos sempre o
     hash natural (row_id), que já não inclui estádio/cidade/rodada.
     """
-    return row_id(row)
+    code = re.search(r"codigo_mineiro=(2027-\d+)", row.get("extra", ""))
+    return "mineiro:" + code[1] if code else row_id(row)
 
 
 def merge_rows(existing: list[dict], new_rows: list[dict]) -> list[dict]:
@@ -1045,6 +1084,12 @@ def main() -> None:
     print(f"[INFO] Janela: {desde.isoformat()} até {ate.isoformat()}")
 
     for item in urls:
+        if str(item["d"]) == "1":
+            mobile = consultar_modulo_i()
+            if len(mobile) == 36 and date.today() <= max(date.fromisoformat(p.data) for p in mobile):
+                all_partidos.extend(p for p in mobile if in_window(p, desde, ate, args.incluir_passados))
+                print("[OK] FMF móvel: 36 jogos do Módulo I de 2027")
+                continue
         partidos, info, network = render_page_collect_com_timeout(
             item,
             wait_ms=args.wait_ms,
