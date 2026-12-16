@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import re
 import unicodedata
 from datetime import date, datetime
 from pathlib import Path
@@ -15,6 +16,11 @@ def key(row):
     return (row['data'], normalize(row['mandante']), normalize(row['visitante']))
 
 
+def rodada(texto):
+    # "1" e "1 - Grupo 01" viram "Rodada ..."; fases de copa ("1ª Fase") ficam como estão.
+    return 'Rodada ' + texto if re.match(r'\d+(\s|$)', texto) else texto
+
+
 def fixtures():
     with open('brasil_2027.csv', encoding='utf8') as source:
         for game in csv.DictReader(source):
@@ -26,7 +32,7 @@ def fixtures():
                 continue
             row = dict(fonte='PDF 2027 ' + game['uf'],
                        competicao='Brasil - ' + ('' if game['campeonato'].startswith('Copa ') else 'Campeonato ') + game['campeonato'],
-                       data=start, rodada='Rodada ' + game['rodada'],
+                       data=start, rodada=rodada(game['rodada']),
                        extra='pais=Brasil; uf=' + game['uf'], pais='Brasil')
             for field in ('hora', 'mandante', 'visitante', 'estadio', 'cidade', 'url'):
                 row[field] = game[field]
