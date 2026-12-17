@@ -4,10 +4,10 @@ const I18N = {
   pt: {
     locale: "pt-BR",
     htmlLang: "pt-BR",
-    titleDoc: "Mapa de Jogos · Futebol Sul-Americano",
-    eyebrow: "Futebol sul-americano · agenda automática",
-    title: "Mapa de jogos na América do Sul",
-    subtitle: "Encontre seu próximo jogo na América do Sul. Explore partidas em um mapa interativo e filtre por país, campeonato, time, cidade, região, estádio ou data. A agenda é atualizada automaticamente com dados de sites oficiais de federações, competições e organizadores.",
+    titleDoc: "Mapa de Jogos · Futebol nas Américas",
+    eyebrow: "Futebol nas Américas · agenda automática",
+    title: "Mapa de jogos nas Américas",
+    subtitle: "Encontre seu próximo jogo nas Américas. Explore partidas em um mapa interativo e filtre por país, campeonato, time, cidade, região, estádio ou data. A agenda é atualizada automaticamente com dados de sites oficiais de federações, competições e organizadores.",
     stat_games: "jogos filtrados",
     stat_map: "no mapa",
     stat_cities: "cidades",
@@ -83,10 +83,10 @@ const I18N = {
   es: {
     locale: "es-CL",
     htmlLang: "es-CL",
-    titleDoc: "Mapa de Partidos · Fútbol Sudamericano",
-    eyebrow: "Fútbol sudamericano · agenda automática",
-    title: "Mapa de partidos en Sudamérica",
-    subtitle: "Encuentra tu próximo partido en Sudamérica. Explora los encuentros en un mapa interactivo y filtra por país, campeonato, equipo, ciudad, región, estadio o fecha. La agenda se actualiza automáticamente con datos de sitios oficiales de federaciones, competiciones y organizadores.",
+    titleDoc: "Mapa de Partidos · Fútbol en las Américas",
+    eyebrow: "Fútbol en las Américas · agenda automática",
+    title: "Mapa de partidos en las Américas",
+    subtitle: "Encuentra tu próximo partido en las Américas. Explora los encuentros en un mapa interactivo y filtra por país, campeonato, equipo, ciudad, región, estadio o fecha. La agenda se actualiza automáticamente con datos de sitios oficiales de federaciones, competiciones y organizadores.",
     stat_games: "partidos filtrados",
     stat_map: "en el mapa",
     stat_cities: "ciudades",
@@ -376,6 +376,7 @@ const BANDEIRA_PAIS = {
   "Peru": "🇵🇪",
   "Colombia": "🇨🇴",
   "Bolivia": "🇧🇴",
+  "México": "🇲🇽",
   "Ecuador": "🇪🇨",
   "Conmebol": "🏆",
 };
@@ -1390,7 +1391,7 @@ function enrichGames(rawGames) {
     const estado = pais === "Brasil" ? estadoBrasil(j.uf || estadoExtra || j.regiao) : estadoExtra;
     const revisado = pais === "Brasil" && localRevisado(j, estado, estadioBruto);
     const generico = /^(arena|campo|parque|estadio|municipal|estadio municipal)$/.test(normalize(estadioBruto));
-    let stadium = revisado || (ehFMF || (pais === "Brasil" && generico) ? null
+    let stadium = revisado || (pais === "México" || ehFMF || (pais === "Brasil" && generico) ? null
       : ehFCF ? (matchStadiumInList(estadioBruto, window.ESTADIOS_CEARA || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
       : ehFPFPE ? (matchStadiumInList(estadioBruto, window.ESTADIOS_PERNAMBUCO || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
       : ehFGF ? (matchStadiumInList(estadioBruto, window.ESTADIOS_GOIAS || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
@@ -2056,6 +2057,16 @@ async function loadData() {
 
     const data = await res.json();
     jogosOriginais = Array.isArray(data) ? data : [];
+    // Calendário fixo da liga, preservado quando os coletores regravam a agenda.
+    try {
+      const response = await fetch("data/mexico_clausura_2027.json");
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const mexico = await response.json();
+      const ids = new Set(jogosOriginais.map(j => j.id));
+      jogosOriginais.push(...mexico.filter(j => !ids.has(j.id)));
+    } catch (error) {
+      console.warn("Calendário da Liga de Expansión MX indisponível", error);
+    }
     jogosEnriquecidos = enrichGames(jogosOriginais);
 
     const latest = jogosEnriquecidos.map(j => j.atualizado_em).filter(Boolean).sort().at(-1);
