@@ -1,24 +1,8 @@
 {
-  "gerado_em": "2026-12-16T21:11:36",
+  "gerado_em": "2026-12-17T18:05:37",
   "dias_verificados": 61,
   "total_eventos_lidos_nos_paises_alvo": 0,
   "dias_com_erro": [
-    {
-      "data": "2026-12-16",
-      "debug": {
-        "tentativa_1": {
-          "formato": "2026-12-16",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-16' does not match format '%d-%m-%Y'"
-        },
-        "tentativa_2": {
-          "formato": "16-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
-        }
-      }
-    },
     {
       "data": "2026-12-17",
       "debug": {
@@ -978,24 +962,25 @@
           "amostra_bruta": "{}"
         }
       }
+    },
+    {
+      "data": "2027-02-15",
+      "debug": {
+        "tentativa_1": {
+          "formato": "2027-02-15",
+          "status": 500,
+          "body": "Issue accurs: time data '2027-02-15' does not match format '%d-%m-%Y'"
+        },
+        "tentativa_2": {
+          "formato": "15-02-2027",
+          "status": 200,
+          "chaves_raiz": [],
+          "amostra_bruta": "{}"
+        }
+      }
     }
   ],
   "debug_amostra": [
-    {
-      "data": "2026-12-16",
-      "tentativa_1": {
-        "formato": "2026-12-16",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-16' does not match format '%d-%m-%Y'"
-      },
-      "tentativa_2": {
-        "formato": "16-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
-      },
-      "n_leagues": 0
-    },
     {
       "data": "2026-12-17",
       "tentativa_1": {
@@ -1890,6 +1875,21 @@
       },
       "tentativa_2": {
         "formato": "14-02-2027",
+        "status": 200,
+        "chaves_raiz": [],
+        "amostra_bruta": "{}"
+      },
+      "n_leagues": 0
+    },
+    {
+      "data": "2027-02-15",
+      "tentativa_1": {
+        "formato": "2027-02-15",
+        "status": 500,
+        "body": "Issue accurs: time data '2027-02-15' does not match format '%d-%m-%Y'"
+      },
+      "tentativa_2": {
+        "formato": "15-02-2027",
         "status": 200,
         "chaves_raiz": [],
         "amostra_bruta": "{}"
