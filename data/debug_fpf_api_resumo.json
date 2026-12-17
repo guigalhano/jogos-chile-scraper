@@ -4,8 +4,48 @@
     "IdCampeonato": 128,
     "IdCategoria": 38,
     "total_ano": 38,
-    "programados": 2,
+    "programados": 1,
     "historico": 10
+  },
+  {
+    "campeonato": "Brasil - FPF - Copinha Sil (Junior)",
+    "IdCampeonato": 75,
+    "IdCategoria": 45,
+    "total_ano": 255,
+    "programados": 0,
+    "historico": 0
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulistão Sil (A1- Profissional)",
+    "IdCampeonato": 73,
+    "IdCategoria": 39,
+    "total_ano": 72,
+    "programados": 0,
+    "historico": 0
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulistão A2 (A2- Profissional)",
+    "IdCampeonato": 74,
+    "IdCategoria": 44,
+    "total_ano": 150,
+    "programados": 0,
+    "historico": 0
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulistão A3 (A3- Profissional)",
+    "IdCampeonato": 76,
+    "IdCategoria": 46,
+    "total_ano": 134,
+    "programados": 0,
+    "historico": 0
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulistão A4 (A4- Profissional)",
+    "IdCampeonato": 207,
+    "IdCategoria": 92,
+    "total_ano": 134,
+    "programados": 0,
+    "historico": 0
   },
   {
     "campeonato": "Brasil - FPF - Copa Paulista F Petrobras (Amador)",
@@ -29,7 +69,7 @@
     "IdCategoria": 94,
     "total_ano": 363,
     "programados": 0,
-    "historico": 7
+    "historico": 6
   },
   {
     "campeonato": "Brasil - FPF - Paulista Sub-17 (SUB17)",
@@ -45,7 +85,7 @@
     "IdCategoria": 17,
     "total_ano": 780,
     "programados": 0,
-    "historico": 11
+    "historico": 10
   },
   {
     "campeonato": "Brasil - FPF - Paulista Sub-14 (SUB14)",
@@ -53,7 +93,7 @@
     "IdCategoria": 90,
     "total_ano": 664,
     "programados": 0,
-    "historico": 14
+    "historico": 10
   },
   {
     "campeonato": "Brasil - FPF - Paulista Sub-13 (SUB13)",
@@ -61,7 +101,7 @@
     "IdCategoria": 81,
     "total_ano": 664,
     "programados": 0,
-    "historico": 14
+    "historico": 10
   },
   {
     "campeonato": "Brasil - FPF - Paulista F Sub-13 Petrobras (Amador)",
@@ -85,7 +125,7 @@
     "IdCategoria": 80,
     "total_ano": 608,
     "programados": 0,
-    "historico": 15
+    "historico": 14
   },
   {
     "campeonato": "Brasil - FPF - Amador do Estado",
@@ -93,7 +133,7 @@
     "IdCategoria": 38,
     "total_ano": 32,
     "programados": 0,
-    "historico": 11
+    "historico": 10
   },
   {
     "campeonato": "Brasil - FPF - Taça Paulistana Petrobras (Amador)",
@@ -133,7 +173,7 @@
     "IdCategoria": 38,
     "total_ano": 55,
     "programados": 0,
-    "historico": 6
+    "historico": 5
   },
   {
     "campeonato": "Brasil - FPF - Paulista Sub-20 - Série B (SUB20 - Série B)",
@@ -212,46 +252,6 @@
     "IdCampeonato": 233,
     "IdCategoria": 38,
     "total_ano": 25,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Copinha Sil (Junior)",
-    "IdCampeonato": 75,
-    "IdCategoria": 45,
-    "total_ano": 255,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulistão Sil (A1- Profissional)",
-    "IdCampeonato": 73,
-    "IdCategoria": 39,
-    "total_ano": 72,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulistão A2 (A2- Profissional)",
-    "IdCampeonato": 74,
-    "IdCategoria": 44,
-    "total_ano": 150,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulistão A3 (A3- Profissional)",
-    "IdCampeonato": 76,
-    "IdCategoria": 46,
-    "total_ano": 134,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulistão A4 (A4- Profissional)",
-    "IdCampeonato": 207,
-    "IdCategoria": 92,
-    "total_ano": 134,
     "programados": 0,
     "historico": 0
   },
