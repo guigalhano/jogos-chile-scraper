@@ -14393,6 +14393,12 @@
 "lng": -6.22461,
 "local": "Avondale"
 },
+"Irlanda|Avondale United A": {
+"fonte": "campo",
+"lat": 51.89335,
+"lng": -8.4348,
+"local": "Avondale Park"
+},
 "Irlanda|Ayrfield United": {
 "fonte": "nome",
 "lat": 53.39469,
@@ -14416,6 +14422,12 @@
 "lat": 54.11434,
 "lng": -9.15321,
 "local": "Ballina"
+},
+"Irlanda|Ballinhassig": {
+"fonte": "nome",
+"lat": 51.81219,
+"lng": -8.5286,
+"local": "Ballinhassig"
 },
 "Irlanda|Ballisodare United": {
 "fonte": "nome",
@@ -14519,6 +14531,12 @@
 "lng": -6.11484,
 "local": "Killiney"
 },
+"Irlanda|Blarney United": {
+"fonte": "campo",
+"lat": 51.88576,
+"lng": -8.57987,
+"local": "O Shea Park"
+},
 "Irlanda|Blarney United FC": {
 "fonte": "nome",
 "lat": 51.93246,
@@ -14590,6 +14608,12 @@
 "lat": 51.81651,
 "lng": -8.4036,
 "local": "Ballea Park"
+},
+"Irlanda|Carrigtwohill Utd": {
+"fonte": "nome",
+"lat": 51.90946,
+"lng": -8.26118,
+"local": "Carrigtwohill"
 },
 "Irlanda|Castlebar Celtic": {
 "fonte": "nome",
@@ -14706,10 +14730,10 @@
 "local": "Cork"
 },
 "Irlanda|Crofton Celtic": {
-"fonte": "nome",
-"lat": 51.89851,
-"lng": -8.47264,
-"local": "Cork"
+"fonte": "campo",
+"lat": 51.72275,
+"lng": -9.11559,
+"local": "St Marys Park"
 },
 "Irlanda|Crossmolina": {
 "fonte": "nome",
@@ -14862,6 +14886,12 @@
 "local": "Dublin"
 },
 "Irlanda|Everton": {
+"fonte": "nome",
+"lat": 51.89851,
+"lng": -8.47264,
+"local": "Cork"
+},
+"Irlanda|Everton Utd": {
 "fonte": "nome",
 "lat": 51.89851,
 "lng": -8.47264,
@@ -15101,6 +15131,12 @@
 "lng": -6.35171,
 "local": "Ned Kelly Park"
 },
+"Irlanda|Kilworth Celtic": {
+"fonte": "nome",
+"lat": 52.18862,
+"lng": -8.24171,
+"local": "Kilworth"
+},
 "Irlanda|Kingswood Castle": {
 "fonte": "cidade",
 "lat": 53.28781,
@@ -15298,6 +15334,12 @@
 "lat": 51.91427,
 "lng": -8.1701,
 "local": "Midleton"
+},
+"Irlanda|Midleton|MSL": {
+"fonte": "campo",
+"lat": 51.91456,
+"lng": -8.18952,
+"local": "Knockgriffin Park"
 },
 "Irlanda|Monread": {
 "fonte": "nome",
@@ -15606,6 +15648,12 @@
 "local": "Drimnagh"
 },
 "Irlanda|St Marys": {
+"fonte": "campo",
+"lat": 51.72275,
+"lng": -9.11559,
+"local": "St Marys Park"
+},
+"Irlanda|St Marys 2": {
 "fonte": "campo",
 "lat": 51.72275,
 "lng": -9.11559,
