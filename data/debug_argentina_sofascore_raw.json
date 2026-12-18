@@ -3,7 +3,7 @@
     "fonte": "SofaScore",
     "competicao": "Argentina - Primera Nacional",
     "data": "2026-12-19",
-    "hora": "18:00",
+    "hora": "17:30",
     "mandante": "Deportivo Madryn",
     "visitante": "Club Atletico Colón",
     "pais": "Argentina",
@@ -14,8 +14,8 @@
     "extra": "pais=Argentina; codigo_sofascore=17715932; time_sofascore=222120; status=Programado; fonte_dados=sofascore",
     "lat": -42.7692,
     "lng": -65.03851,
-    "id": "6c31f47470e9287d",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "id": "53b56ceaaafc3faa",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -33,13 +33,13 @@
     "lat": -34.67839,
     "lng": -58.340605,
     "id": "271593706b564026",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
     "competicao": "Argentina - Trofeo de Campeones de la Liga Profesional",
     "data": "2026-12-19",
-    "hora": "20:00",
+    "hora": "19:30",
     "mandante": "River Plate",
     "visitante": "Club Atlético Belgrano",
     "pais": "Argentina",
@@ -50,8 +50,8 @@
     "extra": "pais=Argentina; codigo_sofascore=17783358; time_sofascore=3211; status=Programado; fonte_dados=sofascore",
     "lat": -34.545293,
     "lng": -58.449739,
-    "id": "01c37766272ec04c",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "id": "c45759a3774bd166",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -69,7 +69,7 @@
     "lat": -38.95197,
     "lng": -68.05917,
     "id": "eaad32d6b9abd1b9",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -87,7 +87,7 @@
     "lat": -33.00937,
     "lng": -58.51722,
     "id": "6db0167638b9b38b",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -105,7 +105,25 @@
     "lat": -34.59344,
     "lng": -60.94617,
     "id": "ce5fe4ed9d9cbfce",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Torneo Regional Federal Amateur",
+    "data": "2026-12-20",
+    "hora": "20:00",
+    "mandante": "Altos Hornos Zapla",
+    "visitante": "Villa Cubas",
+    "pais": "Argentina",
+    "cidade": "San Salvador de Jujuy",
+    "estadio": "",
+    "rodada": "Final",
+    "url": "https://www.sofascore.com/football/match/villa-cubas-altos-hornos-zapla/EpDbsZqYd#id:17790609",
+    "extra": "pais=Argentina; codigo_sofascore=17790609; time_sofascore=195779; status=Programado; fonte_dados=sofascore; local_aproximado=1",
+    "lat": -24.18526,
+    "lng": -65.29948,
+    "id": "bd6cda871a7b9572",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -124,7 +142,7 @@
     "lng": -67.5833,
     "escopo": "Regional",
     "id": "dd994011aa4fdd28",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -143,13 +161,13 @@
     "lng": -67.730879140478,
     "escopo": "Regional",
     "id": "3c14ce6ba119544a",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
     "competicao": "Argentina - Liga Regional de Fútbol de Laboulaye",
     "data": "2026-12-20",
-    "hora": "19:00",
+    "hora": "20:00",
     "mandante": "Estudiantes",
     "visitante": "La Lonja",
     "pais": "Argentina",
@@ -161,26 +179,8 @@
     "lat": -34.0185096,
     "lng": -63.9260504,
     "escopo": "Regional",
-    "id": "38995ad1214ffef7",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
-    "data": "2026-12-19",
-    "hora": "13:20",
-    "mandante": "Rada Tilly Reserve",
-    "visitante": "Deportivo Portugués Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Fecha 3",
-    "url": "https://www.sofascore.com/football/match/rada-tilly-reserve-deportivo-portugues-reserve/EOzksIOzk#id:17671301",
-    "extra": "pais=Argentina; codigo_sofascore=17671301; time_sofascore=1311983; status=Programado; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "7690f7c6e68ac879",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "id": "1f11f7dc8fd98258",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -198,7 +198,25 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "d6250ed0264a8dcc",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
+    "data": "2026-12-19",
+    "hora": "13:20",
+    "mandante": "Rada Tilly Reserve",
+    "visitante": "Deportivo Portugués Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Fecha 3",
+    "url": "https://www.sofascore.com/football/match/rada-tilly-reserve-deportivo-portugues-reserve/EOzksIOzk#id:17671301",
+    "extra": "pais=Argentina; codigo_sofascore=17671301; time_sofascore=1311983; status=Programado; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "7690f7c6e68ac879",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -216,7 +234,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5fe1b5125b159797",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -234,7 +252,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f8e1a8a1161ec640",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -252,7 +270,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "609ab1c7c570f638",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -270,7 +288,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5517d5ea734623b3",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -288,7 +306,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "87d53496c531fde5",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -306,7 +324,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "2e9a631c24f32ea0",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -324,7 +342,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "dd43f48b20a2ea35",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -342,7 +360,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f8000931c364a669",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -360,7 +378,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "795bbcce8a60fbce",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -378,7 +396,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "088adb49b360f05c",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -396,7 +414,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3b12aba21f2c1202",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -414,7 +432,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "0272183840a176fe",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -432,7 +450,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f38c87005929f76f",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -450,7 +468,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "75890b9e62b476aa",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -468,7 +486,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "83b49c54f10368ab",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -486,7 +504,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "4f57cbec72e5e37e",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -504,7 +522,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "05606fb939b66bac",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -522,7 +540,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "bcf1b5276228c18b",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -540,7 +558,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8c03469a9381665d",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -558,7 +576,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f793b42957e9c8a6",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -576,7 +594,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "7b7421e7e406d91b",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -594,7 +612,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "30c1b9fc550590c6",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -612,7 +630,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "7860c7769a5d5250",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -630,7 +648,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "1e639aaad5359cd7",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -648,43 +666,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3f13b386959ccba8",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
-    "data": "2027-01-17",
-    "hora": "13:20",
-    "mandante": "USMA Reserve",
-    "visitante": "Laprida Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Fecha 8",
-    "url": "https://www.sofascore.com/football/match/laprida-reserve-usma-reserve/DOzksFOzk#id:17671328",
-    "extra": "pais=Argentina; codigo_sofascore=17671328; time_sofascore=1311978; status=Programado; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "f69d6f184cb0ac45",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
-    "data": "2027-01-17",
-    "hora": "13:20",
-    "mandante": "Jorge Newbery de Comodoro Rivadavia Reserva",
-    "visitante": "Petroquimica Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Fecha 8",
-    "url": "https://www.sofascore.com/football/match/petroquimica-reserve-jorge-newbery-de-comodoro-rivadavia-reserva/VMzksHOzk#id:17671330",
-    "extra": "pais=Argentina; codigo_sofascore=17671330; time_sofascore=1311895; status=Programado; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "513eccb1a94f24d3",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -702,7 +684,43 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8d1f1fb0245f36b6",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
+    "data": "2027-01-17",
+    "hora": "13:20",
+    "mandante": "Jorge Newbery de Comodoro Rivadavia Reserva",
+    "visitante": "Petroquimica Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Fecha 8",
+    "url": "https://www.sofascore.com/football/match/petroquimica-reserve-jorge-newbery-de-comodoro-rivadavia-reserva/VMzksHOzk#id:17671330",
+    "extra": "pais=Argentina; codigo_sofascore=17671330; time_sofascore=1311895; status=Programado; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "513eccb1a94f24d3",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
+    "data": "2027-01-17",
+    "hora": "13:20",
+    "mandante": "USMA Reserve",
+    "visitante": "Laprida Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Fecha 8",
+    "url": "https://www.sofascore.com/football/match/laprida-reserve-usma-reserve/DOzksFOzk#id:17671328",
+    "extra": "pais=Argentina; codigo_sofascore=17671328; time_sofascore=1311978; status=Programado; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "f69d6f184cb0ac45",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -720,7 +738,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "075d0ca6a174ad83",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -738,7 +756,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f4aee70cb36a0b70",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -756,7 +774,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "f3572164eae8f9e8",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -774,7 +792,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "0c53dced2bea6fa4",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -792,7 +810,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "5c8deea85ae73d85",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -810,7 +828,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "77bea87101e7f4bb",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -828,7 +846,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "4f5845ce67114fdd",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -846,7 +864,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3c4f7e49e61a32ef",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -864,7 +882,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "74fc6fa108973d72",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -882,7 +900,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "9a11b7713833686a",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -900,7 +918,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "e7f1e731d25db390",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -918,7 +936,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "dd453a9d5ad0b8e5",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -936,7 +954,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "b4d6e1506f89951a",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -954,7 +972,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8d7cfd3c9d68544d",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -972,7 +990,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "3d3eb3ce286d9c87",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -990,7 +1008,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "139588f30cd080e0",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1008,7 +1026,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "4acd0355ee5154c6",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1026,7 +1044,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "bac04a96b877170c",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1044,7 +1062,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "0e4a616da0c7732d",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1062,7 +1080,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "cd2f91d6f5c163a7",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1080,7 +1098,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "fa5e1368657f639f",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1098,7 +1116,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "653a9cc5c350e8a8",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1116,7 +1134,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "927b697aecd77b51",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -1134,40 +1152,23 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "8922a9c9e141a171",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   },
   {
     "fonte": "SofaScore",
     "competicao": "Argentina - Torneo Cristiano San Luis - Copa del Rey",
-    "data": "2026-12-16",
-    "hora": "22:00",
-    "mandante": "Zona Oeste FC",
+    "data": "2026-12-18",
+    "hora": "21:00",
+    "mandante": "Reconciliacion con Dios",
     "visitante": "Los Agus FC",
     "pais": "Argentina",
     "cidade": "",
     "estadio": "",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/zona-oeste-fc-los-agus-fc/vcEkswcEk#id:17776166",
-    "extra": "pais=Argentina; codigo_sofascore=17776166; time_sofascore=1322621; status=Programado; fonte_dados=sofascore",
+    "rodada": "Final",
+    "url": "https://www.sofascore.com/football/match/los-agus-fc-reconciliacion-con-dios/pcEksvcEk#id:17794170",
+    "extra": "pais=Argentina; codigo_sofascore=17794170; time_sofascore=1322615; status=Programado; fonte_dados=sofascore",
     "escopo": "Regional",
-    "id": "493aae448c47eda8",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Cristiano San Luis - Copa del Rey",
-    "data": "2026-12-16",
-    "hora": "23:00",
-    "mandante": "Reconciliacion con Dios",
-    "visitante": "Los Agus Juniors",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Semifinals",
-    "url": "https://www.sofascore.com/football/match/los-agus-juniors-reconciliacion-con-dios/pcEksycEk#id:17776167",
-    "extra": "pais=Argentina; codigo_sofascore=17776167; time_sofascore=1322615; status=Programado; fonte_dados=sofascore",
-    "escopo": "Regional",
-    "id": "0f57bbd789bd1e7b",
-    "atualizado_em": "2026-12-16T13:02:50+00:00"
+    "id": "305ea2102701c392",
+    "atualizado_em": "2026-12-18T13:02:50+00:00"
   }
 ]
