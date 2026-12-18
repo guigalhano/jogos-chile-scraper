@@ -52,6 +52,10 @@ jobs:
               python merge_apos_reset.py --raw data/debug_conmebol_raw.json
             fi
 
+            # Jogos de 2027 transcritos das artes oficiais (conmebol_2027.csv): reaplica
+            # sobre o estado atual e descarta os que o scraper oficial ja trouxe.
+            python importar_conmebol_2027.py
+
             git add data/jogos_programados.csv data/jogos_programados.json data/historico_jogos.csv
             git add data/debug_conmebol_pages.json data/debug_conmebol_raw.json 2>/dev/null || true
 
