@@ -1,31 +1,14 @@
 {
-  "gerado_em": "2026-12-18T17:51:22",
+  "gerado_em": "2026-12-19T17:30:09",
   "dias_verificados": 61,
   "total_eventos_lidos_nos_paises_alvo": 0,
   "dias_com_erro": [
-    {
-      "data": "2026-12-18",
-      "debug": {
-        "tentativa_1": {
-          "formato": "2026-12-18",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-18' does not match format '%d-%m-%Y'"
-        },
-        "tentativa_2": {
-          "formato": "18-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
-        }
-      }
-    },
     {
       "data": "2026-12-19",
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-19",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-19' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "19-12-2026",
@@ -40,8 +23,8 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-20",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-20' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "20-12-2026",
@@ -56,14 +39,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-21",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-21' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "21-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -88,14 +68,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-23",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-23' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "23-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -104,14 +82,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-24",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-24' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "24-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -120,14 +95,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-25",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-25' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "25-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -136,14 +108,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-26",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-26' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "26-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -152,14 +121,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-27",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-27' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "27-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -168,14 +134,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-28",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-28' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "28-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -184,14 +147,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-29",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-29' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "29-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -200,14 +160,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-30",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-30' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "30-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -216,14 +173,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2026-12-31",
-          "status": 500,
-          "body": "Issue accurs: time data '2026-12-31' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "31-12-2026",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -232,14 +187,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-01",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-01' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "01-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -248,14 +202,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-02",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-02' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "02-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -264,8 +217,7 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-03",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-03' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "03-01-2027",
@@ -280,14 +232,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-04",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-04' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "04-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -296,14 +246,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-05",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-05' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "05-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -317,9 +266,7 @@
         },
         "tentativa_2": {
           "formato": "06-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -328,8 +275,8 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-07",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-07' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "07-01-2027",
@@ -344,14 +291,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-08",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-08' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "08-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -360,14 +306,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-09",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-09' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "09-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -376,14 +319,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-10",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-10' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "10-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -392,8 +332,7 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-11",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-11' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "11-01-2027",
@@ -408,14 +347,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-12",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-12' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "12-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -424,14 +360,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-13",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-13' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "13-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -440,14 +375,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-14",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-14' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "14-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -456,14 +389,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-15",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-15' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "15-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -472,14 +402,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-16",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-16' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "16-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -488,8 +417,7 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-17",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-17' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "17-01-2027",
@@ -504,14 +432,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-18",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-18' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "18-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -520,14 +445,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-19",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-19' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "19-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -536,14 +460,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-20",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-20' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "20-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -552,8 +474,7 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-21",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-21' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "21-01-2027",
@@ -584,14 +505,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-23",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-23' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "23-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -605,9 +523,7 @@
         },
         "tentativa_2": {
           "formato": "24-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -616,14 +532,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-25",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-25' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "25-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -632,8 +545,7 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-26",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-26' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "26-01-2027",
@@ -648,14 +560,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-27",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-27' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "27-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -664,14 +573,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-28",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-28' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "28-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -680,14 +587,13 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-01-29",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-01-29' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "29-01-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         }
       }
     },
@@ -797,9 +703,7 @@
         },
         "tentativa_2": {
           "formato": "05-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -808,14 +712,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-02-06",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-02-06' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "06-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -824,14 +726,12 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-02-07",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-02-07' does not match format '%d-%m-%Y'"
+          "status": 504,
+          "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
         },
         "tentativa_2": {
           "formato": "07-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -856,14 +756,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-02-09",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-02-09' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "09-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -872,14 +769,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-02-10",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-02-10' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "10-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -893,9 +787,7 @@
         },
         "tentativa_2": {
           "formato": "11-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -904,14 +796,11 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-02-12",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-02-12' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "12-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -941,9 +830,7 @@
         },
         "tentativa_2": {
           "formato": "14-02-2027",
-          "status": 200,
-          "chaves_raiz": [],
-          "amostra_bruta": "{}"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     },
@@ -952,8 +839,7 @@
       "debug": {
         "tentativa_1": {
           "formato": "2027-02-15",
-          "status": 500,
-          "body": "Issue accurs: time data '2027-02-15' does not match format '%d-%m-%Y'"
+          "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         },
         "tentativa_2": {
           "formato": "15-02-2027",
@@ -978,30 +864,30 @@
           "amostra_bruta": "{}"
         }
       }
+    },
+    {
+      "data": "2027-02-17",
+      "debug": {
+        "tentativa_1": {
+          "formato": "2027-02-17",
+          "status": 500,
+          "body": "Issue accurs: time data '2027-02-17' does not match format '%d-%m-%Y'"
+        },
+        "tentativa_2": {
+          "formato": "17-02-2027",
+          "status": 200,
+          "chaves_raiz": [],
+          "amostra_bruta": "{}"
+        }
+      }
     }
   ],
   "debug_amostra": [
     {
-      "data": "2026-12-18",
-      "tentativa_1": {
-        "formato": "2026-12-18",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-18' does not match format '%d-%m-%Y'"
-      },
-      "tentativa_2": {
-        "formato": "18-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
-      },
-      "n_leagues": 0
-    },
-    {
       "data": "2026-12-19",
       "tentativa_1": {
         "formato": "2026-12-19",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-19' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "19-12-2026",
@@ -1015,8 +901,8 @@
       "data": "2026-12-20",
       "tentativa_1": {
         "formato": "2026-12-20",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-20' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "20-12-2026",
@@ -1030,14 +916,11 @@
       "data": "2026-12-21",
       "tentativa_1": {
         "formato": "2026-12-21",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-21' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "21-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1060,14 +943,12 @@
       "data": "2026-12-23",
       "tentativa_1": {
         "formato": "2026-12-23",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-23' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "23-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1075,14 +956,11 @@
       "data": "2026-12-24",
       "tentativa_1": {
         "formato": "2026-12-24",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-24' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "24-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1090,14 +968,11 @@
       "data": "2026-12-25",
       "tentativa_1": {
         "formato": "2026-12-25",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-25' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "25-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1105,14 +980,11 @@
       "data": "2026-12-26",
       "tentativa_1": {
         "formato": "2026-12-26",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-26' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "26-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1120,14 +992,11 @@
       "data": "2026-12-27",
       "tentativa_1": {
         "formato": "2026-12-27",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-27' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "27-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1135,14 +1004,11 @@
       "data": "2026-12-28",
       "tentativa_1": {
         "formato": "2026-12-28",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-28' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "28-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1150,14 +1016,11 @@
       "data": "2026-12-29",
       "tentativa_1": {
         "formato": "2026-12-29",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-29' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "29-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1165,14 +1028,11 @@
       "data": "2026-12-30",
       "tentativa_1": {
         "formato": "2026-12-30",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-30' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "30-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1180,14 +1040,12 @@
       "data": "2026-12-31",
       "tentativa_1": {
         "formato": "2026-12-31",
-        "status": 500,
-        "body": "Issue accurs: time data '2026-12-31' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "31-12-2026",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1195,14 +1053,13 @@
       "data": "2027-01-01",
       "tentativa_1": {
         "formato": "2027-01-01",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-01' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "01-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1210,14 +1067,13 @@
       "data": "2027-01-02",
       "tentativa_1": {
         "formato": "2027-01-02",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-02' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "02-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1225,8 +1081,7 @@
       "data": "2027-01-03",
       "tentativa_1": {
         "formato": "2027-01-03",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-03' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "03-01-2027",
@@ -1240,14 +1095,12 @@
       "data": "2027-01-04",
       "tentativa_1": {
         "formato": "2027-01-04",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-04' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "04-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1255,14 +1108,13 @@
       "data": "2027-01-05",
       "tentativa_1": {
         "formato": "2027-01-05",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-05' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "05-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1275,9 +1127,7 @@
       },
       "tentativa_2": {
         "formato": "06-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1285,8 +1135,8 @@
       "data": "2027-01-07",
       "tentativa_1": {
         "formato": "2027-01-07",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-07' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "07-01-2027",
@@ -1300,14 +1150,13 @@
       "data": "2027-01-08",
       "tentativa_1": {
         "formato": "2027-01-08",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-08' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "08-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1315,14 +1164,11 @@
       "data": "2027-01-09",
       "tentativa_1": {
         "formato": "2027-01-09",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-09' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "09-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1330,14 +1176,11 @@
       "data": "2027-01-10",
       "tentativa_1": {
         "formato": "2027-01-10",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-10' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "10-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1345,8 +1188,7 @@
       "data": "2027-01-11",
       "tentativa_1": {
         "formato": "2027-01-11",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-11' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "11-01-2027",
@@ -1360,14 +1202,11 @@
       "data": "2027-01-12",
       "tentativa_1": {
         "formato": "2027-01-12",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-12' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "12-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1375,14 +1214,13 @@
       "data": "2027-01-13",
       "tentativa_1": {
         "formato": "2027-01-13",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-13' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "13-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1390,14 +1228,12 @@
       "data": "2027-01-14",
       "tentativa_1": {
         "formato": "2027-01-14",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-14' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "14-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1405,14 +1241,11 @@
       "data": "2027-01-15",
       "tentativa_1": {
         "formato": "2027-01-15",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-15' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "15-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1420,14 +1253,13 @@
       "data": "2027-01-16",
       "tentativa_1": {
         "formato": "2027-01-16",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-16' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "16-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1435,8 +1267,7 @@
       "data": "2027-01-17",
       "tentativa_1": {
         "formato": "2027-01-17",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-17' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "17-01-2027",
@@ -1450,14 +1281,11 @@
       "data": "2027-01-18",
       "tentativa_1": {
         "formato": "2027-01-18",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-18' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "18-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1465,14 +1293,13 @@
       "data": "2027-01-19",
       "tentativa_1": {
         "formato": "2027-01-19",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-19' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "19-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1480,14 +1307,12 @@
       "data": "2027-01-20",
       "tentativa_1": {
         "formato": "2027-01-20",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-20' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "20-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1495,8 +1320,7 @@
       "data": "2027-01-21",
       "tentativa_1": {
         "formato": "2027-01-21",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-21' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "21-01-2027",
@@ -1525,14 +1349,11 @@
       "data": "2027-01-23",
       "tentativa_1": {
         "formato": "2027-01-23",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-23' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "23-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1545,9 +1366,7 @@
       },
       "tentativa_2": {
         "formato": "24-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1555,14 +1374,11 @@
       "data": "2027-01-25",
       "tentativa_1": {
         "formato": "2027-01-25",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-25' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "25-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1570,8 +1386,7 @@
       "data": "2027-01-26",
       "tentativa_1": {
         "formato": "2027-01-26",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-26' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "26-01-2027",
@@ -1585,14 +1400,11 @@
       "data": "2027-01-27",
       "tentativa_1": {
         "formato": "2027-01-27",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-27' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "27-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1600,14 +1412,12 @@
       "data": "2027-01-28",
       "tentativa_1": {
         "formato": "2027-01-28",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-28' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "28-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1615,14 +1425,13 @@
       "data": "2027-01-29",
       "tentativa_1": {
         "formato": "2027-01-29",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-01-29' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "29-01-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "n_leagues": 0
     },
@@ -1725,9 +1534,7 @@
       },
       "tentativa_2": {
         "formato": "05-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1735,14 +1542,12 @@
       "data": "2027-02-06",
       "tentativa_1": {
         "formato": "2027-02-06",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-02-06' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "06-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1750,14 +1555,12 @@
       "data": "2027-02-07",
       "tentativa_1": {
         "formato": "2027-02-07",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-02-07' does not match format '%d-%m-%Y'"
+        "status": 504,
+        "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n</body>\r\n</html>\r\n"
       },
       "tentativa_2": {
         "formato": "07-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1780,14 +1583,11 @@
       "data": "2027-02-09",
       "tentativa_1": {
         "formato": "2027-02-09",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-02-09' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "09-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1795,14 +1595,11 @@
       "data": "2027-02-10",
       "tentativa_1": {
         "formato": "2027-02-10",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-02-10' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "10-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1815,9 +1612,7 @@
       },
       "tentativa_2": {
         "formato": "11-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1825,14 +1620,11 @@
       "data": "2027-02-12",
       "tentativa_1": {
         "formato": "2027-02-12",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-02-12' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "12-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1860,9 +1652,7 @@
       },
       "tentativa_2": {
         "formato": "14-02-2027",
-        "status": 200,
-        "chaves_raiz": [],
-        "amostra_bruta": "{}"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "n_leagues": 0
     },
@@ -1870,8 +1660,7 @@
       "data": "2027-02-15",
       "tentativa_1": {
         "formato": "2027-02-15",
-        "status": 500,
-        "body": "Issue accurs: time data '2027-02-15' does not match format '%d-%m-%Y'"
+        "erro": "Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
       },
       "tentativa_2": {
         "formato": "15-02-2027",
@@ -1890,6 +1679,21 @@
       },
       "tentativa_2": {
         "formato": "16-02-2027",
+        "status": 200,
+        "chaves_raiz": [],
+        "amostra_bruta": "{}"
+      },
+      "n_leagues": 0
+    },
+    {
+      "data": "2027-02-17",
+      "tentativa_1": {
+        "formato": "2027-02-17",
+        "status": 500,
+        "body": "Issue accurs: time data '2027-02-17' does not match format '%d-%m-%Y'"
+      },
+      "tentativa_2": {
+        "formato": "17-02-2027",
         "status": 200,
         "chaves_raiz": [],
         "amostra_bruta": "{}"
