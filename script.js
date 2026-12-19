@@ -66,6 +66,7 @@ const I18N = {
     period180: "Filtro ativo: próximos 180 dias",
     futureDefault: "Mostrando jogos de hoje em diante",
     date_confirm: "Data a confirmar",
+    provisional: "Data provisória",
     time_confirm: "Hora a confirmar",
     stadium_confirm: "Estádio a confirmar",
     city_confirm: "Cidade a confirmar",
@@ -145,6 +146,7 @@ const I18N = {
     period180: "Filtro activo: próximos 180 días",
     futureDefault: "Mostrando partidos desde hoy en adelante",
     date_confirm: "Fecha por confirmar",
+    provisional: "Fecha provisional",
     time_confirm: "Hora por confirmar",
     stadium_confirm: "Estadio por confirmar",
     city_confirm: "Ciudad por confirmar",
@@ -355,8 +357,44 @@ function formatUpdated(value) {
   return `${formatted} (Brasília)`;
 }
 
+// A tabela básica informa opções de datas. Uma partida detalhada da
+// mesma edição substitui o confronto, mesmo se a CBF alterar o dia.
+function incluirBrasileirao2027(agenda, tabela) {
+  const clube = nome => normalize(nome).replace(/\s*\([a-z]{2}\)$/, "")
+    .replace(/^red bull /, "").replace(/^vasco da gama$/, "vasco");
+  const chave = (a, b) => clube(a) + "|" + clube(b);
+  const publicados = new Set(agenda.filter(j =>
+    /^2027-/.test(j.data || "") &&
+    /^brasil - (?:campeonato brasileiro |brasileirao )?serie a(?: 2027)?$/.test(normalize(j.competicao))
+  ).map(j => chave(j.mandante, j.visitante)));
+  const novos = [];
+  tabela.rodadas.forEach(({datas, jogos}, r) => {
+    jogos.forEach(([mandante, visitante, pagina], i) => {
+      if (publicados.has(chave(mandante, visitante))) return;
+      novos.push({
+        id: "cbf-a-2027-" + (10*r + i + 1), fonte: "CBF", pais: "Brasil",
+        competicao: "Brasil - Brasileirão Série A 2027", rodada: "Rodada " + (r+1),
+        mandante, visitante, data: "", datasPossiveis: datas, hora: "", estadio: "",
+        uf: mandante.slice(-3, -1), url: tabela.url + "#page=" + pagina
+      });
+    });
+  });
+  agenda.push(...novos);
+}
+
+function tituloData(chave) {
+  if (!chave.includes("|")) return formatDate(chave);
+  const [inicio, fim] = chave.split("|");
+  const periodo = inicio === fim ? formatDate(inicio) : formatShortDate(inicio) + " – " + formatDate(fim);
+  return t("provisional") + " · " + periodo;
+}
+
+function chaveData(j) {
+  return j.datasPossiveis ? j.datasPossiveis[0] + "|" + j.datasPossiveis.at(-1) : j.data;
+}
+
 function parseDateTime(jogo) {
-  return new Date(`${jogo.data || "2999-12-31"}T${jogo.hora || "00:00"}:00`);
+  return new Date(`${jogo.datasPossiveis?.[0] || jogo.data || "2999-12-31"}T${jogo.hora || "00:00"}:00`);
 }
 
 function uniqueSorted(items) {
@@ -1483,7 +1521,12 @@ function enrichGames(rawGames) {
     // datas possíveis, nunca o estádio). Usa o estádio-sede conhecido do
     // clube mandante.
     if (!stadium && !estadioBruto && j.fonte === "CBF" && window.ESTADIO_MANDANTE_PADRAO_CBF) {
-      const chaveEstadio = buscaMandantePadrao(window.ESTADIO_MANDANTE_PADRAO_CBF, j.mandante);
+      const sedes = {
+        "fortaleza (ce)": "Arena Castelão", "juventude (rs)": "Alfredo Jaconi",
+        "novorizontino (sp)": "Jorge Ismael de Biasi", "vila nova (go)": "Onésio Brasileiro Alvarenga"
+      };
+      const chaveEstadio = sedes[normalize(j.mandante)] ||
+        buscaMandantePadrao(window.ESTADIO_MANDANTE_PADRAO_CBF, j.mandante);
       if (chaveEstadio) {
         stadium = matchStadiumInList(chaveEstadio, window.ESTADIOS_BRASIL || []);
         estadioFallback = Boolean(stadium);
@@ -1655,8 +1698,8 @@ function getFilteredGames() {
     // variante o usuário escolhia no filtro.
     const matchCidade = showAllTeamMode ? true : (!cidade || normalize(j.cidade) === normalize(cidade) ||
       (cidadeCoords && j.lat && j.lng && distanciaKm(cidadeCoords.lat, cidadeCoords.lng, j.lat, j.lng) <= raioKm));
-    const matchData = showAllTeamMode ? true : (!data || j.data === data);
-    const matchPeriod = showAllTeamMode ? true : (!activePeriodDays || (j.data >= start && j.data <= end));
+    const matchData = showAllTeamMode ? true : (!data || j.data === data || j.datasPossiveis?.includes(data));
+    const matchPeriod = showAllTeamMode ? true : (!activePeriodDays || (j.datasPossiveis || [j.data]).some(d => d >= start && d <= end));
 
     // Por padrão, a página mostra somente jogos de hoje em diante.
     // Jogos passados continuam no JSON/histórico, mas não aparecem na tela inicial.
@@ -1665,7 +1708,7 @@ function getFilteredGames() {
     // - usa "Mostrar todos do time";
     // - ou algum filtro de período explícito está ativo.
     const defaultFutureOnly = !showAllTeamMode && !data && !activePeriodDays;
-    const matchFutureDefault = defaultFutureOnly ? (!j.data || j.data >= start) : true;
+    const matchFutureDefault = defaultFutureOnly ? (j.datasPossiveis ? j.datasPossiveis.at(-1) >= start : !j.data || j.data >= start) : true;
 
     const matchMapa = !semMapaAtivo || !j.temMapa;
 
@@ -1725,7 +1768,7 @@ function updateDependentCityOptions() {
 
 function groupedByDate(games) {
   return games.reduce((acc, j) => {
-    const key = j.data || "sem-data";
+    const key = chaveData(j) || "sem-data";
     if (!acc[key]) acc[key] = [];
     acc[key].push(j);
     return acc;
@@ -1781,7 +1824,7 @@ function renderCalendar(games) {
 
   els.calendario.innerHTML = dates.map(dateKey => `
     <div class="dayGroup">
-      <h3 class="dayTitle">${escapeHtml(formatDate(dateKey))}</h3>
+      <h3 class="dayTitle">${escapeHtml(tituloData(dateKey))}</h3>
       ${groups[dateKey].map(j => renderMatchCard(j)).join("")}
     </div>
   `).join("");
@@ -1818,7 +1861,7 @@ function markerPopup(j) {
     <div class="popupTitle">${escapeHtml(j.mandante || t("home_fallback"))} × ${escapeHtml(j.visitante || t("away_fallback"))}</div>
     <div class="popupMeta">
       <b>${escapeHtml(j.competicao || t("championship_fallback"))}</b><br>
-      ${escapeHtml(formatDate(j.data))} · ${escapeHtml(j.hora || t("time_confirm"))}<br>
+      ${escapeHtml(tituloData(chaveData(j) || ""))} · ${escapeHtml(j.hora || t("time_confirm"))}<br>
       🏟️ ${escapeHtml(j.estadio || t("stadium_confirm"))}${j._estadioFallback ? ` <em class="estimated">(${t("estimated_venue")})</em>` : ""}<br>
       📍 ${escapeHtml(j.cidade || "")}${j.regiao ? " · " + escapeHtml(j.regiao) : ""}<br>
       ${j.pontoMunicipal ? `<em>${t("city_point")}</em><br>` : ""}
@@ -2066,6 +2109,13 @@ async function loadData() {
       jogosOriginais.push(...mexico.filter(j => !ids.has(j.id)));
     } catch (error) {
       console.warn("Calendário da Liga de Expansión MX indisponível", error);
+    }
+    try {
+      const response = await fetch("data/brasileirao_2027.json");
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      incluirBrasileirao2027(jogosOriginais, await response.json());
+    } catch (error) {
+      console.warn("Tabela básica da Série A indisponível", error);
     }
     jogosEnriquecidos = enrichGames(jogosOriginais);
 
