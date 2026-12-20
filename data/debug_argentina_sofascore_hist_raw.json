@@ -1,24 +1,6 @@
 [
   {
     "fonte": "SofaScore",
-    "competicao": "Argentina - Torneo Clausura",
-    "data": "2026-12-12",
-    "hora": "19:00",
-    "mandante": "Rosario Central",
-    "visitante": "River Plate",
-    "pais": "Argentina",
-    "cidade": "Rosario",
-    "estadio": "Gigante de Arroyito",
-    "rodada": "Final",
-    "url": "https://www.sofascore.com/football/match/rosario-central-river-plate/lobsrob#id:17720403",
-    "extra": "pais=Argentina; codigo_sofascore=17720403; time_sofascore=3217; status=Realizado; placar=2-4; fonte_dados=sofascore",
-    "lat": -32.914023,
-    "lng": -60.674499,
-    "id": "da216e0d5865ef4d",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
-  },
-  {
-    "fonte": "SofaScore",
     "competicao": "Argentina - Primera Nacional",
     "data": "2026-12-13",
     "hora": "20:00",
@@ -33,7 +15,25 @@
     "lat": -31.663217,
     "lng": -60.725246,
     "id": "cb94e43ab01fe85d",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Primera Nacional",
+    "data": "2026-12-19",
+    "hora": "17:30",
+    "mandante": "Deportivo Madryn",
+    "visitante": "Club Atletico Colón",
+    "pais": "Argentina",
+    "cidade": "Puerto Madryn",
+    "estadio": "Estadio Abel Sastre",
+    "rodada": "Final",
+    "url": "https://www.sofascore.com/football/match/deportivo-madryn-club-atletico-colon/hobsvRNb#id:17715932",
+    "extra": "pais=Argentina; codigo_sofascore=17715932; time_sofascore=222120; status=Realizado; placar=3-2; fonte_dados=sofascore",
+    "lat": -42.7692,
+    "lng": -65.03851,
+    "id": "53b56ceaaafc3faa",
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -49,7 +49,7 @@
     "url": "https://www.sofascore.com/football/match/camioneros-arsenal-de-sarandi/wobshBbc#id:17715885",
     "extra": "pais=Argentina; codigo_sofascore=17715885; time_sofascore=253807; status=Realizado; placar=0-1; fonte_dados=sofascore",
     "id": "277b1e1c2d87cc8b",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -67,7 +67,7 @@
     "lat": -34.758744,
     "lng": -58.197052,
     "id": "94435a01daa5ff82",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -85,7 +85,7 @@
     "lat": -38.936392,
     "lng": -68.003754,
     "id": "7e4e6be5c4b577b3",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -102,7 +102,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17682268; time_sofascore=264858; status=Realizado; placar=4-1; fonte_dados=sofascore",
     "categoria": "Femenino",
     "id": "c0a5c0da6103842f",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -119,7 +119,25 @@
     "extra": "pais=Argentina; codigo_sofascore=17677036; time_sofascore=265452; status=Realizado; placar=6-0; fonte_dados=sofascore",
     "categoria": "Femenino",
     "id": "5db68756bfe3a1ca",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Trofeo de Campeones de la Liga Profesional",
+    "data": "2026-12-19",
+    "hora": "19:30",
+    "mandante": "River Plate",
+    "visitante": "Club Atlético Belgrano",
+    "pais": "Argentina",
+    "cidade": "Buenos Aires",
+    "estadio": "Estadio Mâs Monumental",
+    "rodada": "Final",
+    "url": "https://www.sofascore.com/football/match/river-plate-club-atletico-belgrano/dobslob#id:17783358",
+    "extra": "pais=Argentina; codigo_sofascore=17783358; time_sofascore=3211; status=Realizado; placar=4-0; fonte_dados=sofascore",
+    "lat": -34.545293,
+    "lng": -58.449739,
+    "id": "c45759a3774bd166",
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -137,7 +155,7 @@
     "lat": -31.41669,
     "lng": -64.18342,
     "id": "ce6ed7753c31729d",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -155,7 +173,7 @@
     "lat": -38.95197,
     "lng": -68.05917,
     "id": "67730da12ab28683",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -173,7 +191,7 @@
     "lat": -33.32771,
     "lng": -60.21659,
     "id": "ad3661ffaac39571",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -192,7 +210,7 @@
     "lng": -67.5833,
     "escopo": "Regional",
     "id": "12fd76a57007f3cd",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -211,45 +229,7 @@
     "lng": -61.9334,
     "escopo": "Regional",
     "id": "03ff134615872936",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - U20 Liga Regional de Fútbol General Roca",
-    "data": "2026-12-11",
-    "hora": "21:30",
-    "mandante": "C. A. Talleres U20",
-    "visitante": "F. C. Villa Huidobro U20",
-    "pais": "Argentina",
-    "cidade": "General Roca",
-    "estadio": "",
-    "rodada": "Final",
-    "url": "https://www.sofascore.com/football/match/f-villa-huidobro-u20-c-talleres-u20/QMcesXMce#id:17680489",
-    "extra": "pais=Argentina; codigo_sofascore=17680489; time_sofascore=506891; status=Realizado; placar=6-4; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -39.0333,
-    "lng": -67.5833,
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "d8359c1336dc6286",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Copa País",
-    "data": "2026-12-12",
-    "hora": "10:00",
-    "mandante": "Liga de San Jorge",
-    "visitante": "Liga de Catamarca",
-    "pais": "Argentina",
-    "cidade": "San Jorge",
-    "estadio": "",
-    "rodada": "Final",
-    "url": "https://www.sofascore.com/football/match/liga-de-san-jorge-liga-de-catamarca/cWMisJWMi#id:17523319",
-    "extra": "pais=Argentina; codigo_sofascore=17523319; time_sofascore=1094834; status=Realizado; placar=3-2; fonte_dados=sofascore; local_aproximado=1",
-    "lat": -31.89628,
-    "lng": -61.85972,
-    "id": "2fefc85ddecd635f",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -268,7 +248,7 @@
     "lng": -62.0095892,
     "escopo": "Regional",
     "id": "1f1e01f3b2fd3e8b",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -287,7 +267,7 @@
     "lng": -63.066462,
     "escopo": "Regional",
     "id": "72e1a54e643a0ac8",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -306,7 +286,7 @@
     "lng": -62.0095892,
     "escopo": "Regional",
     "id": "00f8a97b057cd9b6",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -325,7 +305,7 @@
     "lng": -62.828637,
     "escopo": "Regional",
     "id": "5df2a790ddce5c57",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -344,7 +324,7 @@
     "lng": -62.713176,
     "escopo": "Regional",
     "id": "4edacbafa733fa97",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -363,7 +343,7 @@
     "lng": -62.828637,
     "escopo": "Regional",
     "id": "f512bdba88a48e65",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -382,7 +362,7 @@
     "lng": -68.5138291,
     "escopo": "Regional",
     "id": "4ce07cee2fecdc35",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -401,61 +381,7 @@
     "lng": -63.268848,
     "escopo": "Regional",
     "id": "59fe1d8f76ea0329",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
-    "data": "2026-12-12",
-    "hora": "13:20",
-    "mandante": "USMA Reserve",
-    "visitante": "Saavedra Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Fecha 2",
-    "url": "https://www.sofascore.com/football/match/saavedra-reserve-usma-reserve/DOzksLOzk#id:17671295",
-    "extra": "pais=Argentina; codigo_sofascore=17671295; time_sofascore=1311978; status=Realizado; placar=3-0; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "175d0c37021f0cde",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
-    "data": "2026-12-12",
-    "hora": "13:20",
-    "mandante": "Jorge Newbery de Comodoro Rivadavia Reserva",
-    "visitante": "Comisión de Actividades Infantiles Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Fecha 2",
-    "url": "https://www.sofascore.com/football/match/jorge-newbery-de-comodoro-rivadavia-reserva-comision-de-actividades-infantiles-reserve/UMzksVMzk#id:17671297",
-    "extra": "pais=Argentina; codigo_sofascore=17671297; time_sofascore=1311895; status=Realizado; placar=2-1; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "3aa898f58c25e095",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
-  },
-  {
-    "fonte": "SofaScore",
-    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
-    "data": "2026-12-12",
-    "hora": "13:20",
-    "mandante": "Laprida Reserve",
-    "visitante": "Rada Tilly Reserve",
-    "pais": "Argentina",
-    "cidade": "",
-    "estadio": "",
-    "rodada": "Fecha 2",
-    "url": "https://www.sofascore.com/football/match/rada-tilly-reserve-laprida-reserve/FOzksIOzk#id:17671293",
-    "extra": "pais=Argentina; codigo_sofascore=17671293; time_sofascore=1311980; status=Realizado; placar=2-1; fonte_dados=sofascore",
-    "categoria": "Sub23",
-    "escopo": "Regional",
-    "id": "962dbc2b7ba0c463",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -473,7 +399,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "cf6c8be3e650032a",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -491,7 +417,7 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "074040bc895bcb82",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -509,7 +435,61 @@
     "categoria": "Sub23",
     "escopo": "Regional",
     "id": "35e1512ab53b9304",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
+    "data": "2026-12-19",
+    "hora": "13:20",
+    "mandante": "Saavedra Reserve",
+    "visitante": "Argentinos Diadema Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Fecha 3",
+    "url": "https://www.sofascore.com/football/match/saavedra-reserve-argentinos-diadema-reserve/COzksLOzk#id:17671299",
+    "extra": "pais=Argentina; codigo_sofascore=17671299; time_sofascore=1311986; status=Realizado; placar=1-0; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "5fe1b5125b159797",
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
+    "data": "2026-12-19",
+    "hora": "13:20",
+    "mandante": "Rada Tilly Reserve",
+    "visitante": "Deportivo Portugués Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Fecha 3",
+    "url": "https://www.sofascore.com/football/match/rada-tilly-reserve-deportivo-portugues-reserve/EOzksIOzk#id:17671301",
+    "extra": "pais=Argentina; codigo_sofascore=17671301; time_sofascore=1311983; status=Realizado; placar=2-0; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "7690f7c6e68ac879",
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
+  },
+  {
+    "fonte": "SofaScore",
+    "competicao": "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve",
+    "data": "2026-12-19",
+    "hora": "13:20",
+    "mandante": "Petroquimica Reserve",
+    "visitante": "Florentino Ameghino Reserve",
+    "pais": "Argentina",
+    "cidade": "",
+    "estadio": "",
+    "rodada": "Fecha 3",
+    "url": "https://www.sofascore.com/football/match/petroquimica-reserve-florentino-ameghino-reserve/GOzksHOzk#id:17671303",
+    "extra": "pais=Argentina; codigo_sofascore=17671303; time_sofascore=1311982; status=Realizado; placar=1-3; fonte_dados=sofascore",
+    "categoria": "Sub23",
+    "escopo": "Regional",
+    "id": "d6250ed0264a8dcc",
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -526,7 +506,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17707199; time_sofascore=1322620; status=Realizado; placar=3-0; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "5ce8ee424308323c",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -543,7 +523,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17707201; time_sofascore=1322614; status=Realizado; placar=0-2; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "09024a9c46c57606",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -560,7 +540,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17707198; time_sofascore=1322621; status=Realizado; placar=5-3; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "8eb9775973b0f393",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -577,7 +557,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17776166; time_sofascore=1322621; status=Realizado; placar=2-3; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "493aae448c47eda8",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -594,7 +574,7 @@
     "extra": "pais=Argentina; codigo_sofascore=17776167; time_sofascore=1322615; status=Realizado; placar=1-0; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "0f57bbd789bd1e7b",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   },
   {
     "fonte": "SofaScore",
@@ -611,6 +591,6 @@
     "extra": "pais=Argentina; codigo_sofascore=17794170; time_sofascore=1322615; status=Realizado; placar=1-2; fonte_dados=sofascore",
     "escopo": "Regional",
     "id": "305ea2102701c392",
-    "atualizado_em": "2026-12-19T13:02:40+00:00"
+    "atualizado_em": "2026-12-20T16:35:18+00:00"
   }
 ]
