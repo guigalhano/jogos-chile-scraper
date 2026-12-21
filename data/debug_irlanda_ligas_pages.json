@@ -3,7 +3,7 @@
     "liga": "LSL",
     "url": "https://lsl.ie/results-fixtures",
     "status": 200,
-    "bytes": 144702
+    "bytes": 144703
   },
   {
     "liga": "LSL",
@@ -19,7 +19,7 @@
     "liga": "LSL",
     "competicao": "Howden Charlie Cahill Cup",
     "id": 54067873,
-    "jogos": 20
+    "jogos": 24
   },
   {
     "liga": "LSL",
@@ -55,7 +55,7 @@
     "liga": "LSL",
     "competicao": "LSL Division 3C Saturday",
     "id": 51025194,
-    "jogos": 83
+    "jogos": 97
   },
   {
     "liga": "LSL",
@@ -205,8 +205,8 @@
     "liga": "MSL",
     "url": "https://www.munsterseniorleague.ie/fixtures/",
     "post": {
-      "fdate": "20-12-2026",
-      "tdate": "16-09-2027",
+      "fdate": "21-12-2026",
+      "tdate": "17-09-2027",
       "sort": "date"
     },
     "status": 200,
