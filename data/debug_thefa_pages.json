@@ -19,17 +19,13 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 173170
+    "bytes": 157990
   },
   {
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
-    "jogos_parseados": 16,
-    "amostra": [
-      "2027-01-09 15:00 Nelson v Thornton Cleveleys @ ",
-      "2027-01-09 15:00 Sheffield v Woolton @ ",
-      "2027-01-09 15:00 Sherwood Colliery v North Shields @ "
-    ]
+    "jogos_parseados": 0,
+    "amostra": []
   },
   {
     "copa": "FA Sunday Cup",
@@ -51,7 +47,7 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139206
+    "bytes": 139239
   },
   {
     "copa": "Women's FA Cup",
@@ -73,7 +69,7 @@
     "copa": "FA Youth Cup",
     "url": "https://www.thefa.com/competitions/fa-youth-cup/fixtures",
     "status": 200,
-    "bytes": 176788
+    "bytes": 176013
   },
   {
     "copa": "FA Youth Cup",
