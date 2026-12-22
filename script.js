@@ -2031,9 +2031,6 @@ function abrirAgenda2027(agenda) {
 }
 
 function setupEvents() {
-  document.querySelectorAll("[data-agenda]").forEach(btn => {
-    btn.addEventListener("click", () => abrirAgenda2027(btn.dataset.agenda));
-  });
   [
     els.filtroCompeticao,
     els.filtroTime,
