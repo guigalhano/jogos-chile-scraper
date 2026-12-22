@@ -36,6 +36,8 @@ def fixtures():
                        extra='pais=Brasil; uf=' + game['uf'], pais='Brasil')
             for field in ('hora', 'mandante', 'visitante', 'estadio', 'cidade', 'url'):
                 row[field] = game[field]
+            if game['uf'] == 'SP' and game['campeonato'].startswith('Paulista'):
+                row['extra'] += '; Data-base da FPF; cidade de referência do mandante'
             raw = '|'.join(row[k] for k in ('fonte', 'competicao', 'data', 'hora',
                                               'mandante', 'visitante'))
             row['id'] = hashlib.sha1(raw.encode()).hexdigest()[:16]
@@ -54,6 +56,15 @@ def main():
                 reader = csv.DictReader(src)
                 fields = reader.fieldnames
                 rows = list(reader)
+        # A retificação de horário da Copinha muda também o ID calculado.
+        retificacoes = {key(g): g for g in games if g['fonte'] == 'PDF 2027 SP'
+                        and g['url'].endswith('/Competicoes/Tabela.aspx')}
+        corrigidos = 0
+        for r in rows:
+            novo = retificacoes.get(key(r))
+            if novo and r.get('fonte') == novo['fonte'] and r['competicao'] == novo['competicao'] and r['hora'] != novo['hora']:
+                r.update(novo)
+                corrigidos += 1
         seen = {key(r) for r in rows}
         ids = {r.get('id') for r in rows}
         added = []
@@ -62,7 +73,7 @@ def main():
                 added.append(game)
                 seen.add(key(game))
         print(path, len(added))
-        if not added:
+        if not added and not corrigidos:
             continue
         tmp = path.with_suffix('.' + ext + '.tmp')
         with tmp.open('w', encoding='utf-8-sig' if ext == 'csv' else 'utf8', newline='') as out:

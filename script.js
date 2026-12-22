@@ -1475,6 +1475,11 @@ function enrichGames(rawGames) {
   const mapaNomesTimes = construirMapaCanonicoDeTimes(rawGames.filter(j => !j.agendaAmericas));
   return rawGames.map((j, index) => {
     const paisSede = derivePais(j);
+    if (j.fonte === "PDF 2027 SP" && j.competicao.startsWith("Brasil - Campeonato Paulista")) {
+      const ponto = window.CIDADES_SP?.[normalize(j.cidade).replace(/'/g, ' ')];
+      if (ponto) return {...j, ...ponto, paisSede, _idx:index, escopo:"Regional",
+        categoria:"Masculino", regiao:"São Paulo", pontoMunicipal:true, referencia:true, temMapa:true};
+    }
     const pais = j.competicao === "Copa do Mundo Feminina FIFA 2027" ? "FIFA" : paisSede;
     const escopo = deriveEscopo(j);
     const categoria = deriveCategoria(j);
