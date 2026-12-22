@@ -72,6 +72,7 @@ const I18N = {
     city_confirm: "Cidade a confirmar",
     round_confirm: "Rodada a confirmar",
     source: "Fonte",
+    home_city: "Cidade do mandante · sede a confirmar",
     city_point: "Localização aproximada da cidade",
     on_map: "No mapa",
     without_coords: "Sem coordenadas",
@@ -152,6 +153,7 @@ const I18N = {
     city_confirm: "Ciudad por confirmar",
     round_confirm: "Fecha/rueda por confirmar",
     source: "Fuente",
+    home_city: "Ciudad del local · sede por confirmar",
     city_point: "Ubicación aproximada de la ciudad",
     on_map: "En el mapa",
     without_coords: "Sin coordenadas",
@@ -1400,6 +1402,75 @@ function construirMapaCanonicoDeTimes(rawGames) {
   return mapa;
 }
 
+// Chave composta para não confundir estádios homônimos. Coordenadas de estádios via Mapcarta/OSM.
+const locaisRevisados = new Map([
+  ["Brasil - Copa do Brasil|Modelão|Castanhal", ["Modelão","Castanhal","Pará",-1.2862,-47.92707,false]], // https://mapcarta.com/pt/W244471728
+  ["Brasil - Copa do Brasil|Hercílio Luz *|Itajaí", ["Hercílio Luz","Itajaí","Santa Catarina",-26.9083,-48.65991,false]], // https://mapcarta.com/pt/38658690
+  ["Brasil - Copa do Brasil||Mirandão Araguaina", ["Mirandão","Araguaína","Tocantins",-7.22564,-48.25455,false]], // https://mapcarta.com/pt/W133500160
+  ["Brasil - Copa do Brasil|Carlos Colnaghi|* Capivari", ["Carlos Colnaghi","Capivari","São Paulo",-22.99391,-47.51438,false]], // https://mapcarta.com/pt/W614764694
+  ["Brasil - Copa do Brasil|Luiz Benedito|* Ouvidor", ["Luiz Benedito","Ouvidor","Goiás",-18.2277,-47.8355,true]], // Município
+  ["Brasil - Copa do Brasil|Juca Sampaio * Palmeira|dos Indios", ["Juca Sampaio","Palmeira dos Índios","Alagoas",-9.41325,-36.63541,false]], // https://mapcarta.com/pt/W485689402
+  ["Brasil - Copa do Brasil|Mauro Sampaio Juazeiro|do Norte", ["Mauro Sampaio","Juazeiro do Norte","Ceará",-7.22416,-39.31792,false]], // https://mapcarta.com/pt/W235239174
+  ["Brasil - Copa do Brasil|Waldomiro Borges|* Jequié", ["Waldomiro Borges","Jequié","Bahia",-13.87627,-40.08383,false]], // https://mapcarta.com/pt/W265345095
+  ["Brasil - Copa do Brasil||Virotão Navirai", ["Virotão","Naviraí","Mato Grosso do Sul",-23.05702,-54.19013,false]], // https://mapcarta.com/pt/W110352021
+  ["Brasil - Copa do Brasil|Vila Capanema|Curitiba", ["Vila Capanema","Curitiba","Paraná",-25.43946,-49.25585,false]], // https://mapcarta.com/pt/W634198717
+  ["Brasil - Copa do Brasil|Cassolão * Rolim|de Moura", ["Cassolão","Rolim de Moura","Rondônia",-11.7271,-61.7714,true]], // Município
+  ["Brasil - Copa do Brasil|Parque do Bacurau|* Cametá", ["Parque do Bacurau","Cametá","Pará",-2.24432,-49.49973,false]], // https://mapcarta.com/pt/W312700384
+  ["Brasil - Copa do Brasil|Augustinho Lima|* Sobradinho", ["Augustinho Lima","Sobradinho","Distrito Federal",-15.65269,-47.78526,false]], // https://mapcarta.com/pt/W242250854
+  ["Brasil - Copa do Brasil|Arena DB Patos|de Minas", ["Arena DB","Patos de Minas","Minas Gerais",-18.5967,-46.52152,false]], // https://mapcarta.com/W225759025
+  ["Brasil - Copa do Brasil|Biancão|Ji-Paraná", ["Biancão","Ji-Paraná","Rondônia",-10.8777,-61.9322,true]], // Município
+  ["Brasil - FMF - COPA ITATIAIA - 2026|Estadio Mun. Ailton de Oliveira|Ribeirao das Neves", ["Estádio Municipal Aílton de Oliveira","Ribeirão das Neves","Minas Gerais",-19.7643,-44.08834,false]], // https://mapcarta.com/pt/W28662539
+  ["Venezuela - Liga FUTVE (Primera División)|Estadio Misael Delgado|Valencia", ["Estadio Misael Delgado","Valencia","Carabobo",10.2235,-68.01117,false]], // https://mapcarta.com/es/W419599932
+]);
+const clubesComodoro = new Set([
+  "Argentinos Diadema Reserve",
+  "Comisión de Actividades Infantiles Reserve",
+  "Deportivo Portugués Reserve",
+  "Petroquimica Reserve",
+  "Saavedra Reserve",
+  "Florentino Ameghino Reserve",
+  "Prospero Palazzo Reserve",
+  "Huracán de Comodoro Rivadavia Reserve",
+  "Jorge Newbery de Comodoro Rivadavia Reserva",
+  "USMA Reserve",
+  "Laprida Reserve"
+]);
+const pasco = ["Estadio Monumental Atahualpa","Tinyahuarco","Pasco",-10.79072,-76.28982];
+const sedesPeru = new Map([
+  ["ade69eef8988b25f", ["Estadio Universidad San Martín de Porres","Santa Anita","Lima",-12.04445,-76.96751,true]],
+  ["145cae21c8950424", pasco],
+  ["b78e1a2e4f23b978", pasco],
+  ["a0cff302a22c8062", ["Estadio Víctor Montoya Segura","Jaén","Cajamarca",-5.70107,-78.80743]]
+]);
+
+function completarLocal(j, bruto) {
+  if (j.temMapa) return j;
+  let local = locaisRevisados.get([j.competicao,j.estadio,j.cidade].join("|"));
+  let referencia = false;
+  if (!j.estadio && !j.cidade) {
+    if (j.fonte === "FUTBOLPERUANO") local = sedesPeru.get(j.id);
+    const time = bruto.mandante;
+    // GeoNames. A cidade do clube é apenas uma referência até a divulgação da sede.
+    if (j.competicao === "Argentina - Liga de Fútbol de Comodoro Rivadavia - Reserve") {
+      if (clubesComodoro.has(time)) local = ["","Comodoro Rivadavia","Chubut",-45.86256,-67.494,true];
+      if (time === "Sarmiento Comodoro Rivadavia Reserve") local = ["","Sarmiento","Chubut",-45.58687,-69.06894,true];
+      if (time === "Rada Tilly Reserve") local = ["","Rada Tilly","Chubut",-45.92462,-67.55424,true];
+      referencia = !!local;
+    }
+    if (j.competicao === "Conmebol - Sudamericana") {
+      if (time === "Deportes Limache") local = ["","Limache","Valparaíso",-33.01327,-71.26084,true];
+      if (time === "Deportes La Serena") local = ["","La Serena","Coquimbo",-29.90591,-71.25014,true];
+      referencia = !!local;
+    }
+  }
+  if (!local) return j;
+  const [estadio,cidade,regiao,lat,lng,pontoMunicipal=false] = local;
+  return {...j, estadio,cidade,regiao,lat,lng,pontoMunicipal,referencia,temMapa:true,
+    extra: (j.extra || "").replace(/cidade=[^;]*/i, "cidade=" + cidade)};
+}
+
+
+
 function enrichGames(rawGames) {
   const mapaNomesTimes = construirMapaCanonicoDeTimes(rawGames.filter(j => !j.agendaAmericas));
   return rawGames.map((j, index) => {
@@ -1572,7 +1643,7 @@ function enrichGames(rawGames) {
         regiaoPorCidade = "Espírito Santo";
       }
     }
-    return {
+    return completarLocal({
       ...j,
       paisSede,
       _idx: index,
@@ -1604,7 +1675,7 @@ function enrichGames(rawGames) {
       lat: j.lat || stadium?.lat || cidadeCoords?.lat || null,
       lng: j.lng || stadium?.lng || cidadeCoords?.lng || null,
       temMapa: Boolean(j.lat && j.lng) || Boolean(stadium?.lat && stadium?.lng) || Boolean(cidadeCoords),
-    };
+    }, j);
   });
 }
 
@@ -1860,7 +1931,7 @@ function renderMatchCard(j) {
 
       <div class="badges">
         <span class="badge badge--pais">${BANDEIRA_PAIS[j.pais] || "🏳️"} ${escapeHtml(j.pais)}</span>
-        ${j.temMapa ? `<span class="badge">${t(j.pontoMunicipal ? "city_point" : "on_map")}</span>` : `<span class="badge noMap">${t("without_coords")}</span>`}
+        ${j.temMapa ? `<span class="badge">${t(j.referencia ? "home_city" : j.pontoMunicipal ? "city_point" : "on_map")}</span>` : `<span class="badge noMap">${t("without_coords")}</span>`}
         ${j.url ? `<span class="badge"><a href="${escapeHtml(j.url)}" target="_blank" rel="noopener">${t("source")}</a></span>` : ""}
       </div>
     </article>
@@ -1875,7 +1946,7 @@ function markerPopup(j) {
       ${escapeHtml(tituloData(chaveData(j) || ""))} · ${escapeHtml(j.hora || t("time_confirm"))}<br>
       🏟️ ${escapeHtml(j.estadio || t("stadium_confirm"))}${j._estadioFallback ? ` <em class="estimated">(${t("estimated_venue")})</em>` : ""}<br>
       📍 ${escapeHtml(j.cidade || "")}${j.regiao ? " · " + escapeHtml(j.regiao) : ""}<br>
-      ${j.pontoMunicipal ? `<em>${t("city_point")}</em><br>` : ""}
+      ${j.pontoMunicipal ? `<em>${t(j.referencia ? "home_city" : "city_point")}</em><br>` : ""}
       ${j.extra ? `ℹ️ ${escapeHtml(j.extra)}<br>` : ""}
       ${j.url ? `<a href="${escapeHtml(j.url)}" target="_blank" rel="noopener">${t("see_source")}</a>` : ""}
     </div>
@@ -2105,13 +2176,17 @@ function setupEvents() {
   });
 }
 
-async function loadData() {
+let ultimaAgenda;
+async function loadData(atualizar = false) {
   try {
     const res = await fetch(`${DATA_URL}?v=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
     const data = await res.json();
-    jogosOriginais = Array.isArray(data) ? data : [];
+    if (!Array.isArray(data)) throw new Error("Agenda inválida");
+    const assinatura = JSON.stringify(data);
+    if (atualizar && (assinatura === ultimaAgenda || !data.length)) return;
+    jogosOriginais = data;
     // Calendário fixo da liga, preservado quando os coletores regravam a agenda.
     try {
       const response = await fetch("data/mexico_clausura_2027.json");
@@ -2152,7 +2227,9 @@ async function loadData() {
     els.ultimaAtualizacao.textContent = formatUpdated(latest);
 
     applyLanguage(currentLang);
+    ultimaAgenda = assinatura;
   } catch (err) {
+    if (atualizar && ultimaAgenda) return console.warn("Falha ao atualizar agenda", err);
     console.error(err);
     els.calendario.innerHTML = `<div class="empty">${t("no_json")}</div>`;
     els.mapStatus.textContent = t("map_json_error");
@@ -2165,3 +2242,11 @@ async function loadData() {
 els.mapStatus.textContent = t("loading_map");
 setupEvents();
 loadData();
+
+
+// Reaplica as correções quando o coletor publica uma nova agenda.
+if (typeof window.setInterval === "function") {
+  window.setInterval(() => {
+    if (!document.hidden) loadData(true);
+  }, 15 * 60 * 1000);
+}
