@@ -420,6 +420,7 @@ const BANDEIRA_PAIS = {
   "Bolivia": "🇧🇴",
   "México": "🇲🇽",
   "Ecuador": "🇪🇨",
+  "FIFA": "🌍",
   "Conmebol": "🏆",
 };
 
@@ -1402,7 +1403,8 @@ function construirMapaCanonicoDeTimes(rawGames) {
 function enrichGames(rawGames) {
   const mapaNomesTimes = construirMapaCanonicoDeTimes(rawGames.filter(j => !j.agendaAmericas));
   return rawGames.map((j, index) => {
-    const pais = derivePais(j);
+    const paisSede = derivePais(j);
+    const pais = j.competicao === "Copa do Mundo Feminina FIFA 2027" ? "FIFA" : paisSede;
     const escopo = deriveEscopo(j);
     const categoria = deriveCategoria(j);
     const estadioBruto = /^(estadio\s*)?por confirmar$|^a confirmar$/i.test(normalize(j.estadio || ""))
@@ -1572,6 +1574,7 @@ function enrichGames(rawGames) {
     }
     return {
       ...j,
+      paisSede,
       _idx: index,
       _stadiumInfo: stadium,
       _estadioFallback: estadioFallback,
