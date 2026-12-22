@@ -191,6 +191,7 @@ const els = {
   proximos15Btn: document.getElementById("proximos15Btn"),
   proximos30Btn: document.getElementById("proximos30Btn"),
   proximos60Btn: document.getElementById("proximos60Btn"),
+  ano2027Btn: document.getElementById("ano2027Btn"),
   proximos180Btn: document.getElementById("proximos180Btn"),
   todosDoTimeBtn: document.getElementById("todosDoTimeBtn"),
   limparBtn: document.getElementById("limparBtn"),
@@ -406,6 +407,9 @@ function optionHtml(value) {
 }
 
 const BANDEIRA_PAIS = {
+  "Estados Unidos": "🇺🇸", "Canadá": "🇨🇦", "Costa Rica": "🇨🇷",
+  "Guatemala": "🇬🇹", "Honduras": "🇭🇳", "Panamá": "🇵🇦",
+  "El Salvador": "🇸🇻", "Nicarágua": "🇳🇮", "República Dominicana": "🇩🇴",
   "Chile": "🇨🇱",
   "Brasil": "🇧🇷",
   "Argentina": "🇦🇷",
@@ -1396,7 +1400,7 @@ function construirMapaCanonicoDeTimes(rawGames) {
 }
 
 function enrichGames(rawGames) {
-  const mapaNomesTimes = construirMapaCanonicoDeTimes(rawGames);
+  const mapaNomesTimes = construirMapaCanonicoDeTimes(rawGames.filter(j => !j.agendaAmericas));
   return rawGames.map((j, index) => {
     const pais = derivePais(j);
     const escopo = deriveEscopo(j);
@@ -1427,9 +1431,9 @@ function enrichGames(rawGames) {
     const ehFGF = j.fonte === "FGF";
     const estadoExtra = extractEstadoFromExtra(j.extra);
     const estado = pais === "Brasil" ? estadoBrasil(j.uf || estadoExtra || j.regiao) : estadoExtra;
-    const revisado = pais === "Brasil" && localRevisado(j, estado, estadioBruto);
+    const revisado = !j.agendaAmericas && pais === "Brasil" && localRevisado(j, estado, estadioBruto);
     const generico = /^(arena|campo|parque|estadio|municipal|estadio municipal)$/.test(normalize(estadioBruto));
-    let stadium = revisado || (pais === "México" || ehFMF || (pais === "Brasil" && generico) ? null
+    let stadium = j.agendaAmericas ? null : revisado || (pais === "México" || ehFMF || (pais === "Brasil" && generico) ? null
       : ehFCF ? (matchStadiumInList(estadioBruto, window.ESTADIOS_CEARA || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
       : ehFPFPE ? (matchStadiumInList(estadioBruto, window.ESTADIOS_PERNAMBUCO || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
       : ehFGF ? (matchStadiumInList(estadioBruto, window.ESTADIOS_GOIAS || []) || findStadiumInfo(estadioBruto, pais, j.mandante))
@@ -1574,7 +1578,7 @@ function enrichGames(rawGames) {
       pais,
       escopo,
       categoria,
-      pontoMunicipal: Boolean(cidadeCoords || stadium?.municipal || /aproximado.*cidade/i.test(stadium?.fonte || "")),
+      pontoMunicipal: Boolean(j.agendaAmericas || cidadeCoords || stadium?.municipal || /aproximado.*cidade/i.test(stadium?.fonte || "")),
       estadio: revisado?.nome || estadioBruto || (estadioFallback ? stadium.nome : ""),
       cidade: cidadeResolvida,
       // Nome canônico do clube (junta variantes como "Cruzeiro (MG)" /
@@ -1582,8 +1586,8 @@ function enrichGames(rawGames) {
       // construirMapaCanonicoDeTimes. j.mandante/j.visitante (brutos) ainda
       // são usados acima, antes deste ponto, pra bater com os mapas de
       // estádio-mandante por federação.
-      mandante: mapaNomesTimes.get(j.mandante) || j.mandante,
-      visitante: mapaNomesTimes.get(j.visitante) || j.visitante,
+      mandante: j.agendaAmericas ? j.mandante : mapaNomesTimes.get(j.mandante) || j.mandante,
+      visitante: j.agendaAmericas ? j.visitante : mapaNomesTimes.get(j.visitante) || j.visitante,
       // extractEstadoFromExtra vem antes de stadium?.regiao: o "estado=" do
       // extra é escrito pelo próprio scraper da federação (fonte confiável
       // e específica daquele jogo), enquanto stadium?.regiao pode vir do
@@ -1681,8 +1685,8 @@ function getFilteredGames() {
   const cidadeCoords = cidade ? coordenadasDaCidade(cidade) : null;
   const data = els.filtroData.value;
   const q = normalize(els.busca.value);
-  const start = todayISO();
-  const end = activePeriodDays ? addDaysISO(activePeriodDays - 1) : "";
+  const start = activePeriodDays === "2027" ? "2027-01-01" : todayISO();
+  const end = activePeriodDays === "2027" ? "2027-12-31" : activePeriodDays ? addDaysISO(activePeriodDays - 1) : "";
 
   let out = jogosEnriquecidos.filter(j => {
     const matchEscopo = escoposAtivos.has(j.escopo);
@@ -1783,7 +1787,11 @@ function renderModeInfo() {
   els.proximos60Btn.classList.toggle("isActive", activePeriodDays === 60);
   els.proximos180Btn.classList.toggle("isActive", activePeriodDays === 180);
 
-  if (!activePeriodDays) {
+  els.ano2027Btn?.classList.toggle("isActive", activePeriodDays === "2027");
+  if (activePeriodDays === "2027") {
+    els.periodoAtivo.hidden = false;
+    els.periodoAtivo.textContent = "01/01/2027 – 31/12/2027";
+  } else if (!activePeriodDays) {
     els.periodoAtivo.hidden = true;
     els.periodoAtivo.textContent = "";
   } else {
@@ -2031,6 +2039,7 @@ function setupEvents() {
   els.proximos15Btn.addEventListener("click", () => setPeriod(15));
   els.proximos30Btn.addEventListener("click", () => setPeriod(30));
   els.proximos60Btn.addEventListener("click", () => setPeriod(60));
+  els.ano2027Btn?.addEventListener("click", () => setPeriod("2027"));
   els.proximos180Btn.addEventListener("click", () => setPeriod(180));
 
   els.todosDoTimeBtn.addEventListener("click", () => {
@@ -2116,6 +2125,23 @@ async function loadData() {
       incluirBrasileirao2027(jogosOriginais, await response.json());
     } catch (error) {
       console.warn("Tabela básica da Série A indisponível", error);
+    }
+    try {
+      const response = await fetch("data/americas_2027.json");
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const {fields, rows} = await response.json();
+      const equipe = nome => normalize(nome).replace(/\s*\([a-z]{2}\)$/, "");
+      const chave = j => [j.data, j.pais, equipe(j.mandante), equipe(j.visitante)].join("|");
+      const existentes = new Set(jogosOriginais.map(chave));
+      const ids = new Set(jogosOriginais.map(j => j.id));
+      for (const row of rows) {
+        const jogo = Object.fromEntries(fields.map((field, i) => [field, row[i]]));
+        if (ids.has(jogo.id) || existentes.has(chave(jogo))) continue;
+        jogosOriginais.push({...jogo, agendaAmericas: true});
+        ids.add(jogo.id);
+      }
+    } catch (error) {
+      console.warn("Agenda das Américas indisponível", error);
     }
     jogosEnriquecidos = enrichGames(jogosOriginais);
 

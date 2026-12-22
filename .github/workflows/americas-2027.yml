@@ -1,0 +1,32 @@
+name: Atualizar agenda das Américas 2027
+on:
+  schedule:
+    - cron: "21 7 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: americas-2027
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install requests tzdata
+      - run: python atualizar_americas.py
+      - run: node teste_americas.cjs
+      - name: Publicar agenda
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/americas_2027.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza agenda das Américas 2027"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
