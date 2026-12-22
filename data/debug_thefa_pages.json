@@ -19,13 +19,17 @@
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
     "status": 200,
-    "bytes": 157990
+    "bytes": 173170
   },
   {
     "copa": "FA Vase",
     "url": "https://www.thefa.com/competitions/fa-vase/fixtures",
-    "jogos_parseados": 0,
-    "amostra": []
+    "jogos_parseados": 16,
+    "amostra": [
+      "2027-01-09 15:00 Nelson v Thornton Cleveleys @ ",
+      "2027-01-09 15:00 Sheffield v Woolton @ ",
+      "2027-01-09 15:00 Sherwood Colliery v North Shields @ "
+    ]
   },
   {
     "copa": "FA Sunday Cup",
@@ -47,22 +51,22 @@
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 139239
+    "bytes": 139288
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "status": 200,
-    "bytes": 172718
+    "bytes": 175799
   },
   {
     "copa": "Women's FA Cup",
     "url": "https://www.thefa.com/competitions/the-womens-fa-cup/fixtures",
     "jogos_parseados": 16,
     "amostra": [
-      "2027-01-17 13:00 London City Lionesses LFC v Manchester City Women @ ",
-      "2027-01-17 13:00 Bristol City Women v Liverpool Women @ ",
-      "2027-01-17 13:00 Manchester United Women v Dulwich Hamlet Women @ "
+      "2027-01-15 19:30 Southampton Women v Arsenal Women @ ",
+      "2027-01-16 12:30 Brighton & Hove Albion Women v Everton Women @ ",
+      "2027-01-16 17:45 Tottenham Hotspur Women v Newcastle United Women @ "
     ]
   },
   {
