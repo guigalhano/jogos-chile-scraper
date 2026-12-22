@@ -1244,6 +1244,7 @@ const FONTES_REGIONAIS_SEM_SIGLA_NO_TEXTO = new Set(["federacaopr.com.br"]);
 
 function deriveEscopo(j) {
   if (j.escopo) return j.escopo;
+  if (j.fonte === "FPF via ge") return "Regional";
   const comp = String(j.competicao || "");
   if (/^conmebol\b/i.test(comp)) return "Internacional";
   if (REGEX_FEDERACAO_REGIONAL.test(comp)) return "Regional";
@@ -1479,7 +1480,7 @@ function enrichGames(rawGames) {
     const paisSede = derivePais(j);
     if (j.estadual2027) return {...j, paisSede, _idx:index, escopo:"Regional",
       categoria:"Masculino", pontoMunicipal:true, temMapa:Boolean(j.lat && j.lng)};
-    if (j.fonte === "PDF 2027 SP" && j.competicao.startsWith("Brasil - Campeonato Paulista")) {
+    if (["PDF 2027 SP", "FPF via ge"].includes(j.fonte) && j.competicao.startsWith("Brasil - Campeonato Paulista")) {
       const ponto = window.CIDADES_SP?.[normalize(j.cidade).replace(/'/g, ' ')];
       if (ponto) return {...j, ...ponto, paisSede, _idx:index, escopo:"Regional",
         categoria:"Masculino", regiao:"São Paulo", pontoMunicipal:true, referencia:true, temMapa:true};
@@ -2016,7 +2017,23 @@ function setPeriod(days) {
   renderAll();
 }
 
+function abrirAgenda2027(agenda) {
+  if (!["argentina", "paulistao"].includes(agenda)) return;
+  const sp = agenda === "paulistao";
+  els.limparBtn.click();
+  activePeriodDays = "2027";
+  escoposAtivos = new Set([sp ? "Regional" : "Nacional"]);
+  setupFilters();
+  els.filtroPais.value = sp ? "Brasil" : "Argentina";
+  els.busca.value = sp ? "Campeonato Paulista 2027" : "Liga Profesional";
+  setupFilters();
+  renderAll();
+}
+
 function setupEvents() {
+  document.querySelectorAll("[data-agenda]").forEach(btn => {
+    btn.addEventListener("click", () => abrirAgenda2027(btn.dataset.agenda));
+  });
   [
     els.filtroCompeticao,
     els.filtroTime,
@@ -2273,6 +2290,9 @@ async function loadData(atualizar = false) {
     els.ultimaAtualizacao.textContent = formatUpdated(latest);
 
     applyLanguage(currentLang);
+    if (!ultimaAgenda && window.location) {
+      abrirAgenda2027(new URLSearchParams(window.location.search).get("agenda"));
+    }
     ultimaAgenda = assinatura;
   } catch (err) {
     if (atualizar && ultimaAgenda) return console.warn("Falha ao atualizar agenda", err);
