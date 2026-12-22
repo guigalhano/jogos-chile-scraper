@@ -386,6 +386,7 @@ function incluirBrasileirao2027(agenda, tabela) {
 }
 
 function tituloData(chave) {
+  if (!chave || chave === "sem-data") return t("date_confirm");
   if (!chave.includes("|")) return formatDate(chave);
   const [inicio, fim] = chave.split("|");
   const periodo = inicio === fim ? formatDate(inicio) : formatShortDate(inicio) + " – " + formatDate(fim);
@@ -1475,6 +1476,8 @@ function enrichGames(rawGames) {
   const mapaNomesTimes = construirMapaCanonicoDeTimes(rawGames.filter(j => !j.agendaAmericas));
   return rawGames.map((j, index) => {
     const paisSede = derivePais(j);
+    if (j.estadual2027) return {...j, paisSede, _idx:index, escopo:"Regional",
+      categoria:"Masculino", pontoMunicipal:true, temMapa:Boolean(j.lat && j.lng)};
     if (j.fonte === "PDF 2027 SP" && j.competicao.startsWith("Brasil - Campeonato Paulista")) {
       const ponto = window.CIDADES_SP?.[normalize(j.cidade).replace(/'/g, ' ')];
       if (ponto) return {...j, ...ponto, paisSede, _idx:index, escopo:"Regional",
@@ -1782,7 +1785,7 @@ function getFilteredGames() {
     const matchCidade = showAllTeamMode ? true : (!cidade || normalize(j.cidade) === normalize(cidade) ||
       (cidadeCoords && j.lat && j.lng && distanciaKm(cidadeCoords.lat, cidadeCoords.lng, j.lat, j.lng) <= raioKm));
     const matchData = showAllTeamMode ? true : (!data || j.data === data || j.datasPossiveis?.includes(data));
-    const matchPeriod = showAllTeamMode ? true : (!activePeriodDays || (j.datasPossiveis || [j.data]).some(d => d >= start && d <= end));
+    const matchPeriod = (j.temporada === 2027 && activePeriodDays === "2027") || showAllTeamMode ? true : (!activePeriodDays || (j.datasPossiveis || [j.data]).some(d => d >= start && d <= end));
 
     // Por padrão, a página mostra somente jogos de hoje em diante.
     // Jogos passados continuam no JSON/histórico, mas não aparecem na tela inicial.
@@ -2181,6 +2184,26 @@ function setupEvents() {
   });
 }
 
+// Complemento das tabelas estaduais. Mantém a agenda principal em caso de falha de rede.
+function incluirEstaduais2027(agenda, estaduais) {
+  const clube = nome => normalize(nome).replace(/[^a-z0-9]/g, "");
+  const chave = j => [normalize(j.competicao),clube(j.mandante),clube(j.visitante)].join("|");
+  const atuais = agenda.filter(j => {
+    // A tabela detalhada substitui as transcrições parciais das tabelas básicas.
+    if (j.data?.startsWith("2027") && /^PDF 2027 (GO|MT|RN|BA)$/.test(j.fonte) &&
+        /^Brasil - Campeonato (Goiano|Mato-grossense|Potiguar|Baiano)$/.test(j.competicao)) return false;
+    // Registro do carrossel 2026 atribuído ao Baianão de 2027.
+    return j.id !== "4ec60d827d910a96";
+  });
+  const existentes = new Set(atuais.filter(j => j.data?.startsWith("2027") || j.estadual2027).map(chave));
+  for (const j of estaduais) {
+    if (existentes.has(chave(j))) continue;
+    atuais.push({...j, fonte:"Estaduais 2027", estadual2027:true});
+    existentes.add(chave(j));
+  }
+  return atuais;
+}
+
 let ultimaAgenda;
 async function loadData(atualizar = false) {
   try {
@@ -2189,9 +2212,20 @@ async function loadData(atualizar = false) {
 
     const data = await res.json();
     if (!Array.isArray(data)) throw new Error("Agenda inválida");
-    const assinatura = JSON.stringify(data);
+    let estaduais = [];
+    try {
+      const resBR = await fetch("data/estaduais_2027.json?v=" + Date.now());
+      if (!resBR.ok) throw new Error("HTTP " + resBR.status);
+      const jogos = await resBR.json();
+      if (!Array.isArray(jogos) || !jogos.length) throw new Error("Tabela estadual vazia");
+      estaduais = jogos;
+    } catch (erro) {
+      console.warn("Tabelas estaduais indisponíveis", erro);
+      if (atualizar && ultimaAgenda) return;
+    }
+    const assinatura = JSON.stringify([data, estaduais]);
     if (atualizar && (assinatura === ultimaAgenda || !data.length)) return;
-    jogosOriginais = data;
+    jogosOriginais = estaduais.length ? incluirEstaduais2027(data, estaduais) : data;
     // Calendário fixo da liga, preservado quando os coletores regravam a agenda.
     try {
       const response = await fetch("data/mexico_clausura_2027.json");
