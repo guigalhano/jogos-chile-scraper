@@ -820,6 +820,7 @@ const ESTADIO_MANDANTE_PADRAO_ARGENTINA = {
   "racing cba": "presidente peron",
   "agropecuario arg": "ofelia rosenzuaig",
   "at de rafaela": "alfredo terrera",
+  "godoy cruz": "malvinas argentinas",
   "godoy cruz mza": "malvinas argentinas",
   "san telmo": "osvaldo baletto",
   "t suarez": "20 de octubre",
@@ -2250,9 +2251,15 @@ async function loadData(atualizar = false) {
       const equipe = nome => normalize(nome).replace(/\s*\([a-z]{2}\)$/, "");
       const chave = j => [j.data, j.pais, equipe(j.mandante), equipe(j.visitante)].join("|");
       const existentes = new Set(jogosOriginais.map(chave));
+      // A data-base da ESPN pode divergir do dia detalhado pela FPF.
+      const paulista = new Set(jogosOriginais.filter(j => j.fonte === "FPF via ge" &&
+        j.competicao === "Brasil - Campeonato Paulista 2027")
+        .map(j => [equipe(j.mandante), equipe(j.visitante)].join("|")));
       const ids = new Set(jogosOriginais.map(j => j.id));
       for (const row of rows) {
         const jogo = Object.fromEntries(fields.map((field, i) => [field, row[i]]));
+        if (jogo.competicao === "Campeonato Paulista 2027" && jogo.data <= "2027-02-14" &&
+            paulista.has([equipe(jogo.mandante), equipe(jogo.visitante)].join("|"))) continue;
         if (ids.has(jogo.id) || existentes.has(chave(jogo))) continue;
         jogosOriginais.push({...jogo, agendaAmericas: true});
         ids.add(jogo.id);

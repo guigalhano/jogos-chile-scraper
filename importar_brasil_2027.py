@@ -1,5 +1,6 @@
 """Importa a transcrição revisada dos PDFs. Execute na raiz do projeto."""
 import csv
+from tabelas_2027 import AFA, SP
 import hashlib
 import json
 import re
@@ -37,12 +38,29 @@ def fixtures():
             for field in ('hora', 'mandante', 'visitante', 'estadio', 'cidade', 'url'):
                 row[field] = game[field]
             if game['uf'] == 'SP' and game['campeonato'].startswith('Paulista'):
-                row['extra'] += '; Data-base da FPF; cidade de referência do mandante'
+                if game['campeonato'] == SP:
+                    row['fonte'] = 'FPF via ge'
+                    row['extra'] += '; Horário de Brasília' if row['hora'] else '; Horário a definir'
+                else:
+                    row['extra'] += '; Data-base da FPF; cidade de referência do mandante'
             raw = '|'.join(row[k] for k in ('fonte', 'competicao', 'data', 'hora',
                                               'mandante', 'visitante'))
             row['id'] = hashlib.sha1(raw.encode()).hexdigest()[:16]
             row['atualizado_em'] = datetime.now().isoformat(timespec='seconds')
             yield row
+
+
+    with open('argentina_2027.csv', encoding='utf8') as source:
+        for g in csv.DictReader(source):
+            if date.fromisoformat(g['data']) < date.today():
+                continue
+            yield dict(id=f"afa-2027-{g['torneio']}-{g['rodada']}-{normalize(g['mandante'])}",
+                       fonte='AFA', pais='Argentina', data=g['data'], hora='',
+                       competicao='Argentina - Liga Profesional - ' + g['torneio'] + ' 2027',
+                       rodada='Fecha ' + g['rodada'], mandante=g['mandante'],
+                       visitante=g['visitante'], estadio='', cidade='', url=AFA,
+                       extra='pais=Argentina; Data-base da AFA; dia e horário a confirmar',
+                       atualizado_em=datetime.now().isoformat(timespec='seconds'))
 
 
 def main():
@@ -59,8 +77,18 @@ def main():
         # A retificação de horário da Copinha muda também o ID calculado.
         retificacoes = {key(g): g for g in games if g['fonte'] == 'PDF 2027 SP'
                         and g['url'].endswith('/Competicoes/Tabela.aspx')}
+        # Data e horário não fazem parte da identidade do confronto.
+        def confronto(g):
+            return tuple(g.get(k) for k in ('competicao','rodada','mandante','visitante'))
+        oficiais = {confronto(g):g for g in games if g['fonte'] in ('FPF via ge','AFA')}
         corrigidos = 0
         for r in rows:
+            tabela = oficiais.get(confronto(r))
+            if tabela and r.get('fonte') in ('PDF 2027 SP', tabela['fonte']):
+                if not r.get('hora') or tabela['hora']:
+                    if r.get('id') != tabela['id'] or r['data'] != tabela['data']:
+                        r.update(tabela)
+                        corrigidos += 1
             novo = retificacoes.get(key(r))
             if novo and r.get('fonte') == novo['fonte'] and r['competicao'] == novo['competicao'] and r['hora'] != novo['hora']:
                 r.update(novo)
