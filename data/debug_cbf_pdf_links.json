@@ -16,8 +16,15 @@
   {
     "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=IMT",
     "title": "IMT",
-    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href;playwright_page_content:a.href",
+    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href",
     "id": "5176f2b51bc579c1",
+    "tipo": "imt"
+  },
+  {
+    "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2027?documento=IMT",
+    "title": "IMT",
+    "origem": "playwright_page_content:a.href",
+    "id": "e42824a0260add9a",
     "tipo": "imt"
   },
   {
@@ -107,8 +114,15 @@
   {
     "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=Documentos Gerais",
     "title": "Manual de competições",
-    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href;playwright_page_content:a.href",
+    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href",
     "id": "497bd338a4f4ae0b",
+    "tipo": "manual"
+  },
+  {
+    "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2027?documento=Documentos Gerais",
+    "title": "Manual de competições",
+    "origem": "playwright_page_content:a.href",
+    "id": "21a1a4b900b1915a",
     "tipo": "manual"
   },
   {
@@ -179,6 +193,13 @@
     "title": "",
     "origem": "playwright_response_body:regex_pdf",
     "id": "ac3d6a094c68ff1d",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/PGA_Brasileiro_Serie_A_2027_8f1b7c6ded.pdf",
+    "title": "",
+    "origem": "playwright_response_body:regex_pdf",
+    "id": "0712e29231e8ce61",
     "tipo": "pga"
   },
   {
@@ -266,87 +287,87 @@
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20444_20809%22&FORM=000017",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20445_20810%22&FORM=000017",
     "title": "Ano passado",
     "origem": "bing:a.href",
-    "id": "dba091fefbabb865",
+    "id": "b24c5cecd2810b23",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=05C2561AFA4D6DBB182A4E2DFB606C92",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=01C7F43035EB647918C1EC08340D6539",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "8ad147fa6aa8ad09",
+    "id": "65449b8694eac28f",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=12269AC9A66966B33BAE82FEA76C6779",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=193024844EB961BF3E193CBC4FF460B8",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "ff9c148b17ef289a",
+    "id": "3e6524c2f8ce4008",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1B39C9F1A4256C522656D1C6A5D66DD7",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=267CA399139266FB2B30BBA112B86742",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "2cde8e78769590dd",
+    "id": "1ac263b32e5023ad",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1CBB4F59B92F6B9A38BD576EB8A46AE8",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=270365093A5561B10C067D313BCB60E8",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "2b550a7400a3d9ee",
+    "id": "f7d7466cf12181c8",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1D4096B628FF6F472A3E8E8129386E14",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=2DA7F0D727D361172D32E8EF260760DF",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "9bd69dd1a5650d30",
+    "id": "f065178e5bc820f1",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1E67DEB38E8269B134D5C6848FA96829",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=2FE4ADC2A4CB60CE082CB5FAA54F612A",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "181e330c105640a0",
+    "id": "3caa5a59153aa184",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1F0719611CCB693937AB01561D386878",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=32296C82B9D06E81206074BAB8926F31",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "d5e139dd1ce49116",
+    "id": "90f6dc02524ee0ed",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1FD410BEEA6862FB1B1D0889EBE063ED",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=32D359AC9F366F9E125B41949E916E13",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "ad87ebcd13655b43",
+    "id": "cdf7f661c190c6aa",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=31DCD143A05C6AD40D99C974A1936B28",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=34235384316D6CF33C264BBC30CF6DDF",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "781e0a480312965d",
+    "id": "a34258fb92390230",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=351F564732C76E1C178B4E7033FC6FAA",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3587F3D9D45562180D3BEBE1D52B63F7",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "30651715b350b50c",
+    "id": "50a051d035c037e1",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=37F7D2FFEB176B95111FCAC8EA1A6AF8",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3D579230B05660EB3E508A08B1AA6114",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "0ba90d1fd63162c7",
+    "id": "7dfdc0a1dc90f7cc",
     "tipo": "pga"
   },
   {
@@ -366,8 +387,15 @@
   {
     "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_A_2026_c984f8cf05.pdf",
     "title": "",
-    "origem": "playwright_response_body:regex_pdf;playwright_page_content:a.href;playwright_page_content:regex_pdf",
+    "origem": "playwright_response_body:regex_pdf",
     "id": "db411aa274f75c77",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_A_2027_4dbf0d514e.pdf",
+    "title": "",
+    "origem": "playwright_response_body:regex_pdf;playwright_page_content:a.href;playwright_page_content:regex_pdf",
+    "id": "9821f12c1c0932ed",
     "tipo": "regulamento"
   },
   {
@@ -420,162 +448,162 @@
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=06b2452cdd9a24c99a8ba4403f54265d6f997badf27a9422646f95e5745940b1JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3affaa94-a60e-6e68-120c-b2a3a7006f13&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
-    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
-    "origem": "bing:a.href",
-    "id": "22b649e3d781aa67",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=130c0e57f09f1d2ac782e09205757dee4d2a55d4596546cf2b976ee84bb0b4b9JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=2204f8a5-241b-6c55-07d1-e09225006d7c&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
-    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
-    "origem": "bing:a.href",
-    "id": "8027a2d42784c837",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=163bbde549eca86a1b0f5866f6eefd1a341b1811865ef6b8154d0cc86637fc6eJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=2204f8a5-241b-6c55-07d1-e09225006d7c&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=095d44b66bdab2fc87659a4533ab2ed1468d1af4b3e3e734344ca724ea21fd0cJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=19b4d49c-a263-670b-0085-cca4a3bb6623&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "57c022b2c0cc650e",
+    "id": "74759b567c4901ff",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=1f8f749dd0284bbe867abd73e0aa69b426ec9d9f94c2bdb0ccd948c79580df88JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=1ce401f3-e1a2-69a7-1b3b-19c4e059681e&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "c082a1bebf43f752",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=2ac76e21f57d20c0d312c01b996b32bae32d638e9af84c3b85d5adfa2085d0fcJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3cd081e5-a0d9-6dce-0b6a-99d2a1146cfb&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=18886d3a9b73b852ec31327178df3df71fef547b9c05ddfeb20a645dd138170fJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=2dd1b3b6-c68a-6059-3739-ab8ec75161c6&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "ed7c8da99bc6bc4e",
+    "id": "6f4f6a8310623140",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=2c0084aabd605ace6ba1cef1b47cc2c8d338a07873887e1fde34cd8a8e53e448JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=0fbd6e82-d710-6aeb-0fbb-76b5d6626b2a&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=4394c7e5097cba8230dd9303e3accd8b51773696c3d03a75760124dad64e1e51JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=385af7c5-8466-6c81-1e0e-effd85e36df7&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "489f05fe5ced0036",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=50dd48dbc6840c02522a5c1f708708584ab84ea7fc0846b2110018ea55ed82b2JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0ff3e7e2-366b-66a9-14ee-ffda37b36774&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "8e76232849765e97",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5c0dd5865af67d1c14f9e9e34ab7d5bb8630f7faddffad29e25df6b207c1b62fJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0dc96897-adae-6313-3064-70afac83621c&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "679fc36c3c117088",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=628b1365626e89174d64aba7389358a4aa7f29fe8df359ad2e4269a09e9581aaJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0ff3e7e2-366b-66a9-14ee-ffda37b36774&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "fe87cef3517441bc",
+    "id": "eb3c87d7a0501b7b",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=3d378aebbf363a3cf86108eef77249995dd6ebb4fa2e29375969c2c703271727JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=191a5273-f226-601c-2fef-4a44f38161b3&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=6975f0fd45cb46d583746600a82567141c71d95fa20fdc50b802f275f8678d53JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=2f45f2c8-1bb4-6803-024a-eaf01a5969e0&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "c563bfcc0fbd2418",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6e883395ac6878ac475118a96046a2d8f9d66ebe75ba852d74a90f063091d828JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=103fe44c-a0c0-6c1b-10df-fc74a1b06d13&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "8db6cf44cd63bc01",
+    "id": "152e5d08fc9c72b2",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=4455196178d59548906a8c95e59930985d104fedc6277d044ebd869bfff59d23JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=1a14aabd-926d-66d9-3245-b28a93336722&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "fca9a63c56ac4889",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=45248b5a1ebdfcb3adba19acbcfe2bf2ce4ab850d8b71ac462253261c24fb43fJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3cd081e5-a0d9-6dce-0b6a-99d2a1146cfb&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "b855036b8f89bdb2",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=46cde87efe55127c5eb15559ab8b8d4a71a0e7b35aa366ba7a92393e99856443JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=1ce401f3-e1a2-69a7-1b3b-19c4e059681e&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=7c274f117778c4b232964107b4160fdde43d499bf04499868be92e5054635295JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=2f45f2c8-1bb4-6803-024a-eaf01a5969e0&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "1ca82dbeb48b8ce9",
+    "id": "ebce2b24e646bc1a",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=59ed2a1979ad704bd55dac85d259d8f9fe917ce3eaa57954a6e9686e5619170bJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=0fba81be-8bf9-6692-1544-99898a55670b&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=839e709291504f3020949aa6199df4472d19620a03040fb124aac9c417cc131fJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=002a1ba1-d003-665f-1fdb-0399d14b6777&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "415202190548e395",
+    "id": "acc1121e44151b2c",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=787e3cf6aad6e8479f55f300b32da4ede79e05b009d1ffc0477eedec13c9de81JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=1b789b0e-4492-67e8-1915-8339458366da&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=8cd96389af3fd467e2f0a90d57f31039e55e7ce8e0bb3224f290737383fc593fJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0f3ac7a3-3ed6-6335-3f0b-df9b3fa962a4&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "e4252345f057da5f",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=9418e3d34be091fc3ea5df25661517e4bd38d9a04048219144e1d1d2472fb6d4JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=292cf9dd-0486-6784-22f8-e1e505c76696&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "2e6491f58ef60011",
+    "id": "9b3242b8aefd6a7f",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=78caa80b7b27d702c898e606d552c1f4029ad94a6f1957114ab9770200160adbJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=21018bb3-d123-69cc-13cc-9384d08168b7&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "ec141c0b827301b0",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=90a1f2b8152be569105f17acdb110e9caca27f0b259f446663ae69413e8ceedfJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=0fba81be-8bf9-6692-1544-99898a55670b&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=958d9ab66e012f01c90402612653625992710d85225d3d633e68090645579a99JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=11bdeda5-65e4-6270-044b-f59d64a46368&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "5c75810a2971af42",
+    "id": "6647c0799cc62c24",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=9d6c61a46ed5a6eec1561fc15be5460233a7719fd783b289d392a7cc64858f5aJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=3affaa94-a60e-6e68-120c-b2a3a7006f13&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=9bd24882a13ebcec0e3b42c9d8833c933eb91c605c5e9b660b6143b20efd3c2aJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=11bdeda5-65e4-6270-044b-f59d64a46368&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "6e38608c345ecf6d",
+    "id": "995327e6b764d545",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=a19f341b7771412b4477a00a2aa06cdf242178c5cf7e1cfbeed7318dee46dfb3JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=21018bb3-d123-69cc-13cc-9384d08168b7&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=9dcb0074cb76f627e827fe0fd04a9e5c5c2ed2a1f1ed050a64c66e0222a7e7a5JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=385af7c5-8466-6c81-1e0e-effd85e36df7&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "d14b0d1786fbdda2",
+    "id": "b09fba186054c6d4",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=a9ea08b12a2f58d1c6d94a58d37b988fdb07801b40725d0f7c60bce1668e0c43JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=1b789b0e-4492-67e8-1915-8339458366da&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "67746357d2d4a49d",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=aaffba4404b5d14fea5c79973ed8dd361ffcd760a0c499b0d49993c6cb192f5aJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=18896620-a53e-6533-2463-7e17a4296403&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "cf35ccfad284880f",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=bbfffe1c685ec66e625129e6ee06f26f79c8de757d9c6bc3d65c6359e7da8918JmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=0fbd6e82-d710-6aeb-0fbb-76b5d6626b2a&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "7d72650e088d603b",
-    "tipo": "regulamento"
-  },
-  {
-    "url": "https://www.bing.com/ck/a?!&&p=e2206cfb93ab0edeee90695d6b798edb9ae42136c7c3cfac3047c68bfb951b2bJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=18896620-a53e-6533-2463-7e17a4296403&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=a4c268aff5bb842b965f6fce487323961310a167c56fb842b52da4c0515526f6JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=002a1ba1-d003-665f-1fdb-0399d14b6777&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "16cf856981a639ba",
+    "id": "d7d2c4d150e5fad8",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=f8e998371b1466ba940ef6b4a8fad4099b09b826733f2e2c01f1caa5b084884cJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=191a5273-f226-601c-2fef-4a44f38161b3&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=c88406d7503d60904afbeb02b6b09e584986002481518d142beb8e9903018606JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=292cf9dd-0486-6784-22f8-e1e505c76696&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "5e16a42a124ba88d",
+    "id": "8c7188e085dde9fc",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=fe66593916e2647e1197dfe7c75796bbdee2a09a8c4ce3d0a2eee5e01c91711eJmltdHM9MTc5Nzg5NzYwMA&ptn=3&ver=2&hsh=4&fclid=1a14aabd-926d-66d9-3245-b28a93336722&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=d16db591074d4ffea689dd05b733497b8cffdfff537db57ee1bc370f2b9873cfJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0f3ac7a3-3ed6-6335-3f0b-df9b3fa962a4&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
     "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "5a3b4ae0115155f9",
+    "id": "6edd988c06704ece",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d25f8d6b112df0b2a275bc663d681fe66219becd14c5e58b4a6099965f654917JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=0dc96897-adae-6313-3064-70afac83621c&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "4d767c93a8c9dd93",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d3bcb60b1cd80e3cc7da786bc2051b3082da32ecc4cbaa932d07545fdd37a691JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=2dd1b3b6-c68a-6059-3739-ab8ec75161c6&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "efb83eba58d958f2",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=fbcf6992291c8cd943095b38e90b976d84baf86448a1b0f2d2ac99dd76cb79e4JmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=103fe44c-a0c0-6c1b-10df-fc74a1b06d13&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "580adb23a29f664e",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=ffbd88cf7255b5dc9dc6d50bc2abb03f2357eccd38cd2b29cd3628d0240566dbJmltdHM9MTc5Nzk4NDAwMA&ptn=3&ver=2&hsh=4&fclid=19b4d49c-a263-670b-0085-cca4a3bb6623&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "44e3153747504931",
     "tipo": "regulamento"
   },
   {
     "url": "https://www.bing.com/copilotsearch?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FORM=CSSCOP",
-    "title": "Modo De IA",
+    "title": "Modo De IA | Pesquisar",
     "origem": "bing:a.href",
     "id": "58a214fe09fce2aa",
     "tipo": "regulamento"
@@ -595,234 +623,234 @@
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=0291DACFEAF84CBF9480A700265B4D89&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=05AD2BDD75854AC2982DB7D832425A14&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "4db70868b25cab0c",
+    "id": "30950fabe4ff2d5a",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=0291DACFEAF84CBF9480A700265B4D89&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=05AD2BDD75854AC2982DB7D832425A14&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "24bcf67f96833e89",
+    "id": "68ad1ef0675a0048",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=0291DACFEAF84CBF9480A700265B4D89&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=05AD2BDD75854AC2982DB7D832425A14&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "60fe212e4fced10b",
+    "id": "e3fb5ec481b37e77",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=71E9FB3A67CB4242BC7824AE34C0258D&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=18CC00DADFE847D48164EB9B45E9668E&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "1fd60174885e08bd",
+    "id": "9b16b3615656a1b3",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=71E9FB3A67CB4242BC7824AE34C0258D&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=18CC00DADFE847D48164EB9B45E9668E&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "437335161800dce0",
+    "id": "54a44396d2edc5cf",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=71E9FB3A67CB4242BC7824AE34C0258D&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=18CC00DADFE847D48164EB9B45E9668E&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "b3fa31aba3868da5",
+    "id": "c3df849246c4d591",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=85A7118BFA804F5E884395DD1B537645&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=22059DCE37B945D78F241C938B56C821&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "ab3b6cdcf79b4a84",
+    "id": "c69bee0288bb42fb",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=85A7118BFA804F5E884395DD1B537645&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=22059DCE37B945D78F241C938B56C821&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "fbd9a7cd1ba41dcf",
+    "id": "447137b46b14eeac",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=85A7118BFA804F5E884395DD1B537645&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=22059DCE37B945D78F241C938B56C821&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "2e5e69eefedb614a",
+    "id": "c6338322d9db828d",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=92544D5A59E047DC8617504D71FA537C&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=92FA8603E40C4110BEA82233218DA379&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "815ad75e864b4f9a",
+    "id": "075a39b23f2945c6",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=92544D5A59E047DC8617504D71FA537C&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=92FA8603E40C4110BEA82233218DA379&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "7762e66d64bd3bc2",
+    "id": "ef1a6f5873b1c3e0",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=92544D5A59E047DC8617504D71FA537C&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=92FA8603E40C4110BEA82233218DA379&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "8e77d881849f41d6",
+    "id": "5576ed03265dd1ee",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A3082343F18248A7894E10A674C66360&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=9481B6310604412F93DAD668492A0B89&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "ee99224bb4f55b4b",
+    "id": "d6766a6f8cafcf34",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A3082343F18248A7894E10A674C66360&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=9481B6310604412F93DAD668492A0B89&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "780ed3b352236738",
+    "id": "b8a6d424110147d8",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A3082343F18248A7894E10A674C66360&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=9481B6310604412F93DAD668492A0B89&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "220da84b3d2c30d7",
+    "id": "d7df6a342a2ff31e",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=BA6D5F4B2DDC4B9BADCC4348BFEE5ABC&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A1996D06B4B549D59FD1F652905890DB&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "cbfad4784b4177bc",
+    "id": "0ec5a4782140463b",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=BA6D5F4B2DDC4B9BADCC4348BFEE5ABC&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A1996D06B4B549D59FD1F652905890DB&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "b85cb87f48379474",
+    "id": "a79929335be6b7ce",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=BA6D5F4B2DDC4B9BADCC4348BFEE5ABC&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A1996D06B4B549D59FD1F652905890DB&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "d24d30b78dcb0a7e",
+    "id": "48c30616dbc536bc",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=CD415143E9284FA1AA2480F7DD45F4AC&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B464285C5DF34B379BFB33BE055FD126&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "5061487380dc1b67",
+    "id": "9d640b17e411504c",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=CD415143E9284FA1AA2480F7DD45F4AC&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B464285C5DF34B379BFB33BE055FD126&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "000a081a25a470ce",
+    "id": "2114e1991f07e826",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=CD415143E9284FA1AA2480F7DD45F4AC&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B464285C5DF34B379BFB33BE055FD126&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "60ea1efdd818eca5",
+    "id": "4abbdaa0a5cd93eb",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=D863256F9BCC4F6E9B30F88EC2443F0A&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=BB14F9A564EC4C73814DCAA625F881F8&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "51704dfbf6bfb58c",
+    "id": "b9f8a1c90ea2d60c",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=D863256F9BCC4F6E9B30F88EC2443F0A&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=BB14F9A564EC4C73814DCAA625F881F8&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "e9c05541a26d3354",
+    "id": "5af57b315a5dd5fe",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=D863256F9BCC4F6E9B30F88EC2443F0A&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=BB14F9A564EC4C73814DCAA625F881F8&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "a4092780921f64f3",
+    "id": "305208ca1d8cf8a4",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=DB0FC358DA884CE98ABA4EE102BB13F7&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=CAAFB5D8F5084449941F8BE78DBDEA6A&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "e79156edc366db98",
+    "id": "397085a0036ec2c6",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=DB0FC358DA884CE98ABA4EE102BB13F7&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=CAAFB5D8F5084449941F8BE78DBDEA6A&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "96b978433ccb8e3d",
+    "id": "d8faf89e46923332",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=DB0FC358DA884CE98ABA4EE102BB13F7&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=CAAFB5D8F5084449941F8BE78DBDEA6A&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "c51d5b355287e412",
+    "id": "d776aa4e7f21f745",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=EC87343F96944E458E485DAD13AEB6F0&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=DF0F64D52E3945E2ABC4352A89EF1DD6&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "a157f8e95a388736",
+    "id": "a1f55690fc99d98b",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=EC87343F96944E458E485DAD13AEB6F0&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=DF0F64D52E3945E2ABC4352A89EF1DD6&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "137d8054ab6dd071",
+    "id": "b207d9a1033f984d",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=EC87343F96944E458E485DAD13AEB6F0&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=DF0F64D52E3945E2ABC4352A89EF1DD6&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "a01f341cec6613a8",
+    "id": "cf8bb0c63e869592",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=FD5447128E4442E7A7C2E2B5082D2FD9&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E476EC7E12C345419746D2854C0E00BF&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "f9e8d28354db92c6",
+    "id": "7da7b8cadd15fe9d",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=FD5447128E4442E7A7C2E2B5082D2FD9&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E476EC7E12C345419746D2854C0E00BF&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "7d5df382981d7c2a",
+    "id": "dca841ef5f9a0bd7",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=FD5447128E4442E7A7C2E2B5082D2FD9&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E476EC7E12C345419746D2854C0E00BF&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "a72b551c5c77334d",
+    "id": "6ea75bb8b482318f",
     "tipo": "regulamento"
   },
   {
@@ -847,87 +875,87 @@
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20444_20809%22&FORM=000017",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20445_20810%22&FORM=000017",
     "title": "Ano passado",
     "origem": "bing:a.href",
-    "id": "8dcba7d7135adb9d",
+    "id": "41fe56cd1c292b6b",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=04572E1F94536D2D2E31362895446C0C",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=01A1AB8C897F618424B6B3B488376018",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "92e0c944374b600c",
+    "id": "3efecc200349c107",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=06B09877269268D4237C8040278369D8",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=08D8E1767344649014ADF94E72A96522",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "3d405a9147ae48a2",
+    "id": "7ed5308106d30113",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=097860333ADA6DDD229878043B846CF1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=0B99B85D32F665403F3CA06533B664B1",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "af379533f129fb07",
+    "id": "bfd706c9e3e44417",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=10243683D5F2622C0E512EB4D409630D",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=16F3972537C36BC73D048F1D36826A61",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "1f6dcbed44b3e772",
+    "id": "881f2c891a535272",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=1343C5E76BCA6AD3048CDDD06A666B84",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=265FCDFDA0A361AB06DCD5C5A12660B3",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "1e94da4af55325de",
+    "id": "48db138114e1ccbf",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=1C30A8CE823D63450B24B0F983F06237",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=2ECA7B53B80566603856636BB97A67AC",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "52d24d1464be902b",
+    "id": "394e27b7b0ea7292",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=20E166A09A0A63B629837E979B786244",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=2F935EA8D6336DFA31954690D7436CE4",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "e8abe3dbe21e52db",
+    "id": "e0fe5a8d634499ae",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=2179F53B03426A410A1FED0C02E06B7F",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=331A5E4432876B033E4F467C335F6AA1",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "83b584dfc348cc31",
+    "id": "b95c09d9e02550fb",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=23898CFB40266E26020294CC413D6F63",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=33A94C5317166DA33227546B16CD6CD7",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "a1f17cd6f8314f0c",
+    "id": "1ea6f932a327c167",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=2585B6DBAA786C44231DAEECAB766D4E",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=3798505FCC81670B1BD74867CD5966E9",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "4315feee63d988a8",
+    "id": "368ba0c3a6367e12",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=33A208D6A555606E0DD010E1A4F2614D",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=3B74E97FCD276C471E3DF147CC0A6DEC",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "66dd7d46ebab2171",
+    "id": "a114126af87c92e2",
     "tipo": "regulamento"
   },
   {
@@ -954,8 +982,15 @@
   {
     "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=Regulamento",
     "title": "Documentos",
-    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href;playwright_page_content:a.href",
+    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href",
     "id": "c0187b7241953cbc",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2027?documento=Regulamento",
+    "title": "Documentos",
+    "origem": "playwright_page_content:a.href",
+    "id": "297ef6e3bd78fe97",
     "tipo": "regulamento"
   },
   {
@@ -1017,7 +1052,7 @@
   {
     "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_BSA_2026_02_12_88cdb9d8c3.pdf",
     "title": "",
-    "origem": "playwright_response_body:regex_pdf;playwright_page_content:a.href;playwright_page_content:regex_pdf",
+    "origem": "playwright_response_body:regex_pdf",
     "id": "92aea23ded5d25cd",
     "tipo": "tabela_detalhada"
   },
@@ -1099,87 +1134,87 @@
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&filters=ex1%3a%22ez5_20444_20809%22&FORM=000017",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&filters=ex1%3a%22ez5_20445_20810%22&FORM=000017",
     "title": "Ano passado",
     "origem": "bing:a.href",
-    "id": "c71d2954a52d6a9b",
+    "id": "0ba5cd04d4708398",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=062BF901B827631B2BFEE136B9D662D7",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=01310EA2E4686EBF04BF169AE5626FF5",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "94f4a212689f8f43",
+    "id": "50f1948893494264",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=09CED61B1F666BC8203FCE2C1E716ACA",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=04187C47A3EE65EE27E3647FA22E641D",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "910bad5ee114c1c9",
+    "id": "33495204af887347",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=0C1B4CC0D1136CAA36CA54F7D0C06DF6",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=0FF01ECFB9706A4429B006F7B8106B9F",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "fdae574c2449438e",
+    "id": "272ca54382cdc368",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=192E51A4264F6D790C24499327586C67",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=12C5498485C66E1B2D1D51BC84356FCF",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "a2b5c40c602db553",
+    "id": "0cf767ccbcf54078",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=297791C31C4162BE328289F41DB2637B",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=17CFBBC7DE90674C10D6A3FFDFB26651",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "010e2cb17d294403",
+    "id": "6fae095c1a0bdd04",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=303CCCDB425C6B4F0139D4EC437D6A5C",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=1C53FF5A8E056657252CE7628F2D671D",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "0ce809e807b74a6c",
+    "id": "47c0fd05c7beeef4",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3109E8B573E3642F3F5AF08272E56557",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=26A8F0F110A26FFF35CBE8C911E56E21",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "0a94881a2d867b0c",
+    "id": "c0920477177d14fb",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3491241956156EDA0B743C2E575F6FAE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=2AED41A7915A6CB32A34599F90A46D81",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "683027e26fcc7605",
+    "id": "f5beb3f291da9376",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=356ACDBB1477623D0C05D58C15656361",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3926DAF543A46DF70049C2CD42F86C38",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "ecae059cda44f4b4",
+    "id": "245f8c7786c5228e",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3E3DC049B0AE65030B9FD87EB183649C",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3998EAF14FE5601B18DAF2C94E896167",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "8fc015982863e3c9",
+    "id": "0cc3f3293a4d78bc",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3E9807870855621C09331FB0096C63B7",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3DA90DE89B6564A22D9815D09A1A6551",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "c3e14c52028262a6",
+    "id": "cf5995cd2062f6c7",
     "tipo": "tabela_detalhada"
   },
   {
@@ -1206,8 +1241,15 @@
   {
     "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026?documento=Tabela Detalhada",
     "title": "Tabela Detalhada",
-    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href;playwright_page_content:a.href",
+    "origem": "requests_page:a.href;requests_asset:a.href;playwright_response_body:a.href",
     "id": "2d62104c3a43f083",
+    "tipo": "tabela_detalhada"
+  },
+  {
+    "url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2027?documento=Tabela Detalhada",
+    "title": "Tabela Detalhada",
+    "origem": "playwright_page_content:a.href",
+    "id": "1c5c5fd48eccc3ed",
     "tipo": "tabela_detalhada"
   },
   {
