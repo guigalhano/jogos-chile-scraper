@@ -30,6 +30,22 @@ def key(row):
     return (row['data'], normalize(row['mandante']), normalize(row['visitante']))
 
 
+def tirar_repetidos_cbf(rows):
+    """Remove a linha transcrita de PDF quando a CBF já publica o mesmo jogo.
+
+    A linha da CBF fica e herda o estádio do PDF se vier sem ele."""
+    cbf = {key(r): r for r in rows if r.get('fonte') == 'CBF'}
+    ficam = []
+    for r in rows:
+        oficial = cbf.get(key(r)) if r.get('fonte', '').startswith('PDF 2027') else None
+        if oficial is None:
+            ficam.append(r)
+        elif not oficial.get('estadio'):
+            oficial['estadio'] = r.get('estadio', '')
+            oficial['cidade'] = oficial.get('cidade') or r.get('cidade', '')
+    return ficam
+
+
 def rodada(texto):
     # "1" e "1 - Grupo 01" viram "Rodada ..."; fases de copa ("1ª Fase") ficam como estão.
     return 'Rodada ' + texto if re.match(r'\d+(\s|$)', texto) else texto
@@ -119,6 +135,9 @@ def main():
             if novo and r.get('fonte') == novo['fonte'] and r['competicao'] == novo['competicao'] and r['hora'] != novo['hora']:
                 r.update(novo)
                 corrigidos += 1
+        antes = len(rows)
+        rows = tirar_repetidos_cbf(rows)
+        repetidos = antes - len(rows)
         seen = {key(r) for r in rows}
         ids = {r.get('id') for r in rows}
         added = []
@@ -126,8 +145,8 @@ def main():
             if key(game) not in seen and game['id'] not in ids:
                 added.append(game)
                 seen.add(key(game))
-        print(path, 'novos', len(added), 'corrigidos', corrigidos)
-        if not added and not corrigidos:
+        print(path, 'novos', len(added), 'corrigidos', corrigidos, 'repetidos da CBF', repetidos)
+        if not added and not corrigidos and not repetidos:
             continue
         tmp = path.with_suffix('.' + ext + '.tmp')
         with tmp.open('w', encoding='utf-8-sig' if ext == 'csv' else 'utf8', newline='') as out:

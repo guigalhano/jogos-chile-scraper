@@ -308,13 +308,21 @@ def colapsar_duplicados_mesmo_confronto(rows: list[dict]) -> list[dict]:
     Agrupa por (competicao, data, hora, rodada) -- times diferentes jogando
     no mesmo horário da mesma rodada continuam distintos porque exigimos
     também sobreposição de palavras nos nomes de mandante E de visitante --
-    e mantém só a linha mais recente (atualizado_em) de cada grupo."""
+    e mantém só a linha mais recente (atualizado_em) de cada grupo.
+
+    Vale só para competições do Brasil: o arquivo tem jogos de outros países,
+    e em ligas como a Reserve de Comodoro Rivadavia todos os nomes têm
+    palavras em comum, o que apagava jogos diferentes."""
     grupos: dict[tuple, list[dict]] = {}
+    de_fora: list[dict] = []
     for r in rows:
+        if not str(r.get("competicao", "")).startswith("Brasil"):
+            de_fora.append(r)
+            continue
         chave = (r.get("competicao", ""), r.get("data", ""), r.get("hora", ""), r.get("rodada", ""))
         grupos.setdefault(chave, []).append(r)
 
-    resultado: list[dict] = []
+    resultado: list[dict] = de_fora
     for linhas in grupos.values():
         if len(linhas) == 1:
             resultado.append(linhas[0])
@@ -332,7 +340,12 @@ def colapsar_duplicados_mesmo_confronto(rows: list[dict]) -> list[dict]:
                     continue
                 tm_j = _tokens_time(linhas[j].get("mandante", ""))
                 tv_j = _tokens_time(linhas[j].get("visitante", ""))
-                if (tm_i & tm_j) and (tv_i & tv_j):
+                # Uma palavra em comum de cada lado não basta ("Rio Claro x
+                # São Bento" não é "Rio Preto x São Bernardo"): um dos clubes
+                # precisa ser claramente o mesmo.
+                mesmo_m = bool(tm_i and tm_j) and (tm_i <= tm_j or tm_j <= tm_i)
+                mesmo_v = bool(tv_i and tv_j) and (tv_i <= tv_j or tv_j <= tv_i)
+                if (tm_i & tm_j) and (tv_i & tv_j) and (mesmo_m or mesmo_v):
                     grupo_dup.append(linhas[j])
                     usados[j] = True
             melhor = max(grupo_dup, key=lambda r: r.get("atualizado_em", ""))
@@ -1217,6 +1230,7 @@ def main() -> None:
     # de time formatados de forma diferente por fontes diferentes (ex.:
     # PDFs alternativos/espelhos), que escapariam do row_id() normal.
     merged_current = colapsar_duplicados_mesmo_confronto(merged_current)
+    merged_current.sort(key=lambda r: (r.get("data", ""), r.get("hora", ""), r.get("competicao", ""), r.get("mandante", "")))
     merged_history = colapsar_duplicados_mesmo_confronto(merged_history)
 
     current_json.write_text(json.dumps(merged_current, ensure_ascii=False, indent=2), encoding="utf-8")

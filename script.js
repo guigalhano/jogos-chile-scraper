@@ -2220,6 +2220,20 @@ function incluirEstaduais2027(agenda, estaduais) {
   return atuais;
 }
 
+// A CBF publica os mesmos jogos das transcrições em PDF: fica a linha da CBF.
+function semRepetidosCBF(agenda) {
+  const clube = nome => normalize(nome).replace(/[^a-z0-9]/g, "");
+  const chave = j => [j.data, clube(j.mandante), clube(j.visitante)].join("|");
+  const cbf = new Map(agenda.filter(j => j.fonte === "CBF").map(j => [chave(j), j]));
+  const completar = new Map();
+  const ficam = agenda.filter(j => {
+    const oficial = String(j.fonte).startsWith("PDF 2027") && cbf.get(chave(j));
+    if (oficial && !oficial.estadio) completar.set(oficial, {estadio: j.estadio, cidade: oficial.cidade || j.cidade});
+    return !oficial;
+  });
+  return ficam.map(j => completar.has(j) ? {...j, ...completar.get(j)} : j);
+}
+
 // Quando o coletor da FERJ ou da FPF publica um jogo, sai a linha transcrita da tabela em PDF.
 function semRepetidosFederacao(agenda) {
   const siglas = new Set("a aa ac ad ae c ca cr e ec f fc ltda r rj s saf sc se ua de do da clube esporte futebol".split(" "));
@@ -2255,7 +2269,8 @@ async function loadData(atualizar = false) {
     }
     const assinatura = JSON.stringify([data, estaduais]);
     if (atualizar && (assinatura === ultimaAgenda || !data.length)) return;
-    jogosOriginais = semRepetidosFederacao(estaduais.length ? incluirEstaduais2027(data, estaduais) : data);
+    jogosOriginais = semRepetidosCBF(semRepetidosFederacao(
+      estaduais.length ? incluirEstaduais2027(data, estaduais) : data));
     // Calendário fixo da liga, preservado quando os coletores regravam a agenda.
     try {
       const response = await fetch("data/mexico_clausura_2027.json");
