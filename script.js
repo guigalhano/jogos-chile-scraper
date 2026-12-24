@@ -1246,6 +1246,7 @@ function deriveEscopo(j) {
   if (j.escopo) return j.escopo;
   if (j.fonte === "FPF via ge") return "Regional";
   const comp = String(j.competicao || "");
+  if (/^PDF 2027 /.test(j.fonte) && /^Brasil - Campeonato /.test(comp)) return "Regional";
   if (/^conmebol\b/i.test(comp)) return "Internacional";
   if (REGEX_FEDERACAO_REGIONAL.test(comp)) return "Regional";
   if (FONTES_REGIONAIS_SEM_SIGLA_NO_TEXTO.has(j.fonte)) return "Regional";
@@ -2202,7 +2203,7 @@ function setupEvents() {
 // Complemento das tabelas estaduais. Mantém a agenda principal em caso de falha de rede.
 function incluirEstaduais2027(agenda, estaduais) {
   const clube = nome => normalize(nome).replace(/[^a-z0-9]/g, "");
-  const chave = j => [normalize(j.competicao),clube(j.mandante),clube(j.visitante)].join("|");
+  const chave = j => [normalize(j.competicao).replace(/^brasil - /, ""),clube(j.mandante),clube(j.visitante)].join("|");
   const atuais = agenda.filter(j => {
     // A tabela detalhada substitui as transcrições parciais das tabelas básicas.
     if (j.data?.startsWith("2027") && /^PDF 2027 (GO|MT|RN|BA)$/.test(j.fonte) &&
@@ -2217,6 +2218,20 @@ function incluirEstaduais2027(agenda, estaduais) {
     existentes.add(chave(j));
   }
   return atuais;
+}
+
+// Quando o coletor da FERJ ou da FPF publica um jogo, sai a linha transcrita da tabela em PDF.
+function semRepetidosFederacao(agenda) {
+  const siglas = new Set("a aa ac ad ae c ca cr e ec f fc ltda r rj s saf sc se ua de do da clube esporte futebol".split(" "));
+  const palavras = nome => normalize(nome).split(/[^a-z0-9]+/).filter(p => p && !siglas.has(p));
+  const contem = (a, b) => a.length > 0 && a.every(p => b.includes(p));
+  const mesmoClube = (a, b) => contem(palavras(a), palavras(b)) || contem(palavras(b), palavras(a));
+  const oficiais = agenda.filter(j => ["FPF", "FFERJ"].includes(j.fonte) &&
+    !/sub[\s-]?\d|femin|amador/i.test(j.competicao));
+  return agenda.filter(j => !/^PDF 2027 (SP|RJ)$/.test(j.fonte) ||
+    !/^Brasil - Campeonato /.test(j.competicao) ||
+    !oficiais.some(o => Math.abs(Date.parse(o.data) - Date.parse(j.data)) <= 3 * 864e5 &&
+      mesmoClube(j.mandante, o.mandante) && mesmoClube(j.visitante, o.visitante)));
 }
 
 let ultimaAgenda;
@@ -2240,7 +2255,7 @@ async function loadData(atualizar = false) {
     }
     const assinatura = JSON.stringify([data, estaduais]);
     if (atualizar && (assinatura === ultimaAgenda || !data.length)) return;
-    jogosOriginais = estaduais.length ? incluirEstaduais2027(data, estaduais) : data;
+    jogosOriginais = semRepetidosFederacao(estaduais.length ? incluirEstaduais2027(data, estaduais) : data);
     // Calendário fixo da liga, preservado quando os coletores regravam a agenda.
     try {
       const response = await fetch("data/mexico_clausura_2027.json");
@@ -2269,11 +2284,17 @@ async function loadData(atualizar = false) {
       const paulista = new Set(jogosOriginais.filter(j => j.fonte === "FPF via ge" &&
         j.competicao === "Brasil - Campeonato Paulista 2027")
         .map(j => [equipe(j.mandante), equipe(j.visitante)].join("|")));
+      // A tabela da FERJ substitui o Carioca da ESPN, que abrevia os nomes de outro jeito.
+      const clubeRJ = nome => equipe(nome).replace(/[\s-]+(rj|campos)$/, "");
+      const confrontoRJ = j => [clubeRJ(j.mandante), clubeRJ(j.visitante)].join("|");
+      const carioca = new Set(jogosOriginais.filter(j => j.fonte === "PDF 2027 RJ" &&
+        j.competicao === "Brasil - Campeonato Carioca 2027").map(confrontoRJ));
       const ids = new Set(jogosOriginais.map(j => j.id));
       for (const row of rows) {
         const jogo = Object.fromEntries(fields.map((field, i) => [field, row[i]]));
         if (jogo.competicao === "Campeonato Paulista 2027" && jogo.data <= "2027-02-14" &&
             paulista.has([equipe(jogo.mandante), equipe(jogo.visitante)].join("|"))) continue;
+        if (jogo.competicao === "Campeonato Carioca 2027" && carioca.has(confrontoRJ(jogo))) continue;
         if (ids.has(jogo.id) || existentes.has(chave(jogo))) continue;
         jogosOriginais.push({...jogo, agendaAmericas: true});
         ids.add(jogo.id);

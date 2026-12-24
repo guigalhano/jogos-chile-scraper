@@ -8,6 +8,19 @@ import unicodedata
 from datetime import date, datetime
 from pathlib import Path
 
+# Tabelas detalhadas das federações (dia e hora por jogo): corrigem o que já foi importado.
+DETALHADAS = ('Paulista A2 2027', 'Paulista A3 2027', 'Carioca 2027')
+# Jogos fora do estado do campeonato: o mapa confere o estádio pelo estado da sede.
+UF_SEDE = {'Belém': 'PA', 'Manaus': 'AM', 'Cariacica': 'ES'}
+NOTA = 'Tabela detalhada da federação; horário de Brasília'
+A_DEFINIR = 'estádio a definir, mapa usa o habitual do mandante'
+NOTAS = {('1', 'Fluminense', 'Volta Redonda'): A_DEFINIR,
+         ('2', 'Nova Iguaçu', 'Fluminense'): A_DEFINIR,
+         ('3', 'Sampaio Corrêa-RJ', 'Fluminense'): A_DEFINIR,
+         ('3', 'Vasco da Gama', 'Botafogo'): A_DEFINIR,
+         ('4', 'Nova Iguaçu', 'Botafogo'): A_DEFINIR,
+         ('4', 'Flamengo', 'Madureira'): 'jogo a confirmar'}
+
 
 def normalize(text):
     return ''.join(c for c in unicodedata.normalize('NFD', text.lower()) if c.isalnum())
@@ -43,6 +56,13 @@ def fixtures():
                     row['extra'] += '; Horário de Brasília' if row['hora'] else '; Horário a definir'
                 else:
                     row['extra'] += '; Data-base da FPF; cidade de referência do mandante'
+            if game['campeonato'] in DETALHADAS:
+                row['extra'] = f"pais=Brasil; uf={UF_SEDE.get(row['cidade'], game['uf'])}; {NOTA}"
+                if game['campeonato'] == 'Carioca 2027':
+                    nota = NOTAS.get((game['rodada'], game['mandante'], game['visitante']))
+                    if game['rodada'] == '6':
+                        nota = 'data e horário a confirmar'
+                    row['extra'] += '; ' + (nota or 'estádio sujeito a laudo')
             raw = '|'.join(row[k] for k in ('fonte', 'competicao', 'data', 'hora',
                                               'mandante', 'visitante'))
             row['id'] = hashlib.sha1(raw.encode()).hexdigest()[:16]
@@ -81,8 +101,14 @@ def main():
         def confronto(g):
             return tuple(g.get(k) for k in ('competicao','rodada','mandante','visitante'))
         oficiais = {confronto(g):g for g in games if g['fonte'] in ('FPF via ge','AFA')}
+        detalhados = {confronto(g):g for g in games if NOTA in g['extra']}
         corrigidos = 0
         for r in rows:
+            jogo = detalhados.get(confronto(r))
+            if jogo and r.get('fonte') == jogo['fonte'] and any(
+                    r.get(k) != jogo[k] for k in ('data','hora','cidade','estadio','url','extra')):
+                r.update(jogo)
+                corrigidos += 1
             tabela = oficiais.get(confronto(r))
             if tabela and r.get('fonte') in ('PDF 2027 SP', tabela['fonte']):
                 if not r.get('hora') or tabela['hora']:
@@ -100,7 +126,7 @@ def main():
             if key(game) not in seen and game['id'] not in ids:
                 added.append(game)
                 seen.add(key(game))
-        print(path, len(added))
+        print(path, 'novos', len(added), 'corrigidos', corrigidos)
         if not added and not corrigidos:
             continue
         tmp = path.with_suffix('.' + ext + '.tmp')
