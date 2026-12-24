@@ -32,6 +32,8 @@ data/jogos_programados.json
 data/jogos_programados.csv
 ```
 
+Jogos sem data também saem. Jogos com data e sem horário ficam.
+
 Mas mantém o histórico completo em:
 
 ```text

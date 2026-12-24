@@ -7,7 +7,8 @@ mas mantém data/historico_jogos.csv completo.
 Uso:
     python limpar_jogos_passados_programados.py
 
-Por padrão remove jogos com data anterior a hoje.
+Por padrão remove jogos com data anterior a hoje ou sem data.
+Jogo com data e sem horário fica: várias tabelas publicam o horário depois.
 """
 
 from pathlib import Path
@@ -43,12 +44,11 @@ def main():
 
     kept = []
     removed = 0
-    removidos_sem_data_hora = 0
+    removidos_sem_data = 0
     for r in rows:
         d = r.get("data", "")
-        h = r.get("hora", "")
-        if not d or not h:
-            removidos_sem_data_hora += 1
+        if not d:
+            removidos_sem_data += 1
             continue
         if d >= today:
             kept.append(r)
@@ -60,7 +60,7 @@ def main():
 
     print(f"Jogos programados antes: {before}")
     print(f"Jogos passados removidos do JSON atual: {removed}")
-    print(f"Jogos sem data/hora confirmada removidos: {removidos_sem_data_hora}")
+    print(f"Jogos sem data removidos: {removidos_sem_data}")
     print(f"Jogos programados depois: {len(kept)}")
     print("Histórico não foi apagado.")
 
