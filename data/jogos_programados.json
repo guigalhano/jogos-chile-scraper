@@ -1,6 +1,22 @@
 [
   {
     "fonte": "ESPN",
+    "competicao": "Ecuador - LigaPro Serie A",
+    "data": "2026-12-11",
+    "hora": "15:30",
+    "mandante": "Mushuc Runa",
+    "visitante": "Deportivo Cuenca",
+    "pais": "Ecuador",
+    "cidade": "Ambato",
+    "estadio": "Estadio COAC Mushuc Runa",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401921357; status=Full Time; placar=1-1",
+    "id": "0ef40205c975e705",
+    "atualizado_em": "2026-12-26T19:47:50"
+  },
+  {
+    "fonte": "ESPN",
     "competicao": "Bolivia - Liga Profesional Boliviana",
     "data": "2026-12-11",
     "hora": "18:30",
@@ -97,6 +113,38 @@
   },
   {
     "fonte": "ESPN",
+    "competicao": "Ecuador - LigaPro Serie A",
+    "data": "2026-12-12",
+    "hora": "16:30",
+    "mandante": "Delfín",
+    "visitante": "Técnico Universitario",
+    "pais": "Ecuador",
+    "cidade": "Manta",
+    "estadio": "Estadio Jocay",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401921356; status=Full Time; placar=1-0",
+    "id": "ba390414dc479ebf",
+    "atualizado_em": "2026-12-26T19:47:50"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Ecuador - LigaPro Serie A",
+    "data": "2026-12-12",
+    "hora": "16:30",
+    "mandante": "Orense",
+    "visitante": "Manta F.C.",
+    "pais": "Ecuador",
+    "cidade": "Machala",
+    "estadio": "Estadio 9 de Mayo",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401921331; status=Full Time; placar=4-0",
+    "id": "7b7a20b11f87cc72",
+    "atualizado_em": "2026-12-26T19:47:50"
+  },
+  {
+    "fonte": "ESPN",
     "competicao": "Venezuela - Liga FUTVE (Primera División)",
     "data": "2026-12-12",
     "hora": "17:30",
@@ -110,6 +158,22 @@
     "extra": "codigo_espn=401937634; status=Full Time; placar=1-1",
     "id": "5ed026880a09e5d6",
     "atualizado_em": "2026-12-26T19:24:41"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Ecuador - LigaPro Serie A",
+    "data": "2026-12-13",
+    "hora": "14:00",
+    "mandante": "Independiente del Valle",
+    "visitante": "Barcelona SC",
+    "pais": "Ecuador",
+    "cidade": "Quito",
+    "estadio": "Estadio Banco Guayaquil",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401921311; status=Full Time; placar=1-1",
+    "id": "35a58e8fc8874a2a",
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -158,6 +222,38 @@
     "extra": "codigo_espn=401938060; status=Full Time; placar=1-1",
     "id": "a9ac68a7bb70ab55",
     "atualizado_em": "2026-12-26T19:15:16"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Ecuador - LigaPro Serie A",
+    "data": "2026-12-13",
+    "hora": "16:30",
+    "mandante": "Macará",
+    "visitante": "Aucas",
+    "pais": "Ecuador",
+    "cidade": "Ambato",
+    "estadio": "Estadio Bellavista",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401921313; status=Full Time; placar=0-3",
+    "id": "a6af8eb6135e4048",
+    "atualizado_em": "2026-12-26T19:47:50"
+  },
+  {
+    "fonte": "ESPN",
+    "competicao": "Ecuador - LigaPro Serie A",
+    "data": "2026-12-13",
+    "hora": "16:30",
+    "mandante": "Universidad Católica (Quito)",
+    "visitante": "Liga de Quito",
+    "pais": "Ecuador",
+    "cidade": "Quito",
+    "estadio": "Estadio Olímpico Atahualpa",
+    "rodada": "",
+    "url": "",
+    "extra": "codigo_espn=401921312; status=Full Time; placar=1-2",
+    "id": "008d1aa6192efeab",
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "FUTBOLPERUANO",
@@ -7285,7 +7381,7 @@
     "url": "",
     "extra": "codigo_espn=401952589; status=Scheduled",
     "id": "2498ea64fbbbd57f",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "SofaScore",
@@ -7355,7 +7451,7 @@
     "url": "",
     "extra": "codigo_espn=401952590; status=Scheduled",
     "id": "d1eb31f9096aa6fd",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 SP",
@@ -7499,7 +7595,7 @@
     "url": "",
     "extra": "codigo_espn=401952591; status=Scheduled",
     "id": "c75e0704baa8c985",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 AM",
@@ -7643,7 +7739,7 @@
     "url": "",
     "extra": "codigo_espn=401952592; status=Scheduled",
     "id": "cdffa91650efe722",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 SP",
@@ -8033,7 +8129,7 @@
     "url": "",
     "extra": "codigo_espn=401952593; status=Scheduled",
     "id": "bc588d0e873798fc",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 AM",
@@ -8129,7 +8225,7 @@
     "url": "",
     "extra": "codigo_espn=401952594; status=Scheduled",
     "id": "374052b3f08f7564",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "FPF via ge",
@@ -8209,7 +8305,7 @@
     "url": "",
     "extra": "codigo_espn=401952595; status=Scheduled",
     "id": "5a54b32c9f896966",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "FPF via ge",
@@ -8257,7 +8353,7 @@
     "url": "",
     "extra": "codigo_espn=401952596; status=Scheduled",
     "id": "972799f1ecae46a8",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 RJ",
@@ -9283,7 +9379,7 @@
     "url": "",
     "extra": "codigo_espn=401952824; status=Scheduled",
     "id": "890ff06849cd545e",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9299,7 +9395,7 @@
     "url": "",
     "extra": "codigo_espn=401952822; status=Scheduled",
     "id": "0e2b8c37749579ec",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9315,7 +9411,7 @@
     "url": "",
     "extra": "codigo_espn=401952827; status=Scheduled",
     "id": "460f5cf31c3df8a3",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9331,7 +9427,7 @@
     "url": "",
     "extra": "codigo_espn=401952825; status=Scheduled",
     "id": "8f515667a4cac7fe",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9347,7 +9443,7 @@
     "url": "",
     "extra": "codigo_espn=401952826; status=Scheduled",
     "id": "262fdabbedd1d5a9",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9363,7 +9459,7 @@
     "url": "",
     "extra": "codigo_espn=401952821; status=Scheduled",
     "id": "57948cfdcaf1de23",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9379,7 +9475,7 @@
     "url": "",
     "extra": "codigo_espn=401952828; status=Scheduled",
     "id": "65e77bb15b725df7",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -9395,7 +9491,7 @@
     "url": "",
     "extra": "codigo_espn=401952823; status=Scheduled",
     "id": "a203725b0cddbb24",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 RJ",
@@ -10453,7 +10549,7 @@
     "url": "",
     "extra": "codigo_espn=401952815; status=Scheduled",
     "id": "523d0c7999d2b72e",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10469,7 +10565,7 @@
     "url": "",
     "extra": "codigo_espn=401952817; status=Scheduled",
     "id": "374f38ceed1c7a1f",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10485,7 +10581,7 @@
     "url": "",
     "extra": "codigo_espn=401952814; status=Scheduled",
     "id": "17cc6f3a8ccfedf0",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10501,7 +10597,7 @@
     "url": "",
     "extra": "codigo_espn=401952813; status=Scheduled",
     "id": "7e9e8c1991693284",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10517,7 +10613,7 @@
     "url": "",
     "extra": "codigo_espn=401952818; status=Scheduled",
     "id": "b1e6b4d3485d2693",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10533,7 +10629,7 @@
     "url": "",
     "extra": "codigo_espn=401952819; status=Scheduled",
     "id": "a083bb8ef883ef26",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10549,7 +10645,7 @@
     "url": "",
     "extra": "codigo_espn=401952816; status=Scheduled",
     "id": "3fe0f9c2fa775873",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -10565,7 +10661,7 @@
     "url": "",
     "extra": "codigo_espn=401952820; status=Scheduled",
     "id": "6db8282ea3b1d132",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 SP",
@@ -12139,7 +12235,7 @@
     "url": "",
     "extra": "codigo_espn=401952805; status=Scheduled",
     "id": "44f4807153e594dd",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12155,7 +12251,7 @@
     "url": "",
     "extra": "codigo_espn=401952810; status=Scheduled",
     "id": "f1d24d64e2395335",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12171,7 +12267,7 @@
     "url": "",
     "extra": "codigo_espn=401952806; status=Scheduled",
     "id": "96f7585104151ab6",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12187,7 +12283,7 @@
     "url": "",
     "extra": "codigo_espn=401952811; status=Scheduled",
     "id": "7f382009a69daa4f",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12203,7 +12299,7 @@
     "url": "",
     "extra": "codigo_espn=401952807; status=Scheduled",
     "id": "e151e975bb5544fe",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12219,7 +12315,7 @@
     "url": "",
     "extra": "codigo_espn=401952809; status=Scheduled",
     "id": "4cfc437a57ac1b5a",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12235,7 +12331,7 @@
     "url": "",
     "extra": "codigo_espn=401952808; status=Scheduled",
     "id": "6344c965da92a34e",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "ESPN",
@@ -12251,7 +12347,7 @@
     "url": "",
     "extra": "codigo_espn=401952812; status=Scheduled",
     "id": "7ed82f7a5310db6b",
-    "atualizado_em": "2026-12-25T20:58:36"
+    "atualizado_em": "2026-12-26T19:47:50"
   },
   {
     "fonte": "PDF 2027 SP",
