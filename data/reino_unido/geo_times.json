@@ -14970,10 +14970,10 @@
 "local": "Cathair na Gaillimhe"
 },
 "Irlanda|Galway United": {
-"fonte": "nome",
-"lat": 53.27441,
-"lng": -9.04906,
-"local": "Cathair na Gaillimhe"
+"fonte": "sofascore",
+"lat": 53.28464,
+"lng": -9.05611,
+"local": "Eamonn Deacy Park"
 },
 "Irlanda|Galway United U23": {
 "fonte": "nome",
@@ -15262,6 +15262,18 @@
 "lat": 53.35672,
 "lng": -6.45015,
 "local": "Lucan"
+},
+"Irlanda|Limerick": {
+"fonte": "sofascore",
+"lat": 52.66472,
+"lng": -8.62306,
+"local": "Markets Field"
+},
+"Irlanda|Limerick FC": {
+"fonte": "nome",
+"lat": 52.66125,
+"lng": -8.63012,
+"local": "Limerick"
 },
 "Irlanda|Longford Town": {
 "fonte": "sofascore",
