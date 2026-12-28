@@ -1,13 +1,5 @@
 [
   {
-    "campeonato": "Brasil - FPF - Paulistão F Petrobras (Amador)",
-    "IdCampeonato": 128,
-    "IdCategoria": 38,
-    "total_ano": 38,
-    "programados": 0,
-    "historico": 10
-  },
-  {
     "campeonato": "Brasil - FPF - Copinha Sil (Junior)",
     "IdCampeonato": 75,
     "IdCategoria": 45,
@@ -56,34 +48,34 @@
     "historico": 7
   },
   {
-    "campeonato": "Brasil - FPF - Copinha F Petrobras (Junior)",
-    "IdCampeonato": 204,
-    "IdCategoria": 45,
-    "total_ano": 37,
+    "campeonato": "Brasil - FPF - Paulista Sub-23 2ª Divisão (Segunda Divisão)",
+    "IdCampeonato": 104,
+    "IdCategoria": 74,
+    "total_ano": 150,
     "programados": 0,
-    "historico": 37
+    "historico": 0
   },
   {
-    "campeonato": "Brasil - FPF - Paulista Sub-20 - Série A (SUB20 - Série A)",
-    "IdCampeonato": 221,
-    "IdCategoria": 94,
-    "total_ano": 363,
+    "campeonato": "Brasil - FPF - Paulista Sub-11 (SUB11)",
+    "IdCampeonato": 125,
+    "IdCategoria": 80,
+    "total_ano": 608,
     "programados": 0,
-    "historico": 4
+    "historico": 10
   },
   {
-    "campeonato": "Brasil - FPF - Paulista Sub-17 (SUB17)",
-    "IdCampeonato": 33,
-    "IdCategoria": 18,
-    "total_ano": 780,
+    "campeonato": "Brasil - FPF - Paulista Sub-12 (SUB12)",
+    "IdCampeonato": 203,
+    "IdCategoria": 91,
+    "total_ano": 608,
     "programados": 0,
-    "historico": 6
+    "historico": 10
   },
   {
-    "campeonato": "Brasil - FPF - Paulista Sub-15 (SUB15)",
-    "IdCampeonato": 32,
-    "IdCategoria": 17,
-    "total_ano": 780,
+    "campeonato": "Brasil - FPF - Paulista Sub-13 (SUB13)",
+    "IdCampeonato": 127,
+    "IdCategoria": 81,
+    "total_ano": 664,
     "programados": 0,
     "historico": 6
   },
@@ -96,12 +88,44 @@
     "historico": 6
   },
   {
-    "campeonato": "Brasil - FPF - Paulista Sub-13 (SUB13)",
-    "IdCampeonato": 127,
-    "IdCategoria": 81,
-    "total_ano": 664,
+    "campeonato": "Brasil - FPF - Paulista Sub-15 (SUB15)",
+    "IdCampeonato": 32,
+    "IdCategoria": 17,
+    "total_ano": 780,
     "programados": 0,
     "historico": 6
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulista Sub-17 (SUB17)",
+    "IdCampeonato": 33,
+    "IdCategoria": 18,
+    "total_ano": 780,
+    "programados": 0,
+    "historico": 6
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulistão F Petrobras (Amador)",
+    "IdCampeonato": 128,
+    "IdCategoria": 38,
+    "total_ano": 38,
+    "programados": 0,
+    "historico": 10
+  },
+  {
+    "campeonato": "Brasil - FPF - Taça Paulistana Petrobras (Amador)",
+    "IdCampeonato": 214,
+    "IdCategoria": 38,
+    "total_ano": 31,
+    "programados": 0,
+    "historico": 4
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulista F Sub-15 Petrobras (Amador)",
+    "IdCampeonato": 184,
+    "IdCategoria": 38,
+    "total_ano": 63,
+    "programados": 0,
+    "historico": 0
   },
   {
     "campeonato": "Brasil - FPF - Paulista F Sub-13 Petrobras (Amador)",
@@ -112,20 +136,36 @@
     "historico": 8
   },
   {
-    "campeonato": "Brasil - FPF - Paulista Sub-12 (SUB12)",
-    "IdCampeonato": 203,
-    "IdCategoria": 91,
-    "total_ano": 608,
+    "campeonato": "Brasil - FPF - Paulista F Sub-17 Petrobras (Amador)",
+    "IdCampeonato": 161,
+    "IdCategoria": 38,
+    "total_ano": 55,
     "programados": 0,
-    "historico": 10
+    "historico": 3
   },
   {
-    "campeonato": "Brasil - FPF - Paulista Sub-11 (SUB11)",
-    "IdCampeonato": 125,
-    "IdCategoria": 80,
-    "total_ano": 608,
+    "campeonato": "Brasil - FPF - Paulista F Sub-20 Petrobras (Amador)",
+    "IdCampeonato": 196,
+    "IdCategoria": 38,
+    "total_ano": 79,
     "programados": 0,
-    "historico": 10
+    "historico": 1
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulista Sub-20 - Série A (SUB20 - Série A)",
+    "IdCampeonato": 221,
+    "IdCategoria": 94,
+    "total_ano": 363,
+    "programados": 0,
+    "historico": 3
+  },
+  {
+    "campeonato": "Brasil - FPF - Paulista Sub-20 - Série B (SUB20 - Série B)",
+    "IdCampeonato": 219,
+    "IdCategoria": 93,
+    "total_ano": 242,
+    "programados": 0,
+    "historico": 0
   },
   {
     "campeonato": "Brasil - FPF - Amador do Estado",
@@ -134,14 +174,6 @@
     "total_ano": 32,
     "programados": 0,
     "historico": 6
-  },
-  {
-    "campeonato": "Brasil - FPF - Taça Paulistana Petrobras (Amador)",
-    "IdCampeonato": 214,
-    "IdCategoria": 38,
-    "total_ano": 31,
-    "programados": 0,
-    "historico": 4
   },
   {
     "campeonato": "Brasil - FPF - Torneio F Sub-13 Petrobras - Sede Sorocaba (Amador)",
@@ -158,38 +190,6 @@
     "total_ano": 20,
     "programados": 0,
     "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulista F Sub-15 Petrobras (Amador)",
-    "IdCampeonato": 184,
-    "IdCategoria": 38,
-    "total_ano": 63,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulista F Sub-17 Petrobras (Amador)",
-    "IdCampeonato": 161,
-    "IdCategoria": 38,
-    "total_ano": 55,
-    "programados": 0,
-    "historico": 3
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulista Sub-20 - Série B (SUB20 - Série B)",
-    "IdCampeonato": 219,
-    "IdCategoria": 93,
-    "total_ano": 242,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulista F Sub-20 Petrobras (Amador)",
-    "IdCampeonato": 196,
-    "IdCategoria": 38,
-    "total_ano": 79,
-    "programados": 0,
-    "historico": 1
   },
   {
     "campeonato": "Brasil - FPF - Festival Feminino Sub-12 - Sede Itapetininga (Amador)",
@@ -252,14 +252,6 @@
     "IdCampeonato": 233,
     "IdCategoria": 38,
     "total_ano": 25,
-    "programados": 0,
-    "historico": 0
-  },
-  {
-    "campeonato": "Brasil - FPF - Paulista Sub-23 2ª Divisão (Segunda Divisão)",
-    "IdCampeonato": 104,
-    "IdCategoria": 74,
-    "total_ano": 150,
     "programados": 0,
     "historico": 0
   },
@@ -366,6 +358,14 @@
     "total_ano": 0,
     "programados": 0,
     "historico": 0
+  },
+  {
+    "campeonato": "Brasil - FPF - Copinha F Petrobras (Junior)",
+    "IdCampeonato": 204,
+    "IdCategoria": 45,
+    "total_ano": 37,
+    "programados": 0,
+    "historico": 37
   },
   {
     "campeonato": "Brasil - FPF - Sub-20 Primeira Divisão (SUB20)",

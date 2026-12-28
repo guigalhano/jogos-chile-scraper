@@ -1,19 +1,10 @@
 [
   {
-    "IdCampeonato": 128,
-    "IdCategoria": 38,
-    "Categoria": "Amador",
-    "Campeonato": "Paulista Feminino",
-    "Ordem": 1,
-    "Destaque": 0,
-    "DescricaoSite": "Paulistão F Petrobras"
-  },
-  {
     "IdCampeonato": 75,
     "IdCategoria": 45,
     "Categoria": "Junior",
     "Campeonato": "Copa São Paulo",
-    "Ordem": 2,
+    "Ordem": 1,
     "Destaque": 0,
     "DescricaoSite": "Copinha Sil"
   },
@@ -22,7 +13,7 @@
     "IdCategoria": 39,
     "Categoria": "A1- Profissional",
     "Campeonato": "Paulista",
-    "Ordem": 3,
+    "Ordem": 2,
     "Destaque": 0,
     "DescricaoSite": "Paulistão Sil"
   },
@@ -31,7 +22,7 @@
     "IdCategoria": 44,
     "Categoria": "A2- Profissional",
     "Campeonato": "Paulista",
-    "Ordem": 4,
+    "Ordem": 3,
     "Destaque": 0,
     "DescricaoSite": "Paulistão A2"
   },
@@ -40,7 +31,7 @@
     "IdCategoria": 46,
     "Categoria": "A3- Profissional",
     "Campeonato": "Paulista",
-    "Ordem": 5,
+    "Ordem": 4,
     "Destaque": 0,
     "DescricaoSite": "Paulistão A3"
   },
@@ -49,7 +40,7 @@
     "IdCategoria": 92,
     "Categoria": "A4- Profissional",
     "Campeonato": "Paulista",
-    "Ordem": 6,
+    "Ordem": 5,
     "Destaque": 0,
     "DescricaoSite": "Paulistão A4"
   },
@@ -58,115 +49,160 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Copa Paulista Feminino",
-    "Ordem": 7,
+    "Ordem": 6,
     "Destaque": 0,
     "DescricaoSite": "Copa Paulista F Petrobras"
   },
   {
-    "IdCampeonato": 204,
-    "IdCategoria": 45,
-    "Categoria": "Junior",
-    "Campeonato": "Copa São Paulo Feminino",
-    "Ordem": 8,
+    "IdCampeonato": 104,
+    "IdCategoria": 74,
+    "Categoria": "Segunda Divisão",
+    "Campeonato": "Paulista Sub23",
+    "Ordem": 7,
     "Destaque": 0,
-    "DescricaoSite": "Copinha F Petrobras"
-  },
-  {
-    "IdCampeonato": 221,
-    "IdCategoria": 94,
-    "Categoria": "SUB20 - Série A",
-    "Campeonato": "Paulista",
-    "Ordem": 9,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-20 - Série A"
-  },
-  {
-    "IdCampeonato": 33,
-    "IdCategoria": 18,
-    "Categoria": "SUB17",
-    "Campeonato": "Paulista",
-    "Ordem": 10,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-17"
-  },
-  {
-    "IdCampeonato": 32,
-    "IdCategoria": 17,
-    "Categoria": "SUB15",
-    "Campeonato": "Paulista",
-    "Ordem": 11,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-15"
-  },
-  {
-    "IdCampeonato": 202,
-    "IdCategoria": 90,
-    "Categoria": "SUB14",
-    "Campeonato": "Paulista",
-    "Ordem": 12,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-14"
-  },
-  {
-    "IdCampeonato": 127,
-    "IdCategoria": 81,
-    "Categoria": "SUB13",
-    "Campeonato": "Paulista",
-    "Ordem": 13,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-13"
-  },
-  {
-    "IdCampeonato": 235,
-    "IdCategoria": 38,
-    "Categoria": "Amador",
-    "Campeonato": "Feminino Sub13",
-    "Ordem": 14,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista F Sub-13 Petrobras"
-  },
-  {
-    "IdCampeonato": 203,
-    "IdCategoria": 91,
-    "Categoria": "SUB12",
-    "Campeonato": "Paulista",
-    "Ordem": 15,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-12"
+    "DescricaoSite": "Paulista Sub-23 2ª Divisão"
   },
   {
     "IdCampeonato": 125,
     "IdCategoria": 80,
     "Categoria": "SUB11",
     "Campeonato": "Paulista",
-    "Ordem": 16,
+    "Ordem": 8,
     "Destaque": 0,
     "DescricaoSite": "Paulista Sub-11"
   },
   {
-    "IdCampeonato": 129,
+    "IdCampeonato": 203,
+    "IdCategoria": 91,
+    "Categoria": "SUB12",
+    "Campeonato": "Paulista",
+    "Ordem": 9,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-12"
+  },
+  {
+    "IdCampeonato": 127,
+    "IdCategoria": 81,
+    "Categoria": "SUB13",
+    "Campeonato": "Paulista",
+    "Ordem": 10,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-13"
+  },
+  {
+    "IdCampeonato": 202,
+    "IdCategoria": 90,
+    "Categoria": "SUB14",
+    "Campeonato": "Paulista",
+    "Ordem": 11,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-14"
+  },
+  {
+    "IdCampeonato": 32,
+    "IdCategoria": 17,
+    "Categoria": "SUB15",
+    "Campeonato": "Paulista",
+    "Ordem": 12,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-15"
+  },
+  {
+    "IdCampeonato": 33,
+    "IdCategoria": 18,
+    "Categoria": "SUB17",
+    "Campeonato": "Paulista",
+    "Ordem": 13,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-17"
+  },
+  {
+    "IdCampeonato": 128,
     "IdCategoria": 38,
     "Categoria": "Amador",
-    "Campeonato": "Amador do Estado",
-    "Ordem": 17,
+    "Campeonato": "Paulista Feminino",
+    "Ordem": 14,
     "Destaque": 0,
-    "DescricaoSite": "Amador do Estado"
+    "DescricaoSite": "Paulistão F Petrobras"
   },
   {
     "IdCampeonato": 214,
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Taça Paulistana Feminino",
-    "Ordem": 18,
+    "Ordem": 15,
     "Destaque": 0,
     "DescricaoSite": "Taça Paulistana Petrobras"
+  },
+  {
+    "IdCampeonato": 184,
+    "IdCategoria": 38,
+    "Categoria": "Amador",
+    "Campeonato": "Feminino Sub15",
+    "Ordem": 16,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista F Sub-15 Petrobras"
+  },
+  {
+    "IdCampeonato": 235,
+    "IdCategoria": 38,
+    "Categoria": "Amador",
+    "Campeonato": "Feminino Sub13",
+    "Ordem": 17,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista F Sub-13 Petrobras"
+  },
+  {
+    "IdCampeonato": 161,
+    "IdCategoria": 38,
+    "Categoria": "Amador",
+    "Campeonato": "Feminino Sub17",
+    "Ordem": 18,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista F Sub-17 Petrobras"
+  },
+  {
+    "IdCampeonato": 196,
+    "IdCategoria": 38,
+    "Categoria": "Amador",
+    "Campeonato": "Feminino Sub20",
+    "Ordem": 19,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista F Sub-20 Petrobras"
+  },
+  {
+    "IdCampeonato": 221,
+    "IdCategoria": 94,
+    "Categoria": "SUB20 - Série A",
+    "Campeonato": "Paulista",
+    "Ordem": 20,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-20 - Série A"
+  },
+  {
+    "IdCampeonato": 219,
+    "IdCategoria": 93,
+    "Categoria": "SUB20 - Série B",
+    "Campeonato": "Paulista",
+    "Ordem": 21,
+    "Destaque": 0,
+    "DescricaoSite": "Paulista Sub-20 - Série B"
+  },
+  {
+    "IdCampeonato": 129,
+    "IdCategoria": 38,
+    "Categoria": "Amador",
+    "Campeonato": "Amador do Estado",
+    "Ordem": 22,
+    "Destaque": 0,
+    "DescricaoSite": "Amador do Estado"
   },
   {
     "IdCampeonato": 229,
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Torneio Feminino Sub-13 - Sede Sorocaba",
-    "Ordem": 19,
+    "Ordem": 23,
     "Destaque": 0,
     "DescricaoSite": "Torneio F Sub-13 Petrobras - Sede Sorocaba"
   },
@@ -175,45 +211,9 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Torneio Feminino Sub-15 - Sede Sorocaba",
-    "Ordem": 20,
-    "Destaque": 0,
-    "DescricaoSite": "Torneio F Sub-15 Petrobras - Sede Sorocaba"
-  },
-  {
-    "IdCampeonato": 184,
-    "IdCategoria": 38,
-    "Categoria": "Amador",
-    "Campeonato": "Feminino Sub15",
-    "Ordem": 21,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista F Sub-15 Petrobras"
-  },
-  {
-    "IdCampeonato": 161,
-    "IdCategoria": 38,
-    "Categoria": "Amador",
-    "Campeonato": "Feminino Sub17",
-    "Ordem": 22,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista F Sub-17 Petrobras"
-  },
-  {
-    "IdCampeonato": 219,
-    "IdCategoria": 93,
-    "Categoria": "SUB20 - Série B",
-    "Campeonato": "Paulista",
-    "Ordem": 23,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-20 - Série B"
-  },
-  {
-    "IdCampeonato": 196,
-    "IdCategoria": 38,
-    "Categoria": "Amador",
-    "Campeonato": "Feminino Sub20",
     "Ordem": 24,
     "Destaque": 0,
-    "DescricaoSite": "Paulista F Sub-20 Petrobras"
+    "DescricaoSite": "Torneio F Sub-15 Petrobras - Sede Sorocaba"
   },
   {
     "IdCampeonato": 236,
@@ -288,20 +288,11 @@
     "DescricaoSite": null
   },
   {
-    "IdCampeonato": 104,
-    "IdCategoria": 74,
-    "Categoria": "Segunda Divisão",
-    "Campeonato": "Paulista Sub23",
-    "Ordem": 33,
-    "Destaque": 0,
-    "DescricaoSite": "Paulista Sub-23 2ª Divisão"
-  },
-  {
     "IdCampeonato": 100,
     "IdCategoria": 70,
     "Categoria": "Profissional",
     "Campeonato": "Copa Paulista",
-    "Ordem": 34,
+    "Ordem": 33,
     "Destaque": 0,
     "DescricaoSite": "Copa Paulista"
   },
@@ -310,7 +301,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Torneio Feminino  Sub-14 – Sede Sorocaba",
-    "Ordem": 35,
+    "Ordem": 34,
     "Destaque": 0,
     "DescricaoSite": "Torneio F Sub-14 Petrobras – Sede Sorocaba"
   },
@@ -319,7 +310,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-14 - Sede Itu",
-    "Ordem": 36,
+    "Ordem": 35,
     "Destaque": 0,
     "DescricaoSite": null
   },
@@ -328,7 +319,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-14 – Sede Santo André",
-    "Ordem": 37,
+    "Ordem": 36,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-14 Petrobras - Sede Santo André "
   },
@@ -337,7 +328,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-14 – Sede São José do Rio Preto",
-    "Ordem": 38,
+    "Ordem": 37,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-14 Petrobras – Sede São José do Rio Preto"
   },
@@ -346,7 +337,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-14 – Sede Santana de Parnaíba",
-    "Ordem": 39,
+    "Ordem": 38,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-14 Petrobras – Sede Santana de Parnaíba"
   },
@@ -355,7 +346,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-14 – Sede Sorocaba",
-    "Ordem": 40,
+    "Ordem": 39,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-14 Petrobras - Sede Sorocaba"
   },
@@ -364,7 +355,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Torneio Feminino  Sub-12  - Sede Sorocaba",
-    "Ordem": 41,
+    "Ordem": 40,
     "Destaque": 0,
     "DescricaoSite": "Torneio F Sub-12 Petrobras - Sede Sorocaba"
   },
@@ -373,7 +364,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-12 – Sede Sorocaba",
-    "Ordem": 42,
+    "Ordem": 41,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-12 Petrobras - Sede Sorocaba"
   },
@@ -382,7 +373,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-12 - Sede Itu",
-    "Ordem": 43,
+    "Ordem": 42,
     "Destaque": 0,
     "DescricaoSite": null
   },
@@ -391,7 +382,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-12 – Sede Santo André",
-    "Ordem": 44,
+    "Ordem": 43,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-12 Petrobras - Sede Santo André"
   },
@@ -400,7 +391,7 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Festival Feminino Sub-12 – Sede São José do Rio Preto",
-    "Ordem": 45,
+    "Ordem": 44,
     "Destaque": 0,
     "DescricaoSite": "Festival Paulista Sub-12 Petrobras – Sede São José do Rio Preto"
   },
@@ -409,9 +400,18 @@
     "IdCategoria": 38,
     "Categoria": "Amador",
     "Campeonato": "Feminino Divisão Especial",
-    "Ordem": 46,
+    "Ordem": 45,
     "Destaque": 0,
     "DescricaoSite": null
+  },
+  {
+    "IdCampeonato": 204,
+    "IdCategoria": 45,
+    "Categoria": "Junior",
+    "Campeonato": "Copa São Paulo Feminino",
+    "Ordem": 46,
+    "Destaque": 0,
+    "DescricaoSite": "Copinha F Petrobras"
   },
   {
     "IdCampeonato": 25,
