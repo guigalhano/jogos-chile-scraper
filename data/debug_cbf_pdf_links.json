@@ -245,8 +245,708 @@
     "tipo": "pga"
   },
   {
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/PGA_SUPERCOPA_DO_BRASIL_2027_2c4ebba343.pdf",
+    "title": "",
+    "origem": "playwright_response_body:regex_pdf",
+    "id": "8aa4394adfd6bf88",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=0064c09a066a8ae56beb33e671a5c591ee90a2a6aed1725cb0a2de2a6ba351aeJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "21e11b9d46af9249",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=03ae9d28b9893e8b1c76b7b32c9ff3dbeba66b1ab2b911546d7f2e7c95c06668JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "6fecb2b99ad7a986",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=0f78a6fa31a5e71080ca7a507115313895bf94acd0e85f96197cff8d23f1e01aJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "9e3764130743318c",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=11c3d2fa4ff43804b69b53baacb323cc556ca6ff360534d6e8ca5680c7baf527JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "dd84b50ee48b43f3",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=163f91c60081ca57f908b5861e7735c4acd29c1153c9e8b89be9a4840d39a85aJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "5adfb1a2d2a3dcee",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=23cb12f108e4e673fb43809fcca64eb3f41cccd7d56a4559cb6754c329850942JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "38279a51726df3cf",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=2497a4b17fbda48b56c130cf8d44f35900c43daa2d1b730555267e9936d11cbbJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "8ddf5dc0190e0368",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=2592c9762f5134e01e0de2c4d704f489e1d91f83f4f9053d87e8d16e41285450JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "4a430f8567711823",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=265a3931223e4e4b683d3d8a8be97522bcdf71cd6fa4259c359a7941aa843f1aJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "a1aa6efaaa1bb0c4",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=2ad866be01db8f6a76312d67c02a8eea1c55d9e16c0b7a6a792f2a71f9fa248dJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "758e42956da48916",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=2ff29f7b9916ecbb89bbee0e99bfd6e3d00da424bae8f361ca4ca3e7658baecfJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "f1828bf3e12b63dc",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=33cdd33e60c5eee5322cf9f3f3664f492f8e61670350748f5ac86659140bb50bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "0e6c6cc20d4b8a5a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=33d1ab0cd88c13790ab326eb66119d77539fce913af0212f9f2f5a6f31f61ed6JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "e35b7ca056f6f9fe",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=3b8881fda39940388df183dae15a7c5557a75e28e5ba8ac80d21860a6483f329JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "703a31a9c7457b5c",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=3f9161804ca69e3f9b3aa4c9f4b08143d2dc728540abb5da1990f18587d83fb0JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "1356a003e27ca315",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=40bc91c71834d300490388cf25db56fce8341442a27b5d8eaf8be4b55b15540dJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "4a137157e9173135",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=42d783fefb3a0c43c773af9fdbe7fe658e63d3fce2f5cd7402915789305ceb63JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "fc70dfbd6e722cd1",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=4679c82f0385f42bdb0ad5e37923b60e58e02d5fc822196c33042d6205cab6a5JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "f1aee84758276909",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=47391d6786d709ef00247bbafecfe426071e6516acf270ea11093d5096b691f9JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "fcdbe70bcb21cd6e",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=481f8e41ef098e9f236273d828f273f1cd06746c702e2ee3cdf82f6eaa7c3d7bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "727f5fb38b4ae20a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=49e5ba2747a724e719226570dd2dd7b23cbc9fa6947be27bb5a4ab1a1e510025JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "8c72dd13f9750f73",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=4d5b296522bdc9098c675b49be765d73e7757c6f40ccbd2348b0bb0ad4345652JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "3c635ae4e3cd983e",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=4e114163e8ca0dbf1af085b5d7329547fa46bcd7063bdf736c6eefc2d235f16fJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "f0064784f335218a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=4f83b2d637cc1411bb173162c5b4ab663cb03cd5746d8bc40b2cbac85f092300JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "13b295286d3997fe",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5004eb3b1988f9160172059970447306b68164ad0e1c0d7c58c7f52cf4e81afdJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "efdbc363d63b6470",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=500671f4247fbfb634854eda7c867df80ec0d190840285633ea9222d453d1211JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "782182bcd5dd33f8",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=53c65b1c19a9e96bd6dae7c5c27db7d38afe757c5b3d84a8e85ab70045e4505dJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "a8c5db6d55bff69b",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=560de29fa987bb172a8ca290bf277be0c125da10aacc82f8077f219cc0e38a04JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "9309615c03f23a48",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=57b79e3acab8e28cc5f6a0452bc1545153544c257805edb9554ef5c92b920cf5JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "cafdce5b1a3b4361",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5a9c0657e8f31c076004f771f3119293fa45ccebef30ea6c7e25d0eb41fbca58JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "f14db02aab184f4f",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5e4c562188a1bbb0e4927a82c7ac8e708b6f173e3e9d2a160ec1041f7235db88JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "2a12dac0cfd927ae",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5f4198797ce716efb94e99345fcc1e8e22d24249edd91aa85af6da18d867accdJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "94de2d8070e3f20f",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5fa1dae3d35a54e572c988ec7b22d7e72de2e9308cdcb98e667a80ee41049c94JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "1e07cb76ff1a5764",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=5fab85c7e71280aaf469befc213cc721c8adc9853b4325119c6eae2d43e16ff8JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "c490100de7bb5914",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=60dcb1194ea367810594ad776a293b44c8e593aff10a760c734e717d9a539f7bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "e65c2678c454a825",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=64ed3cc65cf21a97bdab40b49b87748cd94bb055ff17596d767b9f4bba10962bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "785fc72078100bd2",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=66159c808f22faed02e856fc9750a706d929952cf75e3a406b81f06e8e7c277eJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "270752898b498202",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=69b8ab6a768a5b64ddce51ccc123e76de37c05abdaab6fb96104f22857dd9eadJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "844d0e921e32dc75",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=69bd811b94afd18fe74f7511e08a6e19c6db77a3477b1b590ea89466931577b0JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "8af64c8afbf3dcdd",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6aa894e2515003ed0dca54c3c40a4406ee8b9a599433e56e232416d683dd91d5JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "14b18e51d36aa57f",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6c551f7325770f7d5b3046a2f529fc6aee40ec74a08be57ff9045cee9dfe514dJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "84eca420a138d755",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6cd7e7cd57ab57d6092534073a4124901f35e0838f4e11fcff01c35f0ce90932JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "22af4a1e07bedb99",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6d377457f66f8d3133ea3f28b0ec28826b7e48d30e00886cc7bb645583a74188JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "1c99c9f7390c3975",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6f03d95f15686ccaf26c59a1267e4c8d3dfdcee48d55006fde0b81702826b5b0JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "5b03899fb603684a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=702422207750648b28d1a9f3f607170440b19077964e8e35eacd1ffaad9f8829JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "180aacea51e0da2b",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=730c34934befd4faf611d12cf6696803b9daf671d834e9dfa8ff073e83f3d836JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "c9a44504103aa638",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=7541ebb9510b67b6d966265110e896a16cd814d60a788e308c6fc22fd61a73a6JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "9d5e0bbe052793a5",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=764b7edd2ceee353e9a215dc826b551a82f8935a1de477ac8c27e00244513472JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "d24a8ad7843cf2ce",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=7876f4e27598a424ef60fe2c09637935651aecfcab6b89e4b374e97d099dac96JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "5157529617295a85",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=7a7f05b3a2794b0f9b9ba2ae697547c17bbc6e526cbe9e0d6adf9991d1c10754JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "5d0ce3ce3b3b8aae",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=7bb7aeaa4b1351c612d0d0102dcaed5aebbe8dfb74719241715b5da3b6b4ab63JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "166f7c0079c814ec",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=7e4f16c032c3cc3c640f4148c7dcd139decf65ceb7bdc62cc721c58b77052b26JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "6194dca43e01e7d0",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=804c2c64874b5d9836b0d375afee84781c977e9c8dd57feca2714a3c93dd19c5JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "d36bd04d2c81ac78",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=83aace250faa80838c42650d8b0c13de2705e68be78a4b06af8ada24d51f99a3JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "c9de290a28bf6cc3",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=83fe7eea14fcf373bf5b77d8259737324761f2e511080b9383c1d08c50057bd1JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "30d4d29348312899",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=85557cdf7b3609c523bb0f9509688cb62f23a28dfcb0c26143190c4af8869ad5JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "9a751436609330e4",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=86d13c8e734e0cee3817e8adcf8a14646ecbf5278bf57803e2d2596d26a6d257JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "dbd2b069e2c14541",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=879f9a670db60d548ea4ae6040d6ca612fac0138bef0511f49596bcc5f92ccecJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "c84e23496b8c0925",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=8e78a8866aa6aee14982fea011197b71017e25f7d8e497afa67f71cec7e03c54JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "af24ec27de2ab9af",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=8f2d0f16ca1224d3c2d4b9053ebade4897b611370a828201dcbc9d334f5083cdJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "1b3c34b90bac7d8a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=9156bfea51b6599574173154e21b700da7831aa34a52d480df0aec5a6fc14f14JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "e92f7234d0547a0d",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=9466cc90c10a51fd26970617b023dd7416000c776ba0d064b790361b01b12857JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "e7a949320317567c",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=98b2c7501485d8242e574481e1a8a3ca9934eac898d1b0c6beea27e36968f62aJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "201f27fae237bb6b",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=9905a666ac25eb81a0be9cfd11c79a608ac88d238a0593296e382c80cb4f494aJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "2d3a47e8c1f667ca",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=9f2155090c30f02ca81f53d5518d41a5eebeb4a270f5c40cfc57d5269dec9b14JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "6b224f8a94f817b4",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=a2cfe50447aae473b89f9d77d16ae26ec7dee1be6b22a905f3e16bb8ea434f0bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "b599440714e6eeea",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=a5f94a9e3784f2831c96f9709a7fe69468fb81f01a2e5f5289144be61c801690JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "9601bd7442352721",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=a73a8d23406b60483c3d60c869431ad02cb7d5fbc06942b471dc3e20323484daJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "b350f8a548c9468f",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=a864014ee4385e35b08ade6cfa16aed78e145bbb660bafdd18ee6a55e9251450JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "65ff54a97bf63ff6",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=a8c07339364b66423829e01473575c2d4a3a82d10a70802a821eec7aa5421e5fJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "98159c70e8953778",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=ae81d676408ee6f244ec7c79053cbc883d80a75f08ce8f10f938faa08921338cJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "263424ea8b212d12",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=b0420ea18d43278907c49f70a0f929df50e34508901c51f485318e9523e648a2JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "a2b6dc28d6b7c7d3",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=b1b9260de6c39d0cebb38e2c2e5af1abaab243af4796a8ac22d4a7aeb87a881fJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "b207f0b75d0a6e30",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=b244d96a3167ecb09dad2d070dd01ea2e7703cd84ed90f324e1258880c715fadJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "07f17a10749a2b71",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=bea8e73b205b24ccfd33064e023c968f1d17ccee9a5993362fa7ca05164c2b63JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "91dda59f2da43249",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=cd31081d491a9db494efcba37bcfd080265244f5b9beb261361ae1bfd1d1c755JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1326df81-b879-67fe-07dd-c7bcb9a2668e&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "6a1f6a4ab7425a0a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d0744a7158dc14eed0a1049461877f3d66c90095606b2837c3c506a6443fdae9JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "54812f185b9ec4fe",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d1af5c0e5d734184f89168fd105b01dcde7ce63f905380c7d8cb1e3959e72d99JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "d7a3b84853fa2d7b",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d1e88f64e84608354f9c76827d565caaadec771905aa1bf24c00535c9a700d69JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "4a30e19ccd9fad90",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d246ace0031f5ec6f91a0325a02a34f2e232fe7c6be09e035b3dcacbcf96d9eeJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "b90b2f69c893ae41",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d4dc34580bd0a04f01a99dd98af43db8236c49fcc7b5ce538e3c8bedf6d0a531JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "12c37d6ffc66a9f4",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d5826084b0aa974763555c8fff7716e4f4d5602f55842355d24480af7dc6edc5JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "ef9a8ba11441d3bf",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d7dcbe58d3c4c8a60952cfd6a2ba29e77d42b8f80b1db926e1da61b88b82bbbaJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cuY2Jzc3BvcnRzLmNvbS9nb2xmL2xlYWRlcmJvYXJkL3BnYS10b3VyLw&ntb=1",
+    "title": "cbssports.com https://www.cbssports.com › golf › leaderboard › pga-tour | PGA Tour Leaderboard - CBS Sports",
+    "origem": "bing:a.href",
+    "id": "6718189f15d99385",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=db949e3b78dce4b6884be31ea3f51d3230d10a91c2ea567f4633c9befdf5b92dJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "e9baf4014070d6c2",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=dc6c53d4e48c0c1ff3c60174bfc236de1dccae5d19acde8ffba9ba92ba36fd4fJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "59fa8715b889adf4",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=ddac2fa14616ca774b454a9b5556c29a0db46ef481d31b034d3e2afbf2d818e0JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "64cead28697f1b8c",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=df04b2bb9d669f439d00efe7ce9dd52db973fbfe050f8ea99311b559aee432b0JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3e633560-7b09-63db-0ad8-2d5d7a0f629f&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "c34abfa9dff35e37",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e1d8092f165e238b2445e37c0ebd8690c550f799925565fc316350af225608b2JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "b379cb40f6908544",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e3d4bfe91221e164e41b761d0c98f6efe57e0f234775967ea68d47139b01804eJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=351355ea-4953-6a22-1ce7-4dd748386bac&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQFBHQVRPVVI&ntb=1",
+    "title": "youtube.com https://www.youtube.com › @PGATOUR | PGA Tour - YouTube",
+    "origem": "bing:a.href",
+    "id": "0d806bbc8ac276ef",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e45b04ed9002581ef8b3aa476208b488784517e894eb227050dbe92fc31caad0JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=15a0e2cc-d030-6432-203c-faf1d12d650c&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "95219ed981cea8bb",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e5b287fd012e73101e3d1e8e5e872216242d178e412c17b1ab62fc489ce05ff7JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "04eeec652ae1feac",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e8d4dcf86a7404eb5fca7e86195d8a78e01bc02551885599edf7855bb5bc60fcJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cucGdhLm9yZy8&ntb=1",
+    "title": "pga.org https://www.pga.org | PGA of America | Home",
+    "origem": "bing:a.href",
+    "id": "d31248533ef56088",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e9bee2a62ea7f6197933e7419a5ed6991d967de3f6991bbc4f7fed1c83b954a9JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=08d8ca70-98a8-6bb5-2556-d24d99ef6a66&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS8&ntb=1",
+    "title": "pga.com https://www.pga.com | PGA of America",
+    "origem": "bing:a.href",
+    "id": "7afb1578710c5816",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=f50a2b66aadf465d69ad708aa9a2357b6635f4091e4f2d9c2eba28300d457c7eJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34246cbf-f703-6fc7-2b6d-7482f6396e6b&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20v&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com | PGATOUR.COM - Official Home of Golf and the FedExCup - PGA TOUR",
+    "origem": "bing:a.href",
+    "id": "0ad714584fbf925e",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=f5dd73457bdba36998832916126bfa2abb948e316c775b56f30682c68b91aeb7JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1bb34737-0d8c-61f5-1ff0-5f0a0c8c602c&u=a1aHR0cHM6Ly93d3cucGdhLmNvbS9zdG9yaWVzL2FsbA&ntb=1",
+    "title": "pga.com https://www.pga.com › stories | Stories - PGA of America",
+    "origem": "bing:a.href",
+    "id": "189fcaf74ce127a2",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=f88492f1500706b182b9a341768a6ddf864714effbf01e1f199c76956d431a11JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=22dae625-752f-63d4-3dea-fe18748462e7&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "c0fb7031a037f515",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=f933a16cfe4fbace503ab9aa8c63e4a565a0f3c8330289ec3778f5aa43b30900JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=04d38024-cff5-6128-20d1-9819ce18601a&u=a1aHR0cHM6Ly9iZXRhLnBnYXRvdXIuY29tL2xlYWRlcmJvYXJk&ntb=1",
+    "title": "pgatour.com https://beta.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "f584f2db99dd87d1",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=f9a0b8abe02cebbed99ca708969376a1b27df095e24706a0c23b0474a5d6a58bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3fe6d2d7-7630-61ff-29e5-caea77eb60e0&u=a1aHR0cHM6Ly93d3cucGdhdG91ci5jb20vbGVhZGVyYm9hcmQ&ntb=1",
+    "title": "pgatour.com https://www.pgatour.com › leaderboard | PNC Championship 2026 Golf Leaderboard - PGA Tour",
+    "origem": "bing:a.href",
+    "id": "bb45a72721a277e5",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=fa6679128068912ddff63764d6bbdff0ed4a6d34808a638384d9bfd1ba41db38JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=33eab502-05b0-6187-3dec-ad3f0400600b&u=a1aHR0cHM6Ly93d3cubmJjc3BvcnRzLmNvbS9nb2xmL3BnYS10b3VyL3BnYS10b3VyLWxlYWRlcmJvYXJk&ntb=1",
+    "title": "nbcsports.com https://www.nbcsports.com › golf › pga-tour › pga-tour-leaderboard | PGA Tour Leaderboard - NBC Sports",
+    "origem": "bing:a.href",
+    "id": "0e3a735bc328cf30",
+    "tipo": "pga"
+  },
+  {
     "url": "https://www.bing.com/copilotsearch?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FORM=CSSCOP",
-    "title": "Modo De IA | Pesquisar",
+    "title": "Pesquisar | Modo De IA",
     "origem": "bing:a.href",
     "id": "db8f51cd02befa2b",
     "tipo": "pga"
@@ -263,6 +963,237 @@
     "title": "Todas",
     "origem": "bing:a.href",
     "id": "0a02d0924950cf7b",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=0605065EF28541EEB9874D3D17A7B5A7&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "8ccdea5238acae65",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=0605065EF28541EEB9874D3D17A7B5A7&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "a5dcc2e30fc40e1b",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=0605065EF28541EEB9874D3D17A7B5A7&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "c46911f22eb42dae",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=270FC2570E5E43499077A8B565018E6B&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "42cb36c646578ab5",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=270FC2570E5E43499077A8B565018E6B&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "304cf4bb6d734d67",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=270FC2570E5E43499077A8B565018E6B&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "ec31b5c6d97eaf47",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=359327C9D64F4A4C8A6425FC78F42F93&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "67569522c5c4cb6a",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=359327C9D64F4A4C8A6425FC78F42F93&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "d07f13a024c581dd",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=359327C9D64F4A4C8A6425FC78F42F93&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "67687102ef27be56",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=6BC13905E0A746B2969EAF1C9B64BD70&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "9dfbfe90f85d11be",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=6BC13905E0A746B2969EAF1C9B64BD70&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "efb1b74ebff5f19c",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=6BC13905E0A746B2969EAF1C9B64BD70&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "6b8488f10d41a281",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=7CB1BA6E1FBE47A6BB43F83F12CA3A0C&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "b16d63d91636db41",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=7CB1BA6E1FBE47A6BB43F83F12CA3A0C&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "608f96ffb9bf0637",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=7CB1BA6E1FBE47A6BB43F83F12CA3A0C&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "304d5f7819caedaf",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=87D01880431B40A3821A134A95A5C8A2&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "8ec0bbf591a1ce0e",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=87D01880431B40A3821A134A95A5C8A2&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "703bbb053d892211",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=87D01880431B40A3821A134A95A5C8A2&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "7cceb24ab4d5d7a0",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=B92946BDEB644ED9B6B86105AC03A00B&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "babab54666473157",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=B92946BDEB644ED9B6B86105AC03A00B&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "d515c9f5ca9cfba9",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=B92946BDEB644ED9B6B86105AC03A00B&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "1c8e5075d7cc2507",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=BEF25DBD63AF4FD6B62F6C0CDC2F088A&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "a8305b05c5f4faeb",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=BEF25DBD63AF4FD6B62F6C0CDC2F088A&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "6bd82cdb6834b425",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=BEF25DBD63AF4FD6B62F6C0CDC2F088A&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "b55d4182842a6999",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=CC1CEB9C482B48578940A4E48C88DF50&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "889ebb4ecdaa0b94",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=CC1CEB9C482B48578940A4E48C88DF50&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "3bb8cea967079dc8",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=CC1CEB9C482B48578940A4E48C88DF50&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "6aea5d488ecb74b5",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=D1220BD3DEB7433F8227D3B76FF1290D&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "5ae635700012e277",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=D1220BD3DEB7433F8227D3B76FF1290D&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "606b32a1e8a1e3bd",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=D1220BD3DEB7433F8227D3B76FF1290D&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "b0f002bf56470bd3",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=FAEB2CB63FFA419E9AB9C0D6FA02A134&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "79aaef080674acdf",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=FAEB2CB63FFA419E9AB9C0D6FA02A134&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "761f1c5112c941b9",
+    "tipo": "pga"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&FPIG=FAEB2CB63FFA419E9AB9C0D6FA02A134&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "880e77dea7949dbc",
     "tipo": "pga"
   },
   {
@@ -287,87 +1218,87 @@
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20449_20814%22&FORM=000017",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20450_20815%22&FORM=000017",
     "title": "Ano passado",
     "origem": "bing:a.href",
-    "id": "90239def042984ae",
+    "id": "b3ce4638ef157638",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=0002DBE0CB2D66E00DC6C3DCCA3167DE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=0474FA7D552166F803DEE24054276729",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "ba74af6de8ec6088",
+    "id": "2600c370fd521650",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=048967A4685B655E004A7F9869EE64AE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=054AB1346E466EC706D7A9096F5B6FF6",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "cd371f2ef961c851",
+    "id": "02ce1537d8a0afb7",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=0E06DBC5E0FA621F16ECC3F9E1A163DD",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=084FD9E6866E601D1CC3C1DB87836176",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "c45f985bb2dee62a",
+    "id": "e5aaaa2dc01739e1",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1994DF8954E361133C10C7B555266097",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=18CC96AEA84B619F2EBB8E93A94B6080",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "08734e258c1ec063",
+    "id": "dec093e6f1e7da68",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1FEE805DA160632218AE9861A011625C",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1D0F111BE20D65862CD20926E3666484",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "7b7744d82d97b023",
+    "id": "5bd61d37a3f32ef8",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=2850DF419EA66A5610CEC77D9F166B2E",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=1E78E7507519646601C9FF6D74C26541",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "ca03739ad0287289",
+    "id": "3df5379fd9c3221d",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=29DFF7BCC2ED62CC0497EF80C393632D",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=291EC63B49A26F382074DE0648986EE6",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "eeca241e63212967",
+    "id": "1951db3dffa5173a",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3823E266F7EA6EC3057CFA5AF68B6FCB",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=2B5EA6E36A6268D90E72BEDE6B2569D7",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "8b88edbc58cdf802",
+    "id": "8735d237871e69bd",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=392F7D9DEAFF6666077665A1EBB26717",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=2D918A1E13ED6DCC1F0F922312466CBD",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "1c21d78fa4ee3d22",
+    "id": "a1254881d28b4d94",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3C33B55E4816646F0C14AD6249B06569",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3912955447E4613414988D69463F60E9",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "724c46a6f428ed5a",
+    "id": "ca2627f27c94e38e",
     "tipo": "pga"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3C7C76117D4E65942DA86E2D7CA264BE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22PGA_Brasileiro_Serie_A_2026%22&setlang=en&sid=3CF987F609B1616F34CB9FCB08016012",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "9509ef53712d234d",
+    "id": "e54f7dcf74f7a97a",
     "tipo": "pga"
   },
   {
@@ -448,59 +1379,164 @@
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=1b7f7aecf892a2120d99063f74f9e5950ef91346124aa3d464ceeb67c668e4e1JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1e4364d8-78d5-6aa6-13f6-7ce479886bc9&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
-    "origem": "bing:a.href",
-    "id": "0776978834ec03ae",
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_SUPERCOPA_DO_BRASIL_2027_5b1e356da0.pdf",
+    "title": "",
+    "origem": "playwright_response_body:regex_pdf",
+    "id": "fcead1b4f3caadd9",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=4350e84d6ad80b6e7008f629ac328cdf064b2f093d41f5934f5f15aeb1c46aa4JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=0b82f9e4-b9ff-6c42-322a-e1d8b86e6dda&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=0bab25774ad0b1880211a8d54be7b68095e6afe7b56683361c35167d305c6f10JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=0f6d5125-cb56-60ba-121d-4918ca5861a5&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "b7e7af3e3890e869",
+    "id": "88e60821dca5a852",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=5ccabc18bf266a6a333221e51ebdd3a8acced15b3eae681230c24dc7d8363ad9JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1e39736e-c128-6546-083c-6b52c09264b1&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=18785117cb380727b9fdb901eb37576597ac57de5cffb0dc72c8df28b3a8eef8JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=36229d52-b2e8-613e-36bc-856fb3d26091&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "a60ff6956ef533bd",
+    "id": "5b1e841230ffc011",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=629bb11afb8144e245fd3770c32de55979f9eae03afa80627539e55acf050a87JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=3ff6f860-5653-6b1a-084b-e05c57686a5a&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=1e93884319944a82332c4100cb7cb83dc25fc609b0cae706057a0e845911bdddJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=11d4c94b-a4ac-6e28-3a84-d176a5ac6f99&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "437d4c523b7ee339",
+    "id": "17fbe7a825ee2716",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=a6d5aafa559bff90b1f3bd7af6854b50f3a61992414b112594b54f5be257b38aJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=042b1e03-1a7a-6bf4-04e8-063f1bdf6af5&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "url": "https://www.bing.com/ck/a?!&&p=23f75a42bd25676fdf71be4476a17dd29c73a2098e63550cac8ca448a33d0857JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=11d4c94b-a4ac-6e28-3a84-d176a5ac6f99&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "e9db43374884ad81",
+    "id": "824aa530147691e4",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=cf90f4fa3f4a709ed548883db1746d133fe22029f4f48c0a35182cf141ce7d83JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=2d019e2b-c12c-6d51-1a50-8617c0686c95&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "url": "https://www.bing.com/ck/a?!&&p=2a96e7cfa512606fc497ea7a8dad6ad3b46deffd3e08055f53522768e0f8cc5dJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3be42b31-0a3f-662e-1758-330c0b8f6769&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "de21baae3bf929bf",
+    "id": "b33fcd5726256b3b",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=e1a5c21e0eeaf9014cadd79446668fa062e8d3922482fd81d18145c63bad0e6eJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=2571efbc-d733-6d43-01cd-f780d6c16c60&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
-    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "url": "https://www.bing.com/ck/a?!&&p=2c9e293131430d774927963b32a22aecb9858d3a71e9f33d2a9f542eef2d5b06JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=36229d52-b2e8-613e-36bc-856fb3d26091&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
     "origem": "bing:a.href",
-    "id": "5b5fb582cc7ae792",
+    "id": "7b9a266841ff4e61",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/ck/a?!&&p=fcfa401679573243f858c56b56d7996375537fb149da4c582896b55ffa009decJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=0fe7a93e-6307-6ec5-179a-b102622b6f54&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "url": "https://www.bing.com/ck/a?!&&p=31982f313c007643882730f1bc360334162517c81f63299d60b46bcb8328251bJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34ce49b0-6489-6466-244d-518d658c65c7&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "ef41d86e8972b648",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=3343365d4ee08b580f44b33bd54e532fec16c71dc1074bcc09cd702ce352c950JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=19c0dfbf-c708-6113-02d9-c782c6de6008&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
     "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
     "origem": "bing:a.href",
-    "id": "ab398e32eefffe80",
+    "id": "8baa278a98993218",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=4ffcd5f990423e751136a1e0f477e3ed7a10fa03b92d6d7167954b8f6b609305JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=0ccd1fa8-2d31-663e-3b05-07952ccf67c8&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "f01e2ff1f4629068",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=58e329e6d6253dafcf4d73c65d552c44dc1025f5c40d376803860d6a4ebbace1JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=338920e9-8147-6aa4-1790-38d4803f6b03&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "ecbd202e601b1c20",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6b8df9261bebb47db5dd11b6542dadcc26275097ec958597b20688dd5293d6c1JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=0274efff-b9f5-6ef0-2b98-f7c2b84b6f6a&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "7f961ff234aa0c26",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6f3e3f0f6a9d42cbb8cef5fa0b41827c667c005402b5b08ba2ae1ba6e2b36670JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=26e60ac0-7dba-631c-0786-12fd7c7b6239&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "41fae1a3f697e6d9",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=6f3ec48812ae538e2489bb932b380c14fff3eaf644a38fa4b66d68e93f1801c6JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=3be42b31-0a3f-662e-1758-330c0b8f6769&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "19488c8eef71797a",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=812db2287e090c188d4d472ab714b268a1974e18b3fdfd231eaaea3f49bd02c8JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=0ccd1fa8-2d31-663e-3b05-07952ccf67c8&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "91c54c1509b718d8",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=887c4178212f0f74f390c637227e1c7c1c3fb85987631f8abcecb568c93b8865JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=26e60ac0-7dba-631c-0786-12fd7c7b6239&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "2f754e82c005b7a3",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=9fec3bc180ec79ce3ff446e92819566c9af197a86de0dbddf9c4247515ce96a9JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1fb9d241-9dae-6889-3bfe-ca7c9c786936&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "d7b6701372339524",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=a263b1884445a41812e356cde83744aeaafe3eb86d44aa38aeca266f05f5c058JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=338920e9-8147-6aa4-1790-38d4803f6b03&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "9baf0e52d013d028",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=b1550f67ea24ee96d1faa83cb1ae133efee8ec7ffca6bac3fbf4125ec2561395JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=1fb9d241-9dae-6889-3bfe-ca7c9c786936&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "406ac1b1031cd5a3",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=b7d414fbced42afd93991442ac09488a82b5d65f9cabafddb0233939dfed45c4JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=0274efff-b9f5-6ef0-2b98-f7c2b84b6f6a&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "d86d727e42b3eb31",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=bafbf96b2048512092f1dc4425461dd5538a7e9bf5f1bbadf9b180ec30befcb8JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=19c0dfbf-c708-6113-02d9-c782c6de6008&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "1c0e5e5ad22882f0",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=d00ad53102a653d453a6a4a6fabc7fdde580fd4d9e793db4505d1d7580aed518JmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=0f6d5125-cb56-60ba-121d-4918ca5861a5&u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVjXyhmaWxtKQ&ntb=1",
+    "title": "wikipedia.org https://en.wikipedia.org › wiki › Rec_(film)",
+    "origem": "bing:a.href",
+    "id": "895a23c41db6279e",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/ck/a?!&&p=e129883e358f9a712e1650262f27601355c345bb7d981a4295dfebe9a4793c3fJmltdHM9MTc5ODQxNjAwMA&ptn=3&ver=2&hsh=4&fclid=34ce49b0-6489-6466-244d-518d658c65c7&u=a1aHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvUkVDXyhwZWwlQzMlQURjdWxhKQ&ntb=1",
+    "title": "wikipedia.org https://es.wikipedia.org › wiki › REC_(película)",
+    "origem": "bing:a.href",
+    "id": "2075ff8a57fdeb01",
     "tipo": "regulamento"
   },
   {
@@ -525,171 +1561,234 @@
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=2A0537B08E5E481F8DD7DEABE11B734B&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=060B611026F34DB79F760168D3DC8B97&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "3b32b52bdcf0c093",
+    "id": "28b437709cddd6ae",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=2A0537B08E5E481F8DD7DEABE11B734B&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=060B611026F34DB79F760168D3DC8B97&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "2a49992426bf28e6",
+    "id": "f525f8e66bb232a5",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=2A0537B08E5E481F8DD7DEABE11B734B&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=060B611026F34DB79F760168D3DC8B97&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "992362ba839344dc",
+    "id": "c2e544ec6b8bc6bf",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8086591A5A784162B977BFCE0FC6C86F&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=19B1F9A37010450796B1983EC64BEA92&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "2839c51705a06332",
+    "id": "622d541dfa9ed0a4",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8086591A5A784162B977BFCE0FC6C86F&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=19B1F9A37010450796B1983EC64BEA92&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "249d5a31556a636a",
+    "id": "dc85e994f18d8795",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8086591A5A784162B977BFCE0FC6C86F&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=19B1F9A37010450796B1983EC64BEA92&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "6fee166a6e71da6b",
+    "id": "cb5d2dc513adb0b9",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8611290F750E47A3A8FAE465A27713D0&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=2AEA9933741D4CB590F49445C0B7F300&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "846c9996aa859e26",
+    "id": "d57115583961a94c",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8611290F750E47A3A8FAE465A27713D0&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=2AEA9933741D4CB590F49445C0B7F300&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "cb26d0b772be0cde",
+    "id": "b545173052c2afd9",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8611290F750E47A3A8FAE465A27713D0&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=2AEA9933741D4CB590F49445C0B7F300&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "8b45bef68d9d08e1",
+    "id": "8622dfe1bf89e361",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=9DAEE1ED745347C0BB4B83D1CA414879&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=47863D5500114F609BEC0E80BEFC4E4F&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "f44c6dd1a4b33128",
+    "id": "962660fde78d470a",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=9DAEE1ED745347C0BB4B83D1CA414879&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=47863D5500114F609BEC0E80BEFC4E4F&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "d8033181571e4d85",
+    "id": "fab59ca6dc1287d3",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=9DAEE1ED745347C0BB4B83D1CA414879&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=47863D5500114F609BEC0E80BEFC4E4F&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "6906dbf5b1f1f507",
+    "id": "577e498e46626c3c",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=C32F5FAF3F0F468BA53B93E34A34CDB5&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8E635F637DD049448BA7347D6B92DDE0&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "b18e2a5b0dff80c7",
+    "id": "0854e4afd69f40e5",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=C32F5FAF3F0F468BA53B93E34A34CDB5&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8E635F637DD049448BA7347D6B92DDE0&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "70a8777a73c8e7e8",
+    "id": "c1cefb4c78ce8ab3",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=C32F5FAF3F0F468BA53B93E34A34CDB5&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=8E635F637DD049448BA7347D6B92DDE0&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "e44ef6b815088928",
+    "id": "b46b288e6adb2673",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=C69B4DD9F2A64F578791E3E544445064&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A202752CB1B546C79EA6B71F56EFC02C&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "e24cf982181e9f50",
+    "id": "83ca762a9ea76852",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=C69B4DD9F2A64F578791E3E544445064&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A202752CB1B546C79EA6B71F56EFC02C&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "e161c3477b424d3a",
+    "id": "603aee15360e43fa",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=C69B4DD9F2A64F578791E3E544445064&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=A202752CB1B546C79EA6B71F56EFC02C&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "aec975bdf5008f49",
+    "id": "7a99a5c9826323f6",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=D7923A37DBAB4B82BB17D38591082C51&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B02043B4B4B143E9B2E630CA2FB6C371&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "991df02493355dc1",
+    "id": "7b313372e30254f3",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=D7923A37DBAB4B82BB17D38591082C51&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B02043B4B4B143E9B2E630CA2FB6C371&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "04cc4681120b6869",
+    "id": "007909c444a56c83",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=D7923A37DBAB4B82BB17D38591082C51&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B02043B4B4B143E9B2E630CA2FB6C371&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "125cfb2680fc71c3",
+    "id": "3445de104c97c2f5",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=FBDBC6566CAA4148A5E44BFFDDF4A70A&first=11&FORM=PERE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B1D4026BEA564C87BD332158887ABBE4&first=11&FORM=PERE",
     "title": "2",
     "origem": "bing:a.href",
-    "id": "fd49e1d88883f063",
+    "id": "e9529cfe61e87ad5",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=FBDBC6566CAA4148A5E44BFFDDF4A70A&first=11&FORM=PORE",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B1D4026BEA564C87BD332158887ABBE4&first=11&FORM=PORE",
     "title": "Próximo",
     "origem": "bing:a.href",
-    "id": "6d079ef33097e45b",
+    "id": "bfda2ed4671cd077",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=FBDBC6566CAA4148A5E44BFFDDF4A70A&first=21&FORM=PERE1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B1D4026BEA564C87BD332158887ABBE4&first=21&FORM=PERE1",
     "title": "3",
     "origem": "bing:a.href",
-    "id": "fc2b738bbd40f93a",
+    "id": "143abe8f2c8eb73c",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B9AC10521B2148B19AC735E37288A49E&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "8783b618b7bece59",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B9AC10521B2148B19AC735E37288A49E&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "c372d0079095dcfa",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=B9AC10521B2148B19AC735E37288A49E&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "0dfc64a6ff9795f7",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E2123DC543BF4F01BD0C95B17EDAED83&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "4ba54b2fb8689140",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E2123DC543BF4F01BD0C95B17EDAED83&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "d7d6bb0159800608",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E2123DC543BF4F01BD0C95B17EDAED83&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "8556030045d77c45",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E39669D240F049B0B4BC2531EF6AA1AC&first=11&FORM=PERE",
+    "title": "2",
+    "origem": "bing:a.href",
+    "id": "8eae16c6d5bbfff7",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E39669D240F049B0B4BC2531EF6AA1AC&first=11&FORM=PORE",
+    "title": "Próximo",
+    "origem": "bing:a.href",
+    "id": "84ed8eb5efc9115e",
+    "tipo": "regulamento"
+  },
+  {
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&FPIG=E39669D240F049B0B4BC2531EF6AA1AC&first=21&FORM=PERE1",
+    "title": "3",
+    "origem": "bing:a.href",
+    "id": "2ca3f3b4b343542c",
     "tipo": "regulamento"
   },
   {
@@ -714,87 +1813,87 @@
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20449_20814%22&FORM=000017",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&filters=ex1%3a%22ez5_20450_20815%22&FORM=000017",
     "title": "Ano passado",
     "origem": "bing:a.href",
-    "id": "58e03f0b2d05e2e8",
+    "id": "d631aa8a57efdee2",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=00C21E1D1BAF6B82125E06211A0A6ADF",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=052F0EE1092D62251C7516DC08FB63A5",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "b40d2c909ff3d839",
+    "id": "014a0332d2e7f2de",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=04237E27EBC46B2C2B5D661BEA536A80",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=058F39A1F20F651826E6219CF3D964BD",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "eacbdbb3f530e5db",
+    "id": "bd6804f4cd32d952",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=18D1D0734576669E32EBC84F442B679C",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=063F531FD8106AA4050B4B22D9D16B58",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "da88f8df8b354533",
+    "id": "9ce8ae233935c28f",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=1929FB88A4FA60BF230EE3B4A5D661DA",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=0B19AC73E997650C189AB44EE82964D3",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "9634776393b9220a",
+    "id": "250454a5d5735a37",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=198DFE1508856F491FAEE62909BE6EF1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=156F41BF1949679F10E3598218F9661B",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "2293394fa79949ad",
+    "id": "9d97028888529a3c",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=1B303E8FACC16A0E121F26B3AD856BC1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=1E460813B8BA68E50A5E102EB980691E",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "e5cd88374f2d203f",
+    "id": "5d751040848b9a8e",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=21620313A3B065AE04521B2FA2D364A3",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=29C3747A73696C2D0B066C47726C6DBF",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "b864f007689a5350",
+    "id": "73221728f39a89b9",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=2832225E5FA26716154A3A625E506643",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=30BE62B7A1E2695827857A8AA09A6834",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "a3ba67cb4b3fdf8b",
+    "id": "fd2e879ca9918ddc",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=2EE7C0F7A3986CC93253D8CBA2096D3A",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=30E948B794C46A971BB1508A953A6BDE",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "a4ce7ef6911b28a4",
+    "id": "a4c6fe82016fc734",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=3B767C6149FE6E710F54645D48A76FC8",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=3758478C211066FE1AFE5FB1201E67D1",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "bb3bc98692b43faa",
+    "id": "5cb1459dfeb3f66f",
     "tipo": "regulamento"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=3BB1EBA0CA486F823A14F39CCBF26EB2",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22REC_Brasileiro_Serie_A_2026%22&setlang=en&sid=3B90B625CFD8658026B4AE18CED8644A",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "9e4d00fa8be25f67",
+    "id": "7fdfb784c1a2a660",
     "tipo": "regulamento"
   },
   {
@@ -931,6 +2030,13 @@
     "tipo": "tabela_detalhada"
   },
   {
+    "url": "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/Tabela_Detalhada_Supercopa_do_Brasil_2027_6c583a8f33.pdf",
+    "title": "",
+    "origem": "playwright_response_body:regex_pdf",
+    "id": "048834997da777a6",
+    "tipo": "tabela_detalhada"
+  },
+  {
     "url": "https://www.bing.com/copilotsearch?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&FORM=CSSCOP",
     "title": "Modo De IA | Pesquisar",
     "origem": "bing:a.href",
@@ -973,87 +2079,87 @@
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&filters=ex1%3a%22ez5_20449_20814%22&FORM=000017",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&filters=ex1%3a%22ez5_20450_20815%22&FORM=000017",
     "title": "Ano passado",
     "origem": "bing:a.href",
-    "id": "324d72e69ee4d64e",
+    "id": "3199f6d2d17f6164",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=08C338BA72DF6914350120867365688E",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=17938A2E54D369F038AD92135537687A",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "2f76c4d2f1b37835",
+    "id": "4021d7b12d273c23",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=19B7CBC8259C6A5B32FED3F424CC6B58",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=1AD0671547C96DC8057E7F28464F6C9D",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "75acef5e93ca6968",
+    "id": "332af4268ecc478c",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=1C20434943F56F5D12195B7542A56EE4",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=1AEFA43EB9B063951A92BC03B8516294",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "bc3dd24cae793066",
+    "id": "b9293ba49f9b2a35",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=257E4E52667B6824091D566E678B69A1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=1B66280C776C65793A113031763C64CC",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "ce8092b5f96025e3",
+    "id": "e9e70bc86ca1c935",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=28384A29FBA6693416DE5215FA22683B",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=1BA4C94F1EEC6A2E20BAD1721FA86B43",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "9e55ac326586723b",
+    "id": "62946cf0606764f0",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=2B9B4D7918F16F14062F5545194B6E1D",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=217CBDAFE76E6F1235CEA592E6A56ED5",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "9e7550471a16ae74",
+    "id": "cfc32f75badd4572",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=2FD24263FBB66844269E5A5FFAF169B1",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=23671F11AB25656528DD072CAAE16451",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "bdcef09989e51640",
+    "id": "c3cc847b6aa8a84b",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=307198E2AC9861253FC480DEAD9F6023",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=2BC3A1CC57FA6A850C6BB9F156E86B56",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "4682342843304f46",
+    "id": "ee16b20b2ea70b36",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=36A22A1C1CC369332A5932201DAF6841",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=319D7AE21C6D631429C762DF1D08624C",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "5c813727603771cb",
+    "id": "8b26fe0910f9fcf4",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3BEA56267D53612924E84E1A7CE56001",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=36092773472F6AAE09C63F4E46486B9D",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "a609084d23990b2e",
+    "id": "a3c4829dc747c124",
     "tipo": "tabela_detalhada"
   },
   {
-    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3F2481FF774E6714322F99C376BA6691",
+    "url": "https://www.bing.com/search?q=site%3astcbfsiteprdimgbrs.blob.core.windows.net%2fimg-site%2fcdn+filetype%3apdf+%22Tabela_Detalhada%22+%22Serie_A_2026%22&setlang=en&sid=3AA40B9076F161933BDB13AD7705600C",
     "title": "English",
     "origem": "bing:a.href",
-    "id": "42fde76890d69133",
+    "id": "9c77a2d0161bd24d",
     "tipo": "tabela_detalhada"
   },
   {
