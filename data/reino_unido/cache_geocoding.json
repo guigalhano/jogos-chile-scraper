@@ -584,6 +584,11 @@
 -0.18821,
 "Baldock"
 ],
+"Baldoyle, Ireland": [
+53.39583,
+-6.12855,
+"Baldoyle"
+],
 "Balham, England": [
 51.44475,
 -0.15129,
@@ -604,6 +609,11 @@
 54.42287,
 -7.59504,
 "Ballinamallard"
+],
+"Ballincollig, Cork, Ireland": [
+51.88826,
+-8.59184,
+"Ballincollig"
 ],
 "Ballinhassig, Cork, Ireland": [
 51.81219,
@@ -2012,6 +2022,7 @@
 -6.41497,
 "Carrick"
 ],
+"Carrigaline C, Cork, Ireland": null,
 "Carrigaline, Cork, Ireland": [
 51.81496,
 -8.39227,
@@ -2067,6 +2078,11 @@
 53.7665,
 -8.48715,
 "Castlerea"
+],
+"Castleview, Cork, Ireland": [
+51.90403,
+-8.35841,
+"Castleview"
 ],
 "Castleview, Ireland": [
 51.90403,
@@ -2833,6 +2849,11 @@
 56.08492,
 -3.37572,
 "Crossgates"
+],
+"Crosshaven, Cork, Ireland": [
+51.80238,
+-8.29533,
+"Crosshaven"
 ],
 "Crossmolina, Ireland": [
 54.1,
@@ -3835,6 +3856,11 @@
 1.36718,
 "Old Felixstowe"
 ],
+"Fermoy, Cork, Ireland": [
+52.13817,
+-8.27522,
+"Fermoy"
+],
 "Fermoy, Ireland": [
 52.13817,
 -8.27522,
@@ -4167,6 +4193,11 @@
 55.86115,
 -4.25017,
 "Glasgow"
+],
+"Glasheen, Cork, Ireland": [
+51.88443,
+-8.49701,
+"Glasheen"
 ],
 "Glasnevin Men, Ireland": null,
 "Glasnevin, Ireland": [
@@ -5218,6 +5249,8 @@
 -1.97843,
 "Inkberrow"
 ],
+"Innishvilla, Cork, Ireland": null,
+"Innishvilla, Ireland": null,
 "Inspired Talents, Northern Ireland": null,
 "Inspired, Northern Ireland": null,
 "Invergordon, Highland, Scotland": [
@@ -5831,6 +5864,7 @@
 "Leeds Modernians, England": null,
 "Leeds Rotherham, England": null,
 "Leeds UFCA, England": null,
+"Leeds, Cork, Ireland": null,
 "Leeds, England": [
 53.79742,
 -1.54379,
@@ -7495,6 +7529,7 @@
 -6.48521,
 "Peamount"
 ],
+"Pearse, Cork, Ireland": null,
 "Pegasus, England": null,
 "Pencoed BGC, Wales": null,
 "Pencoed, Wales": [
@@ -8102,6 +8137,9 @@
 -0.30764,
 "London Borough of Richmond upon Thames"
 ],
+"Ringmahon A, Cork, Ireland": null,
+"Ringmahon A, Ireland": null,
+"Ringmahon, Cork, Ireland": null,
 "Ringmahon, Ireland": null,
 "Ringmer, England": [
 50.90078,
@@ -9452,6 +9490,7 @@
 -2.45142,
 "Telford"
 ],
+"Temple, Cork, Ireland": null,
 "Temple, Ireland": [
 53.34567,
 -8.60991,
@@ -9706,6 +9745,12 @@
 -9.7057,
 "Tralee"
 ],
+"Tramore Ath, Cork, Ireland": null,
+"Tramore, Cork, Ireland": [
+51.8837,
+-8.45225,
+"Tramore B"
+],
 "Tranent, East Lothian, Scotland": [
 55.9445,
 -2.95349,
@@ -9836,6 +9881,7 @@
 -4.08559,
 "Tywyn"
 ],
+"UCC Academicals, Cork, Ireland": null,
 "UCC, Cork, Ireland": null,
 "UCD, Ireland": null,
 "UDA Gloucester, England": null,
@@ -10707,6 +10753,11 @@
 -1.07431,
 "York"
 ],
+"Youghal, Cork, Ireland": [
+51.94947,
+-7.84319,
+"Youghal"
+],
 "Ystrad Mynach, Wales": [
 51.64181,
 -3.2374,
@@ -10783,6 +10834,11 @@
 ],
 "campo: Aquatherm Stadium, England": null,
 "campo: Archfield, Victoria Road., Greystones, Ireland": null,
+"campo: Ardrath Park, Cork, Ireland": [
+51.95107,
+-7.85088,
+"Ardrath Park"
+],
 "campo: Ascot United FC, England": null,
 "campo: Ashbourne United AFC, Ireland": [
 53.5112,
@@ -10818,12 +10874,18 @@
 -6.18212,
 "Balbriggan Town Park"
 ],
+"campo: Baldoyle United FC, Ireland": [
+53.39584,
+-6.13323,
+"Baldoyle United A.F.C."
+],
 "campo: Balheary Resevoir, Swords, Ireland": null,
 "campo: Ballea Park, Cork, Ireland": [
 51.81651,
 -8.4036,
 "Ballea Park Carrigaline United AFC"
 ],
+"campo: Ballydam Park Carrigtwohill, Cork, Ireland": null,
 "campo: Ballyfermot United Sports & Social Club, Ballyfermott, Ireland": null,
 "campo: Ballymastone, Ireland": [
 53.48436,
@@ -10933,6 +10995,12 @@
 -6.3342,
 "Inchicore Railway Works"
 ],
+"campo: CUPRA Park, Drogheda, Ireland": null,
+"campo: Camden, Cork, Ireland": [
+51.80887,
+-8.27781,
+"Camden Fort Meagher"
+],
 "campo: Camp & Satherley Stadium, England": null,
 "campo: Canalside Training Centre, Huddersfield, England": null,
 "campo: Cannon Clarke Stadium @ Twerton Park, England": null,
@@ -10943,6 +11011,7 @@
 "Cardiff International Sports Stadium"
 ],
 "campo: Carolan Park, Kiltipper, Ireland": null,
+"campo: Carrig Park, Cork, Ireland": null,
 "campo: Carrigwood Green, Dublin, Ireland": null,
 "campo: Carrington Training Complex, England": null,
 "campo: Celtic Park St Margarets Road, St Margarets Road Finglas, Ireland": null,
@@ -11298,6 +11367,7 @@
 "Knockgriffin Industrial Park"
 ],
 "campo: Knockmitten Youth & Community Centre, Ireland": null,
+"campo: Knocknacurra Innishannon, Cork, Ireland": null,
 "campo: LCFC Training Ground, Loughborough, England": null,
 "campo: LNER Community Stadium, York, England": [
 53.98429,
@@ -11306,6 +11376,7 @@
 ],
 "campo: Lakewood,Ovans, Cork, Ireland": null,
 "campo: Lancashire FA County Ground, Leyland, England": null,
+"campo: Landing Field, Cork, Ireland": null,
 "campo: Landore Training Centre, Swansea, England": null,
 "campo: Landore Training Centre, Swansea, Wales": [
 51.64746,
@@ -11324,7 +11395,17 @@
 ],
 "campo: Le Fanu Park, Ballyfermot, Ireland": null,
 "campo: Ledger Stadium, England": null,
+"campo: Leeds Park, Cork, Ireland": [
+51.91798,
+-8.45692,
+"Leeds Cork AFC"
+],
 "campo: Leeside Park, Cork, Ireland": null,
+"campo: Lehenaghmore Park, Cork, Ireland": [
+51.85002,
+-8.47901,
+"Arris Communication Ireland"
+],
 "campo: Len Salmon Stadium, England": null,
 "campo: Linden Club, England": [
 53.15514,
@@ -11423,6 +11504,7 @@
 "Motspur Park"
 ],
 "campo: Mourne View Park, Skerries, Ireland": null,
+"campo: Murphys Farm, Cork, Ireland": null,
 "campo: N/A, England": [
 52.04484,
 -1.32608,
@@ -11446,6 +11528,11 @@
 51.88576,
 -8.57987,
 "MD O'Shea"
+],
+"campo: O'Sullivan Park, Cork, Ireland": [
+51.90706,
+-8.49462,
+"Gerry O'Sullivan Park"
 ],
 "campo: OASIS ACADEMY MAYFIELD, Hampshire, England": null,
 "campo: Oakfield Stadium, England": [
@@ -11596,6 +11683,7 @@
 -6.24646,
 "Ridgewood Park"
 ],
+"campo: Ringmahon Park, Cork, Ireland": null,
 "campo: Ringsend Park, Ireland": [
 53.34161,
 -6.2215,
@@ -11759,6 +11847,7 @@
 -2.11524,
 "Tameside Stadium"
 ],
+"campo: Temple Park, Cork, Ireland": null,
 "campo: The 1878 Stadium, England": [
 51.53781,
 -0.6669,
@@ -11957,6 +12046,11 @@
 53.45478,
 -2.3117,
 "Trafford Park"
+],
+"campo: Tramore Park, Cork, Ireland": [
+51.87843,
+-8.46013,
+"Tramore Valley Park"
 ],
 "campo: Transport Club, Crumlin, Ireland": [
 53.3278,

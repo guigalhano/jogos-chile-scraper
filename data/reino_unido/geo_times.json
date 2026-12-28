@@ -14429,11 +14429,23 @@
 "lng": -6.18291,
 "local": "BALBRIGGAN"
 },
+"Irlanda|Baldoyle United": {
+"fonte": "campo",
+"lat": 53.39584,
+"lng": -6.13323,
+"local": "Baldoyle United FC"
+},
 "Irlanda|Ballina Town": {
 "fonte": "nome",
 "lat": 54.11434,
 "lng": -9.15321,
 "local": "Ballina"
+},
+"Irlanda|Ballincollig": {
+"fonte": "nome",
+"lat": 51.88826,
+"lng": -8.59184,
+"local": "Ballincollig"
 },
 "Irlanda|Ballinhassig": {
 "fonte": "nome",
@@ -14555,6 +14567,12 @@
 "lng": -8.5681,
 "local": "Blarney"
 },
+"Irlanda|Blarney Utd 2": {
+"fonte": "campo",
+"lat": 51.88576,
+"lng": -8.57987,
+"local": "O Shea Park"
+},
 "Irlanda|Blessington FC Men": {
 "fonte": "campo",
 "lat": 53.19113,
@@ -14615,6 +14633,12 @@
 "lng": -8.39227,
 "local": "Carrigaline"
 },
+"Irlanda|Carrigaline United C": {
+"fonte": "campo",
+"lat": 51.81651,
+"lng": -8.4036,
+"local": "Ballea Park"
+},
 "Irlanda|Carrigaline United|MSL": {
 "fonte": "campo",
 "lat": 51.81651,
@@ -14644,6 +14668,12 @@
 "lat": 53.7665,
 "lng": -8.48715,
 "local": "Castlerea"
+},
+"Irlanda|Castleview": {
+"fonte": "campo",
+"lat": 51.90706,
+"lng": -8.49462,
+"local": "O'Sullivan Park"
 },
 "Irlanda|Castleview AFC": {
 "fonte": "nome",
@@ -14747,6 +14777,12 @@
 "lng": -9.11559,
 "local": "St Marys Park"
 },
+"Irlanda|Crosshaven": {
+"fonte": "campo",
+"lat": 51.80887,
+"lng": -8.27781,
+"local": "Camden"
+},
 "Irlanda|Crossmolina": {
 "fonte": "nome",
 "lat": 54.1,
@@ -14794,6 +14830,12 @@
 "lat": 51.8563,
 "lng": -8.40995,
 "local": "Moneygourney"
+},
+"Irlanda|Drogheda Town FC": {
+"fonte": "cidade",
+"lat": 53.71499,
+"lng": -6.35242,
+"local": "Drogheda"
 },
 "Irlanda|Drogheda United": {
 "fonte": "sofascore",
@@ -14903,6 +14945,12 @@
 "lng": -8.47264,
 "local": "Cork"
 },
+"Irlanda|Everton Athletic": {
+"fonte": "nome",
+"lat": 51.89851,
+"lng": -8.47264,
+"local": "Cork"
+},
 "Irlanda|Everton Utd": {
 "fonte": "nome",
 "lat": 51.89851,
@@ -14920,6 +14968,12 @@
 "lat": 53.32993,
 "lng": -6.32365,
 "local": "Drimnagh"
+},
+"Irlanda|Fermoy": {
+"fonte": "nome",
+"lat": 52.13817,
+"lng": -8.27522,
+"local": "Fermoy"
 },
 "Irlanda|Fermoy FC": {
 "fonte": "nome",
@@ -14980,6 +15034,12 @@
 "lat": 53.27441,
 "lng": -9.04906,
 "local": "Cathair na Gaillimhe"
+},
+"Irlanda|Glasheen": {
+"fonte": "nome",
+"lat": 51.88443,
+"lng": -8.49701,
+"local": "Glasheen"
 },
 "Irlanda|Glasnevin FC Men": {
 "fonte": "cidade",
@@ -15058,6 +15118,12 @@
 "lat": 53.333,
 "lng": -6.33508,
 "local": "Bernard Curtis Park Astro"
+},
+"Irlanda|Innishvilla": {
+"fonte": "nome",
+"lat": 51.89851,
+"lng": -8.47264,
+"local": "Cork"
 },
 "Irlanda|Iveagh Celtic FC": {
 "fonte": "campo",
@@ -15214,6 +15280,12 @@
 "lat": 53.31739,
 "lng": -6.29155,
 "local": "Whelan Park"
+},
+"Irlanda|Leeds": {
+"fonte": "campo",
+"lat": 51.91798,
+"lng": -8.45692,
+"local": "Leeds Park"
 },
 "Irlanda|Leeds AFC": {
 "fonte": "cidade",
@@ -15503,6 +15575,12 @@
 "lng": -6.48521,
 "local": "Peamount"
 },
+"Irlanda|Pearse Celtic": {
+"fonte": "campo",
+"lat": 51.85002,
+"lng": -8.47901,
+"local": "Lehenaghmore Park"
+},
 "Irlanda|Phoenix FC": {
 "fonte": "cidade",
 "lat": 53.36695,
@@ -15563,11 +15641,17 @@
 "lng": -9.02086,
 "local": "Renmore"
 },
+"Irlanda|Ringmahon Rangers A": {
+"fonte": "nome",
+"lat": 51.89851,
+"lng": -8.47264,
+"local": "Cork"
+},
 "Irlanda|River Valley Rangers|LSL": {
-"fonte": "campo",
-"lat": 53.44711,
-"lng": -6.24646,
-"local": "Ridgewood Park - Swords"
+"fonte": "cidade",
+"lat": 53.45948,
+"lng": -6.21917,
+"local": "Swords"
 },
 "Irlanda|Riverstown": {
 "fonte": "nome",
@@ -15845,6 +15929,12 @@
 "lng": -6.37309,
 "local": "Sean Walsh Park - Tallaght"
 },
+"Irlanda|Temple United": {
+"fonte": "nome",
+"lat": 51.89851,
+"lng": -8.47264,
+"local": "Cork"
+},
 "Irlanda|Temple United AFC": {
 "fonte": "nome",
 "lat": 53.34567,
@@ -15875,6 +15965,12 @@
 "lng": -6.28746,
 "local": "Tolka"
 },
+"Irlanda|Tramore Ath": {
+"fonte": "campo",
+"lat": 51.87843,
+"lng": -8.46013,
+"local": "Tramore Park"
+},
 "Irlanda|Treaty United FC": {
 "fonte": "sofascore",
 "lat": 52.66472,
@@ -15904,6 +16000,12 @@
 "lat": 51.89677,
 "lng": -8.49006,
 "local": "Mardyke"
+},
+"Irlanda|UCC Academicals": {
+"fonte": "campo",
+"lat": 51.8721,
+"lng": -8.54707,
+"local": "The Farm"
 },
 "Irlanda|UCC|MSL": {
 "fonte": "campo",
@@ -15988,6 +16090,12 @@
 "lat": 51.89851,
 "lng": -8.47264,
 "local": "Cork"
+},
+"Irlanda|Youghal United": {
+"fonte": "campo",
+"lat": 51.95107,
+"lng": -7.85088,
+"local": "Ardrath Park"
 },
 "Irlanda|loughrea": {
 "fonte": "nome",
