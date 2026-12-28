@@ -5,7 +5,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-bedfordshire-county-league-premier/",
-    "jogos": 7
+    "erro": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.nonleaguehq.com/england-next-fixtures-bedfordshire-county-league-premier/"
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-cambridgeshire-county-league-premier/",
@@ -37,7 +37,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-devon-football-league/",
-    "jogos": 67
+    "jogos": 86
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-dorset-premier-league/",
@@ -133,7 +133,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-midland-league-division-two/",
-    "jogos": 5
+    "jogos": 7
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-north-riding-league-premier/",
@@ -205,7 +205,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-south-west-peninsula-league-premier-west/",
-    "jogos": 89
+    "jogos": 88
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-southern-combination-league-division-one/",
@@ -225,7 +225,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-southern-counties-east-league-premier/",
-    "jogos": 138
+    "jogos": 137
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-spartan-south-midlands-league-division-one/",
@@ -245,7 +245,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-st-piran-league-premier-west/",
-    "jogos": 109
+    "jogos": 108
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-staffordshire-county-senior-league/",
@@ -253,7 +253,7 @@
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-suffolk-ipswich-league-senior-division/",
-    "jogos": 98
+    "erro": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.nonleaguehq.com/england-next-fixtures-suffolk-ipswich-league-senior-division/"
   },
   {
     "url": "https://www.nonleaguehq.com/england-next-fixtures-surrey-premier-county-league-premier/",
@@ -352,12 +352,12 @@
   },
   {
     "url": "https://www.nonleaguehq.com/fixture-finder-wales/",
-    "jogos": 1997,
+    "jogos": 2026,
     "por_codigo": {
       "3ASE": 234,
       "3ASW": 234,
       "4NCW": 118,
-      "4CWN": 152,
+      "4CWN": 151,
       "4NE1": 65,
       "3ANE": 200,
       "3ANW": 228,
@@ -366,23 +366,23 @@
       "4CWS": 60,
       "4NCE": 101,
       "4SWA": 104,
-      "5ALD1": 56,
+      "5ALD1": 67,
       "5CLD1": 16,
-      "5CLP": 56
+      "5CLP": 75
     },
     "sem_nome": [],
     "avisos": []
   },
   {
     "url": "https://www.nonleaguehq.com/fixture-finder-northern-ireland/",
-    "jogos": 509,
+    "jogos": 502,
     "por_codigo": {
       "5NAL1A": 103,
       "4NALP": 86,
       "4MULA": 104,
-      "5MULB": 97,
-      "5BPL2": 47,
-      "4BPLA": 72
+      "5MULB": 96,
+      "5BPL2": 45,
+      "4BPLA": 68
     },
     "sem_nome": [
       "Irlanda do Norte - Liga 4BPLA",
