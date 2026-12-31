@@ -385,6 +385,23 @@ function incluirBrasileirao2027(agenda, tabela) {
   agenda.push(...novos);
 }
 
+// Supercopa e Liga de Primera 2027. O jogo detalhado pelo campeonatochileno.cl
+// substitui o da tabela básica; se a hora mudar, vale a coleta mais recente.
+function incluirChile2027(agenda, tabela) {
+  const doChile = j => j.fonte === "campeonatochileno.cl" && /^2027-/.test(j.data || "") &&
+    /^(liga de primera|supercopa 2027)/.test(normalize(j.competicao));
+  const chave = j => [j.competicao, j.mandante, j.visitante].map(normalize).join("|");
+  const recentes = new Map();
+  for (const j of agenda.filter(doChile)) {
+    const anterior = recentes.get(chave(j));
+    if (!anterior || (j.atualizado_em || "") > (anterior.atualizado_em || "")) recentes.set(chave(j), j);
+  }
+  const temFinal = [...recentes.values()].some(j => /^supercopa/.test(normalize(j.competicao)) &&
+    j.data >= "2027-01-21" && !/^finalista/i.test(j.mandante));
+  return agenda.filter(j => !doChile(j) || recentes.get(chave(j)) === j)
+    .concat(tabela.filter(j => !recentes.has(chave(j)) && !(temFinal && j.rodada === "Final")));
+}
+
 function tituloData(chave) {
   if (!chave || chave === "sem-data") return t("date_confirm");
   if (!chave.includes("|")) return formatDate(chave);
@@ -2287,6 +2304,13 @@ async function loadData(atualizar = false) {
       incluirBrasileirao2027(jogosOriginais, await response.json());
     } catch (error) {
       console.warn("Tabela básica da Série A indisponível", error);
+    }
+    try {
+      const response = await fetch("data/chile_2027.json");
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      jogosOriginais = incluirChile2027(jogosOriginais, await response.json());
+    } catch (error) {
+      console.warn("Tabela do Chile indisponível", error);
     }
     try {
       const response = await fetch("data/americas_2027.json");

@@ -425,6 +425,9 @@ def parse_campeonato_chileno_page(url: str, html: str, year: int, desde: date, a
     competicao = infer_competition_from_url(url)
     partidos: list[Partido] = []
     rodada = ""
+    # As páginas não informam o ano. Na virada, seguem com a temporada anterior:
+    # placar em data futura indica que o jogo é do ano passado.
+    placares_futuros = 0
 
     for i, line in enumerate(lines):
         if re.match(r"^Fecha\s+\d+", line, re.I):
@@ -454,6 +457,13 @@ def parse_campeonato_chileno_page(url: str, html: str, year: int, desde: date, a
         if visitante_idx is None:
             continue
 
+        if "futsal" in f"{mandante} {visitante}".lower():
+            continue
+        tem_placar = any(re.match(r"^\d+(\s*[-–]\s*\d+)?$", x) for x in lines[mandante_idx + 1:visitante_idx])
+        if tem_placar and match_date > date.today() + timedelta(days=1):
+            placares_futuros += 1
+            continue
+
         estadio = find_stadium_after(lines, visitante_idx + 1, 12)
 
         if in_window(match_date, desde, ate, incluir_passados):
@@ -469,6 +479,9 @@ def parse_campeonato_chileno_page(url: str, html: str, year: int, desde: date, a
                 url=url,
             ))
 
+    if placares_futuros >= 5:
+        print(f"[AVISO] {url}: página ainda mostra a temporada anterior a {year}, ignorada")
+        return []
     return dedupe(partidos)
 
 
