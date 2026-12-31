@@ -3,11 +3,11 @@
     "liga": "LSL",
     "url": "https://lsl.ie/results-fixtures",
     "status": 200,
-    "bytes": 144705
+    "bytes": 144906
   },
   {
     "liga": "LSL",
-    "competicoes": 38
+    "competicoes": 39
   },
   {
     "liga": "LSL",
@@ -31,6 +31,12 @@
     "liga": "LSL",
     "competicao": "Kevin Nugent Cup",
     "id": 57828157,
+    "jogos": 0
+  },
+  {
+    "liga": "LSL",
+    "competicao": "Larney Baker Cup",
+    "id": 59366138,
     "jogos": 0
   },
   {
@@ -205,8 +211,8 @@
     "liga": "MSL",
     "url": "https://www.munsterseniorleague.ie/fixtures/",
     "post": {
-      "fdate": "30-12-2026",
-      "tdate": "26-09-2027",
+      "fdate": "31-12-2026",
+      "tdate": "27-09-2027",
       "sort": "date"
     },
     "status": 200,
