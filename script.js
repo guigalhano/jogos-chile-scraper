@@ -2257,6 +2257,18 @@ function semRepetidosFederacao(agenda) {
   const palavras = nome => normalize(nome).split(/[^a-z0-9]+/).filter(p => p && !siglas.has(p));
   const contem = (a, b) => a.length > 0 && a.every(p => b.includes(p));
   const mesmoClube = (a, b) => contem(palavras(a), palavras(b)) || contem(palavras(b), palavras(a));
+  // Copinha: o horário muda durante o torneio; vale a coleta mais recente da FPF.
+  const copinha = j => j.fonte === "FPF" && /^2027-/.test(j.data || "") && /copinha sil/i.test(j.competicao);
+  const confronto = j => [j.rodada, j.mandante, j.visitante].join("|");
+  const recentes = new Map();
+  for (const j of agenda.filter(copinha)) {
+    const anterior = recentes.get(confronto(j));
+    if (!anterior || (j.atualizado_em || "") > (anterior.atualizado_em || "")) recentes.set(confronto(j), j);
+  }
+  const nomeCopinha = "Brasil - Copa São Paulo de Futebol Júnior";
+  agenda = agenda.filter(j => copinha(j) ? recentes.get(confronto(j)) === j
+      : !(recentes.size && j.fonte === "PDF 2027 SP" && j.competicao === nomeCopinha))
+    .map(j => copinha(j) ? {...j, competicao: nomeCopinha} : j);
   const oficiais = agenda.filter(j => ["FPF", "FFERJ"].includes(j.fonte) &&
     !/sub[\s-]?\d|femin|amador/i.test(j.competicao));
   return agenda.filter(j => !/^PDF 2027 (SP|RJ)$/.test(j.fonte) ||
