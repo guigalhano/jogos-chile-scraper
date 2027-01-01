@@ -71,8 +71,8 @@
     "estadio": "ANICETO MOSCOSO (E. DO MADUREIRA)",
     "localizacao": "RUA CONSELHEIRO GALVÃO, 130 - MADUREIRA",
     "sede": "RUA CONSELHEIRO GALVÃO, 130 - RIO DE JANEIRO",
-    "endereco_geocodificado": "RUA CONSELHEIRO GALVÃO, 130 - MADUREIRA, RJ, Brasil",
-    "fonte_endereco": "localizacao",
+    "endereco_geocodificado": "",
+    "fonte_endereco": "ja_catalogado",
     "lat": -22.8696968,
     "lng": -43.337276
   },
@@ -115,8 +115,8 @@
     "estadio": "LOURIVAL GOMES DE ALMEIDA",
     "localizacao": "ESTRADA DO TINGUI, S/N - SAMPAIO CORREIA (SAMPAIO CORREIA)",
     "sede": "RUA RODOVIA AMARAL PEIXOTO, KM 53 - SAQUAREMA",
-    "endereco_geocodificado": "ESTRADA DO TINGUI, S/N - SAMPAIO CORREIA (SAMPAIO CORREIA), RJ, Brasil",
-    "fonte_endereco": "localizacao",
+    "endereco_geocodificado": "",
+    "fonte_endereco": "ja_catalogado",
     "lat": -22.8541197,
     "lng": -42.5811299
   },
@@ -421,6 +421,28 @@
     "fonte_endereco": "sede",
     "lat": -22.6509732,
     "lng": -42.3970251
+  },
+  {
+    "alias_id": "380",
+    "nome_clube": "S. E. DE BUZIOS",
+    "estadio": "MUNICIPAL DE BÚZIOS",
+    "localizacao": "ESTRADA DA USINA, 23 - CENTRO",
+    "sede": "ESTRADA DA USINA, 23 - ARMAÇÃO DE BÚZIOS",
+    "endereco_geocodificado": "ESTRADA DA USINA, 23 - CENTRO, RJ, Brasil",
+    "fonte_endereco": "localizacao",
+    "lat": -22.7584928,
+    "lng": -41.887136
+  },
+  {
+    "alias_id": "943",
+    "nome_clube": "SOCIEDADE ESPORTIVA PARATY",
+    "estadio": "",
+    "localizacao": "",
+    "sede": "RUA PRIMEIRO DE MAIO, 42 - RIO DE JANEIRO",
+    "endereco_geocodificado": "RUA PRIMEIRO DE MAIO, 42 - RIO DE JANEIRO, RJ, Brasil",
+    "fonte_endereco": "sede",
+    "lat": -22.8491392,
+    "lng": -43.5237368
   },
   {
     "alias_id": "128",
@@ -1699,17 +1721,6 @@
     "lng": null
   },
   {
-    "alias_id": "181",
-    "nome_clube": "AA CARAPEBUS",
-    "estadio": "0",
-    "localizacao": "",
-    "sede": "RUA CARLOS MOTTA DA SILVA, 495 - CARAPEBUS",
-    "endereco_geocodificado": "RUA CARLOS MOTTA DA SILVA, 495 - CARAPEBUS, RJ, Brasil",
-    "fonte_endereco": "sede",
-    "lat": null,
-    "lng": null
-  },
-  {
     "alias_id": "147",
     "nome_clube": "ARTSUL FUTEBOL CLUBE S.A.F. (NOME FANTASIA: UNIVASSOURAS ARTSUL SOCIEDADE ANONIMA DO FUTEBOL)",
     "estadio": "NIVALDO PEREIRA",
@@ -1787,28 +1798,6 @@
     "lng": -43.1786
   },
   {
-    "alias_id": "169",
-    "nome_clube": "GPA AUDAX RIO E.C",
-    "estadio": "ELCYR RESENDE DE MENDONÇA",
-    "localizacao": "RUA CAPITÃO NUNES, 110 - BARREIRA (BACAXÁ)",
-    "sede": "RUA JOÃO ANTÔNIO SENDAS, 341 - SÃO JOÃO DE MERITI",
-    "endereco_geocodificado": "",
-    "fonte_endereco": "ja_catalogado",
-    "lat": -22.8953,
-    "lng": -42.4769
-  },
-  {
-    "alias_id": "1078",
-    "nome_clube": "NITEROIENSE FUTEBOL CLUBE",
-    "estadio": "CEFAT - CENTRO DE FORMAÇÃO DE ATLETAS DO TROPS",
-    "localizacao": "28",
-    "sede": "RUA JOÃO CAETANO, 500 - SÃO GONÇALO",
-    "endereco_geocodificado": "28, RJ, Brasil",
-    "fonte_endereco": "localizacao",
-    "lat": -22.8637338,
-    "lng": -43.0844492
-  },
-  {
     "alias_id": "65",
     "nome_clube": "PADUANO E.C",
     "estadio": "WALDO CARNEIRO XAVIER",
@@ -1818,6 +1807,17 @@
     "fonte_endereco": "ja_catalogado",
     "lat": -21.5361,
     "lng": -42.1758
+  },
+  {
+    "alias_id": "113",
+    "nome_clube": "S.E BELFORD ROXO",
+    "estadio": "NÉLIO GOMES",
+    "localizacao": "",
+    "sede": "RUA DOUTOR THOMPSON MOTA, 482 - RIO DE JANEIRO",
+    "endereco_geocodificado": "",
+    "fonte_endereco": "ja_catalogado",
+    "lat": -22.7642,
+    "lng": -43.3994
   },
   {
     "alias_id": "114",
@@ -1831,15 +1831,26 @@
     "lng": -43.2135629
   },
   {
-    "alias_id": "118",
-    "nome_clube": "SERRANO F.C",
-    "estadio": "ATÍLIO MAROTTI",
-    "localizacao": "RUA MADRE FRANCISCA PIA, 400 - QUARTEIRÃO INGELHEIN",
-    "sede": "RUA MADRE FRANCISCA PIA, 400 - PETROPOLIS",
-    "endereco_geocodificado": "",
-    "fonte_endereco": "ja_catalogado",
-    "lat": -22.505,
-    "lng": -43.1786
+    "alias_id": "235",
+    "nome_clube": "SERRA MACAENSE FC",
+    "estadio": "",
+    "localizacao": "",
+    "sede": "AVENIDA NOSSA SENHORA DA GLÓRIA, 1365 - MACAÉ",
+    "endereco_geocodificado": "AVENIDA NOSSA SENHORA DA GLÓRIA, 1365 - MACAÉ, RJ, Brasil",
+    "fonte_endereco": "sede",
+    "lat": -22.3915511,
+    "lng": -41.775997
+  },
+  {
+    "alias_id": "181",
+    "nome_clube": "AA CARAPEBUS",
+    "estadio": "0",
+    "localizacao": "",
+    "sede": "RUA CARLOS MOTTA DA SILVA, 495 - CARAPEBUS",
+    "endereco_geocodificado": "RUA CARLOS MOTTA DA SILVA, 495 - CARAPEBUS, RJ, Brasil",
+    "fonte_endereco": "sede",
+    "lat": null,
+    "lng": null
   },
   {
     "alias_id": "19",
@@ -1919,6 +1930,17 @@
     "lng": -41.3244
   },
   {
+    "alias_id": "169",
+    "nome_clube": "GPA AUDAX RIO E.C",
+    "estadio": "ELCYR RESENDE DE MENDONÇA",
+    "localizacao": "RUA CAPITÃO NUNES, 110 - BARREIRA (BACAXÁ)",
+    "sede": "RUA JOÃO ANTÔNIO SENDAS, 341 - SÃO JOÃO DE MERITI",
+    "endereco_geocodificado": "",
+    "fonte_endereco": "ja_catalogado",
+    "lat": -22.8953,
+    "lng": -42.4769
+  },
+  {
     "alias_id": "140",
     "nome_clube": "MACAÉ E.F.C",
     "estadio": "MUNICIPAL CLÁUDIO MOACYR DE AZEVEDO",
@@ -1928,50 +1950,6 @@
     "fonte_endereco": "ja_catalogado",
     "lat": -22.3708,
     "lng": -41.7869
-  },
-  {
-    "alias_id": "380",
-    "nome_clube": "S. E. DE BUZIOS",
-    "estadio": "MUNICIPAL DE BÚZIOS",
-    "localizacao": "ESTRADA DA USINA, 23 - CENTRO",
-    "sede": "ESTRADA DA USINA, 23 - ARMAÇÃO DE BÚZIOS",
-    "endereco_geocodificado": "ESTRADA DA USINA, 23 - CENTRO, RJ, Brasil",
-    "fonte_endereco": "localizacao",
-    "lat": -22.7584928,
-    "lng": -41.887136
-  },
-  {
-    "alias_id": "113",
-    "nome_clube": "S.E BELFORD ROXO",
-    "estadio": "NÉLIO GOMES",
-    "localizacao": "",
-    "sede": "RUA DOUTOR THOMPSON MOTA, 482 - RIO DE JANEIRO",
-    "endereco_geocodificado": "",
-    "fonte_endereco": "ja_catalogado",
-    "lat": -22.7642,
-    "lng": -43.3994
-  },
-  {
-    "alias_id": "235",
-    "nome_clube": "SERRA MACAENSE FC",
-    "estadio": "",
-    "localizacao": "",
-    "sede": "AVENIDA NOSSA SENHORA DA GLÓRIA, 1365 - MACAÉ",
-    "endereco_geocodificado": "AVENIDA NOSSA SENHORA DA GLÓRIA, 1365 - MACAÉ, RJ, Brasil",
-    "fonte_endereco": "sede",
-    "lat": -22.3915511,
-    "lng": -41.775997
-  },
-  {
-    "alias_id": "943",
-    "nome_clube": "SOCIEDADE ESPORTIVA PARATY",
-    "estadio": "",
-    "localizacao": "",
-    "sede": "RUA PRIMEIRO DE MAIO, 42 - RIO DE JANEIRO",
-    "endereco_geocodificado": "RUA PRIMEIRO DE MAIO, 42 - RIO DE JANEIRO, RJ, Brasil",
-    "fonte_endereco": "sede",
-    "lat": -22.8491392,
-    "lng": -43.5237368
   },
   {
     "alias_id": "356",
@@ -2029,6 +2007,17 @@
     "lng": -43.4392
   },
   {
+    "alias_id": "1078",
+    "nome_clube": "NITEROIENSE FUTEBOL CLUBE",
+    "estadio": "CEFAT - CENTRO DE FORMAÇÃO DE ATLETAS DO TROPS",
+    "localizacao": "28",
+    "sede": "RUA JOÃO CAETANO, 500 - SÃO GONÇALO",
+    "endereco_geocodificado": "28, RJ, Brasil",
+    "fonte_endereco": "localizacao",
+    "lat": -22.8637338,
+    "lng": -43.0844492
+  },
+  {
     "alias_id": "97",
     "nome_clube": "OLARIA A.C",
     "estadio": "MOURÃO VIEIRA FILHO ( RUA BARIRI )",
@@ -2060,6 +2049,17 @@
     "fonte_endereco": "sede",
     "lat": -22.8164741,
     "lng": -43.0127848
+  },
+  {
+    "alias_id": "118",
+    "nome_clube": "SERRANO F.C",
+    "estadio": "ATÍLIO MAROTTI",
+    "localizacao": "RUA MADRE FRANCISCA PIA, 400 - QUARTEIRÃO INGELHEIN",
+    "sede": "RUA MADRE FRANCISCA PIA, 400 - PETROPOLIS",
+    "endereco_geocodificado": "",
+    "fonte_endereco": "ja_catalogado",
+    "lat": -22.505,
+    "lng": -43.1786
   },
   {
     "alias_id": "1064",
