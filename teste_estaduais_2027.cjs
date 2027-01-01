@@ -26,7 +26,7 @@ async function test() {
 
   const feed = JSON.parse(read("data/estaduais_2027.json"));
   assert.equal(new Set(feed.map(j=>j.id)).size,feed.length);
-  assert.equal(new Set(feed.map(j=>j.uf)).size,24);
+  assert.equal(new Set(feed.map(j=>j.uf)).size,25);
   for (const j of feed) {
     assert.ok(j.lat && j.lng && j.cidade && j.mandante !== j.visitante, j.id);
     assert.ok(j.data || j.datasPossiveis?.length || j.temporada === 2027);

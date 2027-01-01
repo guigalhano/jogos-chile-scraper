@@ -2340,11 +2340,14 @@ async function loadData(atualizar = false) {
       const confrontoRJ = j => [clubeRJ(j.mandante), clubeRJ(j.visitante)].join("|");
       const carioca = new Set(jogosOriginais.filter(j => j.fonte === "PDF 2027 RJ" &&
         j.competicao === "Brasil - Campeonato Carioca 2027").map(confrontoRJ));
+      // A tabela detalhada da FGF substitui as datas-base da ESPN na primeira fase.
+      const gaucho = jogosOriginais.some(j => j.estadual2027 && j.uf === "RS");
       const ids = new Set(jogosOriginais.map(j => j.id));
       for (const row of rows) {
         const jogo = Object.fromEntries(fields.map((field, i) => [field, row[i]]));
         if (jogo.competicao === "Campeonato Paulista 2027" && jogo.data <= "2027-02-14" &&
             paulista.has([equipe(jogo.mandante), equipe(jogo.visitante)].join("|"))) continue;
+        if (gaucho && jogo.competicao === "Campeonato Gaúcho 2027" && jogo.data <= "2027-01-31") continue;
         if (jogo.competicao === "Campeonato Carioca 2027" && carioca.has(confrontoRJ(jogo))) continue;
         if (ids.has(jogo.id) || existentes.has(chave(jogo))) continue;
         jogosOriginais.push({...jogo, agendaAmericas: true});
